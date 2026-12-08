@@ -7,89 +7,134 @@
    "type": "selector",
    "tag": "选择",
    "outbounds": [
-    "[164ms] IT 意大利 | ITA #6",
-    "[33ms] US 美国3|@ripaojiedian",
-    "[35ms] US 美国1|@ripaojiedian",
-    "[73ms] CA [www.v2nodes.com] ss-CA-",
-    "[73ms] CA [www.v2nodes.com] ss-CA-",
-    "[73ms] CA [www.v2nodes.com] ss-CA-",
-    "[99ms] JP [www.v2nodes.com] ss-JP-",
-    "[101ms] JP 日本2|@ripaojiedian",
-    "[103ms] JP 日本4|@ripaojiedian",
-    "[104ms] JP 日本3|@ripaojiedian",
-    "[114ms] CA [www.v2nodes.com] ss-CA-",
-    "[127ms] KR [www.v2nodes.com] ss-KR-",
-    "[138ms] NL 109.201.152.181-0163",
-    "[141ms] GB [www.v2nodes.com] ss-GB-",
-    "[142ms] GB [www.v2nodes.com] ss-GB-",
-    "[142ms] ES 5.188.181.201-7842",
-    "[142ms] ES 5.188.181.201-5641",
-    "[143ms] ES 5.188.181.201-5728",
-    "[144ms] GB [www.v2nodes.com] ss-GB-",
-    "[145ms] GB [www.v2nodes.com] ss-GB-",
-    "[146ms] -- 🏳[www.v2nodes.com] ss- #",
-    "[146ms] -- 🏳[www.v2nodes.com] ss- #",
-    "[147ms] FR [www.v2nodes.com] ss-FR-",
-    "[147ms] NL [www.v2nodes.com] ss-NL-",
-    "[149ms] FR [www.v2nodes.com] ss-FR-",
-    "[149ms] FR [www.v2nodes.com] ss-FR-",
-    "[149ms] NL [www.v2nodes.com] ss-NL-",
-    "[150ms] FR [www.v2nodes.com] ss-FR-",
-    "[151ms] FR [www.v2nodes.com] ss-FR-",
-    "[151ms] FR [www.v2nodes.com] ss-FR-",
-    "[152ms] NL [www.v2nodes.com] ss-NL-",
-    "[153ms] NL [www.v2nodes.com] ss-NL-",
-    "[153ms] NL [www.v2nodes.com] ss-NL-",
-    "[154ms] -- 🏳[www.v2nodes.com] ss- #",
-    "[156ms] NL [www.v2nodes.com] ss-NL-",
-    "[157ms] NL [www.v2nodes.com] ss-NL-",
-    "[159ms] NL [www.v2nodes.com] ss-NL-",
-    "[159ms] NL [www.v2nodes.com] ss-NL-",
-    "[160ms] NL [www.v2nodes.com] ss-NL-",
-    "[161ms] -- 🏳[www.v2nodes.com] ss",
-    "[161ms] NL [www.v2nodes.com] ss-NL-",
-    "[162ms] NL [www.v2nodes.com] ss-NL-",
-    "[162ms] NL [www.v2nodes.com] ss-NL-",
-    "[162ms] NL [www.v2nodes.com] ss-NL-",
-    "[163ms] CH [www.v2nodes.com] ss-CH-",
-    "[163ms] NL [www.v2nodes.com] ss-NL-",
-    "[165ms] IT 意大利 | ITA #5",
-    "[165ms] IT 意大利 | ITA #2",
-    "[165ms] IT 6|2.7MB/s",
-    "[165ms] NL [www.v2nodes.com] ss-NL-",
+    "[113ms] IT [www.v2nodes.com] ss-IT-",
+    "[118ms] IT [www.v2nodes.com] ss-IT-",
+    "[120ms] IT [www.v2nodes.com] ss-IT-",
+    "[121ms] IT [www.v2nodes.com] ss-IT-",
+    "[122ms] IT 意大利 | ITA #1",
+    "[38ms] CA [www.v2nodes.com] ss-CA-",
+    "[38ms] -- 🏳[www.v2nodes.com] ss",
+    "[39ms] CA [www.v2nodes.com] ss-CA-",
+    "[39ms] CA [www.v2nodes.com] ss-CA-",
+    "[45ms] US 美国1|@ripaojiedian",
+    "[47ms] US 美国3|@ripaojiedian",
+    "[85ms] GB [www.v2nodes.com] ss-GB-",
+    "[91ms] GB [www.v2nodes.com] ss-GB-",
+    "[91ms] GB [www.v2nodes.com] ss-GB-",
+    "[92ms] ES 5.188.181.201-5728",
+    "[93ms] ES 5.188.181.201-7842",
+    "[94ms] GB [www.v2nodes.com] ss-GB-",
+    "[94ms] ES 5.188.181.201-5641",
+    "[95ms] GB [www.v2nodes.com] ss-GB-",
+    "[95ms] US [www.v2nodes.com] ss-US-",
+    "[96ms] FR [www.v2nodes.com] ss-FR-",
+    "[96ms] FR [www.v2nodes.com] ss-FR-",
+    "[96ms] GB [www.v2nodes.com] ss-GB-",
+    "[98ms] FR [www.v2nodes.com] ss-FR-",
+    "[98ms] NL 109.201.152.181-0163",
+    "[99ms] FR [www.v2nodes.com] ss-FR-",
+    "[100ms] FR [www.v2nodes.com] ss-FR-",
+    "[102ms] NL [www.v2nodes.com] ss-NL-",
+    "[102ms] NL [www.v2nodes.com] ss-NL-",
+    "[103ms] FR [www.v2nodes.com] ss-FR-",
+    "[104ms] NL [www.v2nodes.com] ss-NL-",
+    "[108ms] -- 🏳[www.v2nodes.com] ss- #",
+    "[109ms] -- 🏳[www.v2nodes.com] ss- #",
+    "[109ms] NL [www.v2nodes.com] ss-NL-",
+    "[110ms] CH [www.v2nodes.com] ss-CH-",
+    "[110ms] NL [www.v2nodes.com] ss-NL-",
+    "[111ms] NL [www.v2nodes.com] ss-NL-",
+    "[111ms] NL [www.v2nodes.com] ss-NL-",
+    "[112ms] IT [www.v2nodes.com] ss-IT-",
+    "[112ms] NL [www.v2nodes.com] ss-NL-",
+    "[113ms] NL 荷兰 | NLD #1",
+    "[114ms] NL [www.v2nodes.com] ss-NL-",
+    "[115ms] AT [www.v2nodes.com] ss-AT-",
+    "[115ms] CH [www.v2nodes.com] ss-CH-",
+    "[116ms] NL [www.v2nodes.com] ss-NL-",
+    "[117ms] IT [www.v2nodes.com] ss-IT-",
+    "[117ms] IT 202.50.253.18-0134",
+    "[120ms] IT [www.v2nodes.com] ss-IT-",
+    "[120ms] -- 🏳[www.v2nodes.com] ss- #",
+    "[120ms] SE [www.v2nodes.com] ss-SE-",
     "direct"
    ]
   },
   {
    "type": "ss",
-   "tag": "[164ms] IT 意大利 | ITA #6",
+   "tag": "[113ms] IT [www.v2nodes.com] ss-IT-",
+   "server": "202.50.253.36",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "ss",
+   "tag": "[118ms] IT [www.v2nodes.com] ss-IT-",
+   "server": "202.50.253.27",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "ss",
+   "tag": "[120ms] IT [www.v2nodes.com] ss-IT-",
    "server": "202.50.253.81",
    "server_port": 19999,
    "method": "aes-256-gcm",
    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
-   "type": "vless",
-   "tag": "[33ms] US 美国3|@ripaojiedian",
-   "server": "172.235.32.253",
-   "server_port": 443,
-   "uuid": "62fe4c8e-2620-478c-9c39-3d4e12848ff4",
-   "tls": {
-    "enabled": true,
-    "server_name": "itunes.apple.com",
-    "insecure": false
-   },
-   "transport": {
-    "type": "ws",
-    "path": "/wsflow=",
-    "headers": {
-     "Host": "itunes.apple.com"
-    }
-   }
+   "type": "ss",
+   "tag": "[121ms] IT [www.v2nodes.com] ss-IT-",
+   "server": "202.50.253.90",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "ss",
+   "tag": "[122ms] IT 意大利 | ITA #1",
+   "server": "202.50.253.72",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "ss",
+   "tag": "[38ms] CA [www.v2nodes.com] ss-CA-",
+   "server": "51.222.155.32",
+   "server_port": 5003,
+   "method": "aes-256-gcm",
+   "password": "g5MeD6Ft3CWlJId"
+  },
+  {
+   "type": "ss",
+   "tag": "[38ms] -- 🏳[www.v2nodes.com] ss",
+   "server": "51.222.12.127",
+   "server_port": 445,
+   "method": "aes-256-gcm",
+   "password": "zDNVedRFPQexG9v"
+  },
+  {
+   "type": "ss",
+   "tag": "[39ms] CA [www.v2nodes.com] ss-CA-",
+   "server": "51.222.141.125",
+   "server_port": 445,
+   "method": "aes-256-gcm",
+   "password": "zDNVedRFPQexG9v"
+  },
+  {
+   "type": "ss",
+   "tag": "[39ms] CA [www.v2nodes.com] ss-CA-",
+   "server": "51.222.136.236",
+   "server_port": 8882,
+   "method": "aes-256-gcm",
+   "password": "kDWvXYZoTBcGkC4"
   },
   {
    "type": "vless",
-   "tag": "[35ms] US 美国1|@ripaojiedian",
+   "tag": "[45ms] US 美国1|@ripaojiedian",
    "server": "172.233.129.172",
    "server_port": 443,
    "uuid": "40a4b915-5e6f-4316-9bb1-e899f30608e3",
@@ -107,81 +152,11 @@
    }
   },
   {
-   "type": "ss",
-   "tag": "[73ms] CA [www.v2nodes.com] ss-CA-",
-   "server": "51.222.141.125",
-   "server_port": 445,
-   "method": "aes-256-gcm",
-   "password": "zDNVedRFPQexG9v"
-  },
-  {
-   "type": "ss",
-   "tag": "[73ms] CA [www.v2nodes.com] ss-CA-",
-   "server": "51.222.155.32",
-   "server_port": 5003,
-   "method": "aes-256-gcm",
-   "password": "g5MeD6Ft3CWlJId"
-  },
-  {
-   "type": "ss",
-   "tag": "[73ms] CA [www.v2nodes.com] ss-CA-",
-   "server": "51.222.12.127",
-   "server_port": 445,
-   "method": "aes-256-gcm",
-   "password": "zDNVedRFPQexG9v"
-  },
-  {
-   "type": "ss",
-   "tag": "[99ms] JP [www.v2nodes.com] ss-JP-",
-   "server": "84.247.155.196",
-   "server_port": 80,
-   "method": "aes-256-gcm",
-   "password": "3eOFeNssde7PYYMv"
-  },
-  {
    "type": "vless",
-   "tag": "[101ms] JP 日本2|@ripaojiedian",
-   "server": "139.162.91.247",
+   "tag": "[47ms] US 美国3|@ripaojiedian",
+   "server": "172.235.32.253",
    "server_port": 443,
-   "uuid": "8cfdacf8-e781-42f0-9872-8d1d22469de5",
-   "tls": {
-    "enabled": true,
-    "server_name": "itunes.apple.com",
-    "insecure": false
-   },
-   "transport": {
-    "type": "ws",
-    "path": "/wsflow=",
-    "headers": {
-     "Host": "itunes.apple.com"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "[103ms] JP 日本4|@ripaojiedian",
-   "server": "172.105.197.24",
-   "server_port": 443,
-   "uuid": "81f4e114-5a60-41b5-9038-8d742380c84f",
-   "tls": {
-    "enabled": true,
-    "server_name": "itunes.apple.com",
-    "insecure": false
-   },
-   "transport": {
-    "type": "ws",
-    "path": "/wsflow=",
-    "headers": {
-     "Host": "itunes.apple.com"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "[104ms] JP 日本3|@ripaojiedian",
-   "server": "139.162.91.182",
-   "server_port": 443,
-   "uuid": "b4ec7f6b-b41e-4018-9f76-19204e138db9",
+   "uuid": "62fe4c8e-2620-478c-9c39-3d4e12848ff4",
    "tls": {
     "enabled": true,
     "server_name": "itunes.apple.com",
@@ -197,95 +172,7 @@
   },
   {
    "type": "ss",
-   "tag": "[114ms] CA [www.v2nodes.com] ss-CA-",
-   "server": "51.222.136.236",
-   "server_port": 8882,
-   "method": "aes-256-gcm",
-   "password": "kDWvXYZoTBcGkC4"
-  },
-  {
-   "type": "ss",
-   "tag": "[127ms] KR [www.v2nodes.com] ss-KR-",
-   "server": "211.233.33.228",
-   "server_port": 8388,
-   "method": "aes-256-gcm",
-   "password": "qpowi_vip_tunnel_2026_secure"
-  },
-  {
-   "type": "ss",
-   "tag": "[138ms] NL 109.201.152.181-0163",
-   "server": "109.201.152.181",
-   "server_port": 443,
-   "method": "aes-128-cfb",
-   "password": "shadowsocks"
-  },
-  {
-   "type": "ss",
-   "tag": "[141ms] GB [www.v2nodes.com] ss-GB-",
-   "server": "198.244.202.215",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "ss",
-   "tag": "[142ms] GB [www.v2nodes.com] ss-GB-",
-   "server": "198.244.201.129",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "ss",
-   "tag": "[142ms] ES 5.188.181.201-7842",
-   "server": "5.188.181.201",
-   "server_port": 9031,
-   "method": "aes-256-cfb",
-   "password": "BwcAUZk8hUFAkDGN"
-  },
-  {
-   "type": "ss",
-   "tag": "[142ms] ES 5.188.181.201-5641",
-   "server": "5.188.181.201",
-   "server_port": 9037,
-   "method": "aes-256-cfb",
-   "password": "TN2YqghxeFDKZfLU"
-  },
-  {
-   "type": "ss",
-   "tag": "[143ms] ES 5.188.181.201-5728",
-   "server": "5.188.181.201",
-   "server_port": 9042,
-   "method": "aes-256-cfb",
-   "password": "S7KwUu7yBy58S3Ga"
-  },
-  {
-   "type": "ss",
-   "tag": "[144ms] GB [www.v2nodes.com] ss-GB-",
-   "server": "94.156.250.148",
-   "server_port": 7001,
-   "method": "aes-256-gcm",
-   "password": "RexnBgU7EV5ADxG"
-  },
-  {
-   "type": "ss",
-   "tag": "[145ms] GB [www.v2nodes.com] ss-GB-",
-   "server": "38.114.120.221",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "ss",
-   "tag": "[146ms] -- 🏳[www.v2nodes.com] ss- #",
-   "server": "142.202.51.22",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "ss",
-   "tag": "[146ms] -- 🏳[www.v2nodes.com] ss- #",
+   "tag": "[85ms] GB [www.v2nodes.com] ss-GB-",
    "server": "185.176.206.9",
    "server_port": 19999,
    "method": "aes-256-gcm",
@@ -293,95 +180,63 @@
   },
   {
    "type": "ss",
-   "tag": "[147ms] FR [www.v2nodes.com] ss-FR-",
-   "server": "172.99.189.142",
+   "tag": "[91ms] GB [www.v2nodes.com] ss-GB-",
+   "server": "142.202.51.22",
    "server_port": 19999,
    "method": "aes-256-gcm",
    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
    "type": "ss",
-   "tag": "[147ms] NL [www.v2nodes.com] ss-NL-",
-   "server": "156.67.120.205",
-   "server_port": 51628,
-   "method": "chacha20-ietf-poly1305",
-   "password": "29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF"
-  },
-  {
-   "type": "ss",
-   "tag": "[149ms] FR [www.v2nodes.com] ss-FR-",
-   "server": "167.17.64.27",
+   "tag": "[91ms] GB [www.v2nodes.com] ss-GB-",
+   "server": "38.114.120.221",
    "server_port": 19999,
    "method": "aes-256-gcm",
    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
    "type": "ss",
-   "tag": "[149ms] FR [www.v2nodes.com] ss-FR-",
-   "server": "167.17.64.175",
+   "tag": "[92ms] ES 5.188.181.201-5728",
+   "server": "5.188.181.201",
+   "server_port": 9042,
+   "method": "aes-256-cfb",
+   "password": "S7KwUu7yBy58S3Ga"
+  },
+  {
+   "type": "ss",
+   "tag": "[93ms] ES 5.188.181.201-7842",
+   "server": "5.188.181.201",
+   "server_port": 9031,
+   "method": "aes-256-cfb",
+   "password": "BwcAUZk8hUFAkDGN"
+  },
+  {
+   "type": "ss",
+   "tag": "[94ms] GB [www.v2nodes.com] ss-GB-",
+   "server": "198.244.202.215",
    "server_port": 19999,
    "method": "aes-256-gcm",
    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
    "type": "ss",
-   "tag": "[149ms] NL [www.v2nodes.com] ss-NL-",
-   "server": "151.241.19.29",
+   "tag": "[94ms] ES 5.188.181.201-5641",
+   "server": "5.188.181.201",
+   "server_port": 9037,
+   "method": "aes-256-cfb",
+   "password": "TN2YqghxeFDKZfLU"
+  },
+  {
+   "type": "ss",
+   "tag": "[95ms] GB [www.v2nodes.com] ss-GB-",
+   "server": "198.244.201.129",
    "server_port": 19999,
    "method": "aes-256-gcm",
    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
    "type": "ss",
-   "tag": "[150ms] FR [www.v2nodes.com] ss-FR-",
-   "server": "38.109.228.110",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "ss",
-   "tag": "[151ms] FR [www.v2nodes.com] ss-FR-",
-   "server": "23.162.152.22",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "ss",
-   "tag": "[151ms] FR [www.v2nodes.com] ss-FR-",
-   "server": "167.17.64.22",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "ss",
-   "tag": "[152ms] NL [www.v2nodes.com] ss-NL-",
-   "server": "151.241.19.36",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "ss",
-   "tag": "[153ms] NL [www.v2nodes.com] ss-NL-",
-   "server": "82.38.31.194",
-   "server_port": 8080,
-   "method": "chacha20-ietf-poly1305",
-   "password": "k1dBOmOB4oqi7Ump37a1bQ"
-  },
-  {
-   "type": "ss",
-   "tag": "[153ms] NL [www.v2nodes.com] ss-NL-",
-   "server": "82.38.31.66",
-   "server_port": 8080,
-   "method": "chacha20-ietf-poly1305",
-   "password": "oZIoA69Q8yhcQV8ka3Pa3A"
-  },
-  {
-   "type": "ss",
-   "tag": "[154ms] -- 🏳[www.v2nodes.com] ss- #",
+   "tag": "[95ms] US [www.v2nodes.com] ss-US-",
    "server": "23.230.52.119",
    "server_port": 42878,
    "method": "chacha20-ietf-poly1305",
@@ -389,79 +244,95 @@
   },
   {
    "type": "ss",
-   "tag": "[156ms] NL [www.v2nodes.com] ss-NL-",
-   "server": "82.38.31.178",
-   "server_port": 8080,
-   "method": "chacha20-ietf-poly1305",
-   "password": "k1dBOmOB4oqi7Ump37a1bQ"
-  },
-  {
-   "type": "ss",
-   "tag": "[157ms] NL [www.v2nodes.com] ss-NL-",
-   "server": "82.38.31.203",
-   "server_port": 8080,
-   "method": "chacha20-ietf-poly1305",
-   "password": "k1dBOmOB4oqi7Ump37a1bQ"
-  },
-  {
-   "type": "ss",
-   "tag": "[159ms] NL [www.v2nodes.com] ss-NL-",
-   "server": "193.29.139.198",
-   "server_port": 8080,
-   "method": "chacha20-ietf-poly1305",
-   "password": "k1dBOmOB4oqi7Ump37a1bQ"
-  },
-  {
-   "type": "ss",
-   "tag": "[159ms] NL [www.v2nodes.com] ss-NL-",
-   "server": "82.38.31.62",
-   "server_port": 8080,
-   "method": "chacha20-ietf-poly1305",
-   "password": "oZIoA69Q8yhcQV8ka3Pa3A"
-  },
-  {
-   "type": "ss",
-   "tag": "[160ms] NL [www.v2nodes.com] ss-NL-",
-   "server": "82.38.31.216",
-   "server_port": 8080,
-   "method": "chacha20-ietf-poly1305",
-   "password": "k1dBOmOB4oqi7Ump37a1bQ"
-  },
-  {
-   "type": "ss",
-   "tag": "[161ms] -- 🏳[www.v2nodes.com] ss",
-   "server": "186.190.215.251",
+   "tag": "[96ms] FR [www.v2nodes.com] ss-FR-",
+   "server": "167.17.64.27",
    "server_port": 19999,
    "method": "aes-256-gcm",
    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
    "type": "ss",
-   "tag": "[161ms] NL [www.v2nodes.com] ss-NL-",
-   "server": "82.38.31.162",
+   "tag": "[96ms] FR [www.v2nodes.com] ss-FR-",
+   "server": "167.17.64.22",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "ss",
+   "tag": "[96ms] GB [www.v2nodes.com] ss-GB-",
+   "server": "94.156.250.148",
+   "server_port": 7001,
+   "method": "aes-256-gcm",
+   "password": "RexnBgU7EV5ADxG"
+  },
+  {
+   "type": "ss",
+   "tag": "[98ms] FR [www.v2nodes.com] ss-FR-",
+   "server": "23.162.152.22",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "ss",
+   "tag": "[98ms] NL 109.201.152.181-0163",
+   "server": "109.201.152.181",
    "server_port": 443,
-   "method": "chacha20-ietf-poly1305",
-   "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+   "method": "aes-128-cfb",
+   "password": "shadowsocks"
   },
   {
    "type": "ss",
-   "tag": "[162ms] NL [www.v2nodes.com] ss-NL-",
-   "server": "82.38.31.46",
-   "server_port": 8080,
-   "method": "chacha20-ietf-poly1305",
-   "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+   "tag": "[99ms] FR [www.v2nodes.com] ss-FR-",
+   "server": "167.17.64.175",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
    "type": "ss",
-   "tag": "[162ms] NL [www.v2nodes.com] ss-NL-",
-   "server": "82.38.31.207",
-   "server_port": 8080,
-   "method": "chacha20-ietf-poly1305",
-   "password": "k1dBOmOB4oqi7Ump37a1bQ"
+   "tag": "[100ms] FR [www.v2nodes.com] ss-FR-",
+   "server": "172.99.189.142",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
    "type": "ss",
-   "tag": "[162ms] NL [www.v2nodes.com] ss-NL-",
+   "tag": "[102ms] NL [www.v2nodes.com] ss-NL-",
+   "server": "151.241.19.36",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "ss",
+   "tag": "[102ms] NL [www.v2nodes.com] ss-NL-",
+   "server": "151.241.19.29",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "ss",
+   "tag": "[103ms] FR [www.v2nodes.com] ss-FR-",
+   "server": "38.109.228.110",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "ss",
+   "tag": "[104ms] NL [www.v2nodes.com] ss-NL-",
+   "server": "156.67.120.205",
+   "server_port": 51628,
+   "method": "chacha20-ietf-poly1305",
+   "password": "29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF"
+  },
+  {
+   "type": "ss",
+   "tag": "[108ms] -- 🏳[www.v2nodes.com] ss- #",
    "server": "82.38.31.213",
    "server_port": 8080,
    "method": "chacha20-ietf-poly1305",
@@ -469,15 +340,47 @@
   },
   {
    "type": "ss",
-   "tag": "[163ms] CH [www.v2nodes.com] ss-CH-",
-   "server": "79.127.184.104",
+   "tag": "[109ms] -- 🏳[www.v2nodes.com] ss- #",
+   "server": "82.38.31.46",
+   "server_port": 8080,
+   "method": "chacha20-ietf-poly1305",
+   "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+  },
+  {
+   "type": "ss",
+   "tag": "[109ms] NL [www.v2nodes.com] ss-NL-",
+   "server": "82.38.31.178",
+   "server_port": 8080,
+   "method": "chacha20-ietf-poly1305",
+   "password": "k1dBOmOB4oqi7Ump37a1bQ"
+  },
+  {
+   "type": "ss",
+   "tag": "[110ms] CH [www.v2nodes.com] ss-CH-",
+   "server": "186.190.215.251",
    "server_port": 19999,
    "method": "aes-256-gcm",
    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
    "type": "ss",
-   "tag": "[163ms] NL [www.v2nodes.com] ss-NL-",
+   "tag": "[110ms] NL [www.v2nodes.com] ss-NL-",
+   "server": "82.38.31.181",
+   "server_port": 8080,
+   "method": "chacha20-ietf-poly1305",
+   "password": "k1dBOmOB4oqi7Ump37a1bQ"
+  },
+  {
+   "type": "ss",
+   "tag": "[111ms] NL [www.v2nodes.com] ss-NL-",
+   "server": "82.38.31.207",
+   "server_port": 8080,
+   "method": "chacha20-ietf-poly1305",
+   "password": "k1dBOmOB4oqi7Ump37a1bQ"
+  },
+  {
+   "type": "ss",
+   "tag": "[111ms] NL [www.v2nodes.com] ss-NL-",
    "server": "178.83.185.156",
    "server_port": 8080,
    "method": "chacha20-ietf-poly1305",
@@ -485,23 +388,83 @@
   },
   {
    "type": "ss",
-   "tag": "[165ms] IT 意大利 | ITA #5",
-   "server": "202.50.253.72",
+   "tag": "[112ms] IT [www.v2nodes.com] ss-IT-",
+   "server": "202.50.253.63",
    "server_port": 19999,
    "method": "aes-256-gcm",
    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
    "type": "ss",
-   "tag": "[165ms] IT 意大利 | ITA #2",
-   "server": "202.50.253.27",
+   "tag": "[112ms] NL [www.v2nodes.com] ss-NL-",
+   "server": "193.29.139.198",
+   "server_port": 8080,
+   "method": "chacha20-ietf-poly1305",
+   "password": "k1dBOmOB4oqi7Ump37a1bQ"
+  },
+  {
+   "type": "vless",
+   "tag": "[113ms] NL 荷兰 | NLD #1",
+   "server": "185.134.203.106",
+   "server_port": 443,
+   "uuid": "11fbe374-35e9-45f7-8402-01a7b6842768",
+   "tls": {
+    "enabled": true,
+    "server_name": "1.3.3.7",
+    "insecure": false
+   }
+  },
+  {
+   "type": "ss",
+   "tag": "[114ms] NL [www.v2nodes.com] ss-NL-",
+   "server": "82.38.31.162",
+   "server_port": 443,
+   "method": "chacha20-ietf-poly1305",
+   "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+  },
+  {
+   "type": "ss",
+   "tag": "[115ms] AT [www.v2nodes.com] ss-AT-",
+   "server": "152.53.1.57",
+   "server_port": 8388,
+   "method": "chacha20-ietf-poly1305",
+   "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
+  },
+  {
+   "type": "ss",
+   "tag": "[115ms] CH [www.v2nodes.com] ss-CH-",
+   "server": "23.166.88.127",
    "server_port": 19999,
    "method": "aes-256-gcm",
    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
    "type": "ss",
-   "tag": "[165ms] IT 6|2.7MB/s",
+   "tag": "[116ms] NL [www.v2nodes.com] ss-NL-",
+   "server": "82.38.31.216",
+   "server_port": 8080,
+   "method": "chacha20-ietf-poly1305",
+   "password": "k1dBOmOB4oqi7Ump37a1bQ"
+  },
+  {
+   "type": "ss",
+   "tag": "[117ms] IT [www.v2nodes.com] ss-IT-",
+   "server": "202.50.253.45",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "ss",
+   "tag": "[117ms] IT 202.50.253.18-0134",
+   "server": "202.50.253.18",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "ss",
+   "tag": "[120ms] IT [www.v2nodes.com] ss-IT-",
    "server": "202.50.253.54",
    "server_port": 19999,
    "method": "aes-256-gcm",
@@ -509,11 +472,19 @@
   },
   {
    "type": "ss",
-   "tag": "[165ms] NL [www.v2nodes.com] ss-NL-",
-   "server": "82.38.31.181",
-   "server_port": 8080,
-   "method": "chacha20-ietf-poly1305",
-   "password": "k1dBOmOB4oqi7Ump37a1bQ"
+   "tag": "[120ms] -- 🏳[www.v2nodes.com] ss- #",
+   "server": "185.164.175.81",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "ss",
+   "tag": "[120ms] SE [www.v2nodes.com] ss-SE-",
+   "server": "138.199.55.243",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
    "type": "direct",

@@ -7,37 +7,73 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "[14ms] US 美国|@ripaojiedian"
-    type: vless
-    server: "172.235.51.71"
-    port: 443
-    uuid: "3c17ead6-201a-4fba-8246-6327b911a1be"
-    encryption: none
-    udp: true
-    tls: true
-    servername: "itunes.apple.com"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/wsflow="
-      headers:
-        Host: "itunes.apple.com"
-  - name: "[14ms] US 美国2|@ripaojiedian"
-    type: vless
-    server: "172.235.50.209"
-    port: 443
-    uuid: "1d53bb9d-5c26-4706-b067-a09df0d22578"
-    encryption: none
-    udp: true
-    tls: true
-    servername: "itunes.apple.com"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/wsflow="
-      headers:
-        Host: "itunes.apple.com"
-  - name: "[14ms] US 美国3|@ripaojiedian"
+  - name: "[26ms] CA [www.v2nodes.com] ss-CA-"
+    type: ss
+    server: "178.93.212.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "[26ms] -- 🏳[www.v2nodes.com] ss"
+    type: ss
+    server: "178.93.212.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "[26ms] US [www.v2nodes.com] ss-US-"
+    type: ss
+    server: "188.208.49.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "[26ms] US [www.v2nodes.com] ss-US-"
+    type: ss
+    server: "176.116.32.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "[27ms] CA [www.v2nodes.com] ss-CA-"
+    type: ss
+    server: "178.93.212.117"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "[27ms] CA [www.v2nodes.com] ss-CA-"
+    type: ss
+    server: "178.93.212.153"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "[28ms] CA [www.v2nodes.com] ss-CA-"
+    type: ss
+    server: "178.93.212.198"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "[31ms] CA [www.v2nodes.com] ss-CA-"
+    type: ss
+    server: "178.93.212.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "[31ms] CA [www.v2nodes.com] ss-CA-"
+    type: ss
+    server: "178.93.212.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "[34ms] US [www.v2nodes.com] ss-US-"
+    type: ss
+    server: "216.122.186.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "[35ms] US [www.v2nodes.com] ss-US-"
+    type: ss
+    server: "23.108.41.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "[59ms] US 美国3|@ripaojiedian"
     type: vless
     server: "172.233.137.94"
     port: 443
@@ -52,107 +88,11 @@ proxies:
       path: "/wsflow="
       headers:
         Host: "itunes.apple.com"
-  - name: "[18ms] US [www.v2nodes.com] ss-US-"
-    type: ss
-    server: "185.116.173.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[18ms] US [www.v2nodes.com] ss-US-"
-    type: ss
-    server: "185.116.173.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[39ms] US [www.v2nodes.com] ss-US-"
-    type: ss
-    server: "66.163.114.246"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[56ms] CA [www.v2nodes.com] ss-CA-"
-    type: ss
-    server: "178.93.212.36"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[57ms] CA [www.v2nodes.com] ss-CA-"
-    type: ss
-    server: "178.93.212.153"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[57ms] CA [www.v2nodes.com] ss-CA-"
-    type: ss
-    server: "178.93.212.72"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[58ms] CA [www.v2nodes.com] ss-CA-"
-    type: ss
-    server: "178.93.212.198"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[59ms] CA [www.v2nodes.com] ss-CA-"
-    type: ss
-    server: "178.93.212.63"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[59ms] CA [www.v2nodes.com] ss-CA-"
-    type: ss
-    server: "178.93.212.117"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[60ms] US [www.v2nodes.com] ss-US-"
-    type: ss
-    server: "216.122.186.45"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[61ms] CA [www.v2nodes.com] ss-CA-"
-    type: ss
-    server: "178.93.212.27"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[61ms] US [www.v2nodes.com] ss-US-"
-    type: ss
-    server: "167.88.63.29"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[67ms] US [www.v2nodes.com] ss-US-"
-    type: ss
-    server: "23.108.41.72"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[69ms] US [www.v2nodes.com] ss-US-"
-    type: ss
-    server: "67.220.74.31"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[70ms] US [www.v2nodes.com] ss-US-"
-    type: ss
-    server: "188.208.49.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[81ms] US [www.v2nodes.com] ss-US-"
-    type: ss
-    server: "176.116.32.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[106ms] JP 日本3|@ripaojiedian"
+  - name: "[65ms] US 美国|@ripaojiedian"
     type: vless
-    server: "139.162.91.182"
+    server: "172.235.51.71"
     port: 443
-    uuid: "b4ec7f6b-b41e-4018-9f76-19204e138db9"
+    uuid: "3c17ead6-201a-4fba-8246-6327b911a1be"
     encryption: none
     udp: true
     tls: true
@@ -163,186 +103,283 @@ proxies:
       path: "/wsflow="
       headers:
         Host: "itunes.apple.com"
-  - name: "[134ms] GB [www.v2nodes.com] ss-GB-"
-    type: ss
-    server: "198.244.202.215"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[135ms] GB [www.v2nodes.com] ss-GB-"
-    type: ss
-    server: "158.173.134.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[138ms] GB [www.v2nodes.com] ss-GB-"
-    type: ss
-    server: "198.244.201.129"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[142ms] FR [www.v2nodes.com] ss-FR-"
+  - name: "[66ms] US 美国2|@ripaojiedian"
+    type: vless
+    server: "172.235.50.209"
+    port: 443
+    uuid: "1d53bb9d-5c26-4706-b067-a09df0d22578"
+    encryption: none
+    udp: true
+    tls: true
+    servername: "itunes.apple.com"
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: "/wsflow="
+      headers:
+        Host: "itunes.apple.com"
+  - name: "[85ms] FR [www.v2nodes.com] ss-FR-"
     type: ss
     server: "178.92.58.36"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[144ms] DE [www.v2nodes.com] ss-DE-"
+  - name: "[89ms] DE [www.v2nodes.com] ss-DE-"
     type: ss
     server: "64.204.147.180"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[145ms] NL [www.v2nodes.com] ss-NL-"
+  - name: "[89ms] GB [www.v2nodes.com] ss-GB-"
     type: ss
-    server: "217.217.212.36"
+    server: "158.173.134.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[146ms] BE [www.v2nodes.com] ss-BE-"
+  - name: "[91ms] DE [www.v2nodes.com] ss-DE-"
     type: ss
-    server: "188.191.111.29"
+    server: "95.177.109.35"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[146ms] NL [www.v2nodes.com] ss-NL-"
+  - name: "[95ms] -- [www.v2nodes.com] ss-MD-"
+    type: ss
+    server: "158.173.196.82"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "[95ms] NL [www.v2nodes.com] ss-NL-"
     type: ss
     server: "217.217.212.54"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[148ms] EE [www.v2nodes.com] ss-EE-"
+  - name: "[95ms] NL [www.v2nodes.com] ss-NL-"
     type: ss
-    server: "158.173.197.18"
+    server: "217.217.212.36"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[148ms] -- [www.v2nodes.com] ss-IS-"
-    type: ss
-    server: "158.173.199.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[150ms] ES [www.v2nodes.com] ss-ES-"
-    type: ss
-    server: "93.177.115.45"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[151ms] DE [www.v2nodes.com] ss-DE-"
-    type: ss
-    server: "152.233.20.235"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[151ms] ES [www.v2nodes.com] ss-ES-"
+  - name: "[96ms] ES [www.v2nodes.com] ss-ES-"
     type: ss
     server: "93.177.115.63"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[154ms] NL [www.v2nodes.com] ss-NL-"
-    type: ss
-    server: "193.29.139.198"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "[155ms] CH [www.v2nodes.com] ss-CH-"
+  - name: "[98ms] CH [www.v2nodes.com] ss-CH-"
     type: ss
     server: "82.153.233.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[156ms] CH [www.v2nodes.com] ss-CH-"
+  - name: "[98ms] CH [www.v2nodes.com] ss-CH-"
     type: ss
     server: "178.94.213.18"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[157ms] CH [www.v2nodes.com] ss-CH-"
+  - name: "[98ms] DE [www.v2nodes.com] ss-DE-"
     type: ss
-    server: "82.153.233.81"
+    server: "152.233.20.235"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[157ms] CZ [www.v2nodes.com] ss-CZ-"
+  - name: "[98ms] EE [www.v2nodes.com] ss-EE-"
     type: ss
-    server: "152.233.16.130"
+    server: "158.173.197.18"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[158ms] IT [www.v2nodes.com] ss-IT-"
+  - name: "[98ms] ES [www.v2nodes.com] ss-ES-"
     type: ss
-    server: "202.50.253.101"
+    server: "93.177.115.99"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[158ms] NL [www.v2nodes.com] ss-NL-"
-    type: ss
-    server: "82.38.31.203"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "[161ms] NL [www.v2nodes.com] ss-NL-"
+  - name: "[98ms] NL [www.v2nodes.com] ss-NL-"
     type: ss
     server: "82.38.31.181"
     port: 8080
     cipher: "chacha20-ietf-poly1305"
     password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "[161ms] PL [www.v2nodes.com] ss-PL-"
+  - name: "[98ms] NL [www.v2nodes.com] ss-NL-"
     type: ss
-    server: "178.95.224.9"
+    server: "82.38.31.203"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "[99ms] DE [www.v2nodes.com] ss-DE-"
+    type: ss
+    server: "82.153.62.54"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[163ms] IT [www.v2nodes.com] ss-IT-"
+  - name: "[100ms] CH [www.v2nodes.com] ss-CH-"
+    type: ss
+    server: "82.153.233.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "[100ms] NL [www.v2nodes.com] ss-NL-"
+    type: ss
+    server: "193.29.139.198"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "[101ms] CZ [www.v2nodes.com] ss-CZ-"
+    type: ss
+    server: "152.233.16.130"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "[102ms] IT [www.v2nodes.com] ss-IT-"
+    type: ss
+    server: "202.50.253.101"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "[103ms] CH [www.v2nodes.com] ss-CH-"
+    type: ss
+    server: "82.153.233.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "[103ms] IT [www.v2nodes.com] ss-IT-"
     type: ss
     server: "202.50.253.119"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[163ms] SE [www.v2nodes.com] ss-SE-"
+  - name: "[106ms] IT [www.v2nodes.com] ss-IT-"
     type: ss
-    server: "45.159.13.9"
-    port: 19999
+    server: "202.50.253.36"
+    port: 2999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[164ms] SE [www.v2nodes.com] ss-SE-"
-    type: ss
-    server: "151.247.88.63"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[165ms] PL [www.v2nodes.com] ss-PL-"
-    type: ss
-    server: "84.20.4.84"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[167ms] NL [www.v2nodes.com] ss-NL-"
+  - name: "[107ms] NL [www.v2nodes.com] ss-NL-"
     type: ss
     server: "82.38.31.216"
     port: 8080
     cipher: "chacha20-ietf-poly1305"
     password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "[169ms] SE [www.v2nodes.com] ss-SE-"
+  - name: "[108ms] PL [www.v2nodes.com] ss-PL-"
     type: ss
-    server: "138.199.55.243"
+    server: "84.20.4.84"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[170ms] SE [www.v2nodes.com] ss-SE-"
+  - name: "[109ms] NL [www.v2nodes.com] ss-NL-"
+    type: ss
+    server: "82.38.31.207"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "[114ms] SE [www.v2nodes.com] ss-SE-"
+    type: ss
+    server: "45.159.13.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "[118ms] SE [www.v2nodes.com] ss-SE-"
+    type: ss
+    server: "151.247.88.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "[118ms] SE [www.v2nodes.com] ss-SE-"
+    type: ss
+    server: "151.247.88.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "[126ms] SE [www.v2nodes.com] ss-SE-"
     type: ss
     server: "151.247.88.27"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "[173ms] BR [www.v2nodes.com] ss-BR-"
-    type: ss
-    server: "151.244.213.54"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "[5ms] US 美国 CloudFlare节点"
+    type: vmess
+    server: "104.21.224.8"
+    port: 80
+    uuid: "7022982f-da4c-48c9-c660-b2315abdcf7e"
+    alterId: 0
+    cipher: auto
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/?ed=2048&Telegram🇨🇳"
+      headers:
+        Host: "a.prapt1.ir"
+  - name: "[5ms] US 美国 CloudFlare节点"
+    type: vmess
+    server: "104.21.224.24"
+    port: 80
+    uuid: "7022982f-da4c-48c9-c660-b2315abdcf7e"
+    alterId: 0
+    cipher: auto
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/?ed=2048&Telegram🇨🇳"
+      headers:
+        Host: "a.prapt1.ir"
+  - name: "[5ms] US 美国 CloudFlare节点"
+    type: vmess
+    server: "104.21.237.65"
+    port: 80
+    uuid: "7022982f-da4c-48c9-c660-b2315abdcf7e"
+    alterId: 0
+    cipher: auto
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/?ed=2048&Telegram🇨🇳 @WangCai_8"
+      headers:
+        Host: "a.prapt4.ir"
+  - name: "[5ms] US 美国 CloudFlare节点"
+    type: vmess
+    server: "104.21.224.23"
+    port: 80
+    uuid: "7022982f-da4c-48c9-c660-b2315abdcf7e"
+    alterId: 0
+    cipher: auto
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/?ed=2048&Telegram🇨🇳"
+      headers:
+        Host: "a.prapt4.ir"
+  - name: "[5ms] US +US+美国+69"
+    type: vless
+    server: "66.235.200.158"
+    port: 2083
+    uuid: "f775978b-6e22-41a8-ae5e-5f9779e6745f"
+    encryption: none
+    udp: true
+    tls: true
+    servername: "juzibaipiao.5112233.xyz"
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: "juzibaipiao.5112233.xyz"
+  - name: "[5ms] US +US+美国+64"
+    type: vless
+    server: "89.116.180.130"
+    port: 2053
+    uuid: "f775978b-6e22-41a8-ae5e-5f9779e6745f"
+    encryption: none
+    udp: true
+    tls: true
+    servername: "juzibaipiao.5112233.xyz"
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: "juzibaipiao.5112233.xyz"
 
 proxy-groups:
   - name: "自动选择"
@@ -351,166 +388,166 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - "[14ms] US 美国|@ripaojiedian"
-      - "[14ms] US 美国2|@ripaojiedian"
-      - "[14ms] US 美国3|@ripaojiedian"
-      - "[18ms] US [www.v2nodes.com] ss-US-"
-      - "[18ms] US [www.v2nodes.com] ss-US-"
-      - "[39ms] US [www.v2nodes.com] ss-US-"
-      - "[56ms] CA [www.v2nodes.com] ss-CA-"
-      - "[57ms] CA [www.v2nodes.com] ss-CA-"
-      - "[57ms] CA [www.v2nodes.com] ss-CA-"
-      - "[58ms] CA [www.v2nodes.com] ss-CA-"
-      - "[59ms] CA [www.v2nodes.com] ss-CA-"
-      - "[59ms] CA [www.v2nodes.com] ss-CA-"
-      - "[60ms] US [www.v2nodes.com] ss-US-"
-      - "[61ms] CA [www.v2nodes.com] ss-CA-"
-      - "[61ms] US [www.v2nodes.com] ss-US-"
-      - "[67ms] US [www.v2nodes.com] ss-US-"
-      - "[69ms] US [www.v2nodes.com] ss-US-"
-      - "[70ms] US [www.v2nodes.com] ss-US-"
-      - "[81ms] US [www.v2nodes.com] ss-US-"
-      - "[106ms] JP 日本3|@ripaojiedian"
-      - "[134ms] GB [www.v2nodes.com] ss-GB-"
-      - "[135ms] GB [www.v2nodes.com] ss-GB-"
-      - "[138ms] GB [www.v2nodes.com] ss-GB-"
-      - "[142ms] FR [www.v2nodes.com] ss-FR-"
-      - "[144ms] DE [www.v2nodes.com] ss-DE-"
-      - "[145ms] NL [www.v2nodes.com] ss-NL-"
-      - "[146ms] BE [www.v2nodes.com] ss-BE-"
-      - "[146ms] NL [www.v2nodes.com] ss-NL-"
-      - "[148ms] EE [www.v2nodes.com] ss-EE-"
-      - "[148ms] -- [www.v2nodes.com] ss-IS-"
-      - "[150ms] ES [www.v2nodes.com] ss-ES-"
-      - "[151ms] DE [www.v2nodes.com] ss-DE-"
-      - "[151ms] ES [www.v2nodes.com] ss-ES-"
-      - "[154ms] NL [www.v2nodes.com] ss-NL-"
-      - "[155ms] CH [www.v2nodes.com] ss-CH-"
-      - "[156ms] CH [www.v2nodes.com] ss-CH-"
-      - "[157ms] CH [www.v2nodes.com] ss-CH-"
-      - "[157ms] CZ [www.v2nodes.com] ss-CZ-"
-      - "[158ms] IT [www.v2nodes.com] ss-IT-"
-      - "[158ms] NL [www.v2nodes.com] ss-NL-"
-      - "[161ms] NL [www.v2nodes.com] ss-NL-"
-      - "[161ms] PL [www.v2nodes.com] ss-PL-"
-      - "[163ms] IT [www.v2nodes.com] ss-IT-"
-      - "[163ms] SE [www.v2nodes.com] ss-SE-"
-      - "[164ms] SE [www.v2nodes.com] ss-SE-"
-      - "[165ms] PL [www.v2nodes.com] ss-PL-"
-      - "[167ms] NL [www.v2nodes.com] ss-NL-"
-      - "[169ms] SE [www.v2nodes.com] ss-SE-"
-      - "[170ms] SE [www.v2nodes.com] ss-SE-"
-      - "[173ms] BR [www.v2nodes.com] ss-BR-"
+      - "[26ms] CA [www.v2nodes.com] ss-CA-"
+      - "[26ms] -- 🏳[www.v2nodes.com] ss"
+      - "[26ms] US [www.v2nodes.com] ss-US-"
+      - "[26ms] US [www.v2nodes.com] ss-US-"
+      - "[27ms] CA [www.v2nodes.com] ss-CA-"
+      - "[27ms] CA [www.v2nodes.com] ss-CA-"
+      - "[28ms] CA [www.v2nodes.com] ss-CA-"
+      - "[31ms] CA [www.v2nodes.com] ss-CA-"
+      - "[31ms] CA [www.v2nodes.com] ss-CA-"
+      - "[34ms] US [www.v2nodes.com] ss-US-"
+      - "[35ms] US [www.v2nodes.com] ss-US-"
+      - "[59ms] US 美国3|@ripaojiedian"
+      - "[65ms] US 美国|@ripaojiedian"
+      - "[66ms] US 美国2|@ripaojiedian"
+      - "[85ms] FR [www.v2nodes.com] ss-FR-"
+      - "[89ms] DE [www.v2nodes.com] ss-DE-"
+      - "[89ms] GB [www.v2nodes.com] ss-GB-"
+      - "[91ms] DE [www.v2nodes.com] ss-DE-"
+      - "[95ms] -- [www.v2nodes.com] ss-MD-"
+      - "[95ms] NL [www.v2nodes.com] ss-NL-"
+      - "[95ms] NL [www.v2nodes.com] ss-NL-"
+      - "[96ms] ES [www.v2nodes.com] ss-ES-"
+      - "[98ms] CH [www.v2nodes.com] ss-CH-"
+      - "[98ms] CH [www.v2nodes.com] ss-CH-"
+      - "[98ms] DE [www.v2nodes.com] ss-DE-"
+      - "[98ms] EE [www.v2nodes.com] ss-EE-"
+      - "[98ms] ES [www.v2nodes.com] ss-ES-"
+      - "[98ms] NL [www.v2nodes.com] ss-NL-"
+      - "[98ms] NL [www.v2nodes.com] ss-NL-"
+      - "[99ms] DE [www.v2nodes.com] ss-DE-"
+      - "[100ms] CH [www.v2nodes.com] ss-CH-"
+      - "[100ms] NL [www.v2nodes.com] ss-NL-"
+      - "[101ms] CZ [www.v2nodes.com] ss-CZ-"
+      - "[102ms] IT [www.v2nodes.com] ss-IT-"
+      - "[103ms] CH [www.v2nodes.com] ss-CH-"
+      - "[103ms] IT [www.v2nodes.com] ss-IT-"
+      - "[106ms] IT [www.v2nodes.com] ss-IT-"
+      - "[107ms] NL [www.v2nodes.com] ss-NL-"
+      - "[108ms] PL [www.v2nodes.com] ss-PL-"
+      - "[109ms] NL [www.v2nodes.com] ss-NL-"
+      - "[114ms] SE [www.v2nodes.com] ss-SE-"
+      - "[118ms] SE [www.v2nodes.com] ss-SE-"
+      - "[118ms] SE [www.v2nodes.com] ss-SE-"
+      - "[126ms] SE [www.v2nodes.com] ss-SE-"
+      - "[5ms] US 美国 CloudFlare节点"
+      - "[5ms] US 美国 CloudFlare节点"
+      - "[5ms] US 美国 CloudFlare节点"
+      - "[5ms] US 美国 CloudFlare节点"
+      - "[5ms] US +US+美国+69"
+      - "[5ms] US +US+美国+64"
   - name: "故障转移"
     type: fallback
     url: "http://cp.cloudflare.com/generate_204"
     interval: 300
     proxies:
-      - "[14ms] US 美国|@ripaojiedian"
-      - "[14ms] US 美国2|@ripaojiedian"
-      - "[14ms] US 美国3|@ripaojiedian"
-      - "[18ms] US [www.v2nodes.com] ss-US-"
-      - "[18ms] US [www.v2nodes.com] ss-US-"
-      - "[39ms] US [www.v2nodes.com] ss-US-"
-      - "[56ms] CA [www.v2nodes.com] ss-CA-"
-      - "[57ms] CA [www.v2nodes.com] ss-CA-"
-      - "[57ms] CA [www.v2nodes.com] ss-CA-"
-      - "[58ms] CA [www.v2nodes.com] ss-CA-"
-      - "[59ms] CA [www.v2nodes.com] ss-CA-"
-      - "[59ms] CA [www.v2nodes.com] ss-CA-"
-      - "[60ms] US [www.v2nodes.com] ss-US-"
-      - "[61ms] CA [www.v2nodes.com] ss-CA-"
-      - "[61ms] US [www.v2nodes.com] ss-US-"
-      - "[67ms] US [www.v2nodes.com] ss-US-"
-      - "[69ms] US [www.v2nodes.com] ss-US-"
-      - "[70ms] US [www.v2nodes.com] ss-US-"
-      - "[81ms] US [www.v2nodes.com] ss-US-"
-      - "[106ms] JP 日本3|@ripaojiedian"
-      - "[134ms] GB [www.v2nodes.com] ss-GB-"
-      - "[135ms] GB [www.v2nodes.com] ss-GB-"
-      - "[138ms] GB [www.v2nodes.com] ss-GB-"
-      - "[142ms] FR [www.v2nodes.com] ss-FR-"
-      - "[144ms] DE [www.v2nodes.com] ss-DE-"
-      - "[145ms] NL [www.v2nodes.com] ss-NL-"
-      - "[146ms] BE [www.v2nodes.com] ss-BE-"
-      - "[146ms] NL [www.v2nodes.com] ss-NL-"
-      - "[148ms] EE [www.v2nodes.com] ss-EE-"
-      - "[148ms] -- [www.v2nodes.com] ss-IS-"
-      - "[150ms] ES [www.v2nodes.com] ss-ES-"
-      - "[151ms] DE [www.v2nodes.com] ss-DE-"
-      - "[151ms] ES [www.v2nodes.com] ss-ES-"
-      - "[154ms] NL [www.v2nodes.com] ss-NL-"
-      - "[155ms] CH [www.v2nodes.com] ss-CH-"
-      - "[156ms] CH [www.v2nodes.com] ss-CH-"
-      - "[157ms] CH [www.v2nodes.com] ss-CH-"
-      - "[157ms] CZ [www.v2nodes.com] ss-CZ-"
-      - "[158ms] IT [www.v2nodes.com] ss-IT-"
-      - "[158ms] NL [www.v2nodes.com] ss-NL-"
-      - "[161ms] NL [www.v2nodes.com] ss-NL-"
-      - "[161ms] PL [www.v2nodes.com] ss-PL-"
-      - "[163ms] IT [www.v2nodes.com] ss-IT-"
-      - "[163ms] SE [www.v2nodes.com] ss-SE-"
-      - "[164ms] SE [www.v2nodes.com] ss-SE-"
-      - "[165ms] PL [www.v2nodes.com] ss-PL-"
-      - "[167ms] NL [www.v2nodes.com] ss-NL-"
-      - "[169ms] SE [www.v2nodes.com] ss-SE-"
-      - "[170ms] SE [www.v2nodes.com] ss-SE-"
-      - "[173ms] BR [www.v2nodes.com] ss-BR-"
+      - "[26ms] CA [www.v2nodes.com] ss-CA-"
+      - "[26ms] -- 🏳[www.v2nodes.com] ss"
+      - "[26ms] US [www.v2nodes.com] ss-US-"
+      - "[26ms] US [www.v2nodes.com] ss-US-"
+      - "[27ms] CA [www.v2nodes.com] ss-CA-"
+      - "[27ms] CA [www.v2nodes.com] ss-CA-"
+      - "[28ms] CA [www.v2nodes.com] ss-CA-"
+      - "[31ms] CA [www.v2nodes.com] ss-CA-"
+      - "[31ms] CA [www.v2nodes.com] ss-CA-"
+      - "[34ms] US [www.v2nodes.com] ss-US-"
+      - "[35ms] US [www.v2nodes.com] ss-US-"
+      - "[59ms] US 美国3|@ripaojiedian"
+      - "[65ms] US 美国|@ripaojiedian"
+      - "[66ms] US 美国2|@ripaojiedian"
+      - "[85ms] FR [www.v2nodes.com] ss-FR-"
+      - "[89ms] DE [www.v2nodes.com] ss-DE-"
+      - "[89ms] GB [www.v2nodes.com] ss-GB-"
+      - "[91ms] DE [www.v2nodes.com] ss-DE-"
+      - "[95ms] -- [www.v2nodes.com] ss-MD-"
+      - "[95ms] NL [www.v2nodes.com] ss-NL-"
+      - "[95ms] NL [www.v2nodes.com] ss-NL-"
+      - "[96ms] ES [www.v2nodes.com] ss-ES-"
+      - "[98ms] CH [www.v2nodes.com] ss-CH-"
+      - "[98ms] CH [www.v2nodes.com] ss-CH-"
+      - "[98ms] DE [www.v2nodes.com] ss-DE-"
+      - "[98ms] EE [www.v2nodes.com] ss-EE-"
+      - "[98ms] ES [www.v2nodes.com] ss-ES-"
+      - "[98ms] NL [www.v2nodes.com] ss-NL-"
+      - "[98ms] NL [www.v2nodes.com] ss-NL-"
+      - "[99ms] DE [www.v2nodes.com] ss-DE-"
+      - "[100ms] CH [www.v2nodes.com] ss-CH-"
+      - "[100ms] NL [www.v2nodes.com] ss-NL-"
+      - "[101ms] CZ [www.v2nodes.com] ss-CZ-"
+      - "[102ms] IT [www.v2nodes.com] ss-IT-"
+      - "[103ms] CH [www.v2nodes.com] ss-CH-"
+      - "[103ms] IT [www.v2nodes.com] ss-IT-"
+      - "[106ms] IT [www.v2nodes.com] ss-IT-"
+      - "[107ms] NL [www.v2nodes.com] ss-NL-"
+      - "[108ms] PL [www.v2nodes.com] ss-PL-"
+      - "[109ms] NL [www.v2nodes.com] ss-NL-"
+      - "[114ms] SE [www.v2nodes.com] ss-SE-"
+      - "[118ms] SE [www.v2nodes.com] ss-SE-"
+      - "[118ms] SE [www.v2nodes.com] ss-SE-"
+      - "[126ms] SE [www.v2nodes.com] ss-SE-"
+      - "[5ms] US 美国 CloudFlare节点"
+      - "[5ms] US 美国 CloudFlare节点"
+      - "[5ms] US 美国 CloudFlare节点"
+      - "[5ms] US 美国 CloudFlare节点"
+      - "[5ms] US +US+美国+69"
+      - "[5ms] US +US+美国+64"
   - name: "手动选择"
     type: select
     proxies:
       - "自动选择"
       - "故障转移"
-      - "[14ms] US 美国|@ripaojiedian"
-      - "[14ms] US 美国2|@ripaojiedian"
-      - "[14ms] US 美国3|@ripaojiedian"
-      - "[18ms] US [www.v2nodes.com] ss-US-"
-      - "[18ms] US [www.v2nodes.com] ss-US-"
-      - "[39ms] US [www.v2nodes.com] ss-US-"
-      - "[56ms] CA [www.v2nodes.com] ss-CA-"
-      - "[57ms] CA [www.v2nodes.com] ss-CA-"
-      - "[57ms] CA [www.v2nodes.com] ss-CA-"
-      - "[58ms] CA [www.v2nodes.com] ss-CA-"
-      - "[59ms] CA [www.v2nodes.com] ss-CA-"
-      - "[59ms] CA [www.v2nodes.com] ss-CA-"
-      - "[60ms] US [www.v2nodes.com] ss-US-"
-      - "[61ms] CA [www.v2nodes.com] ss-CA-"
-      - "[61ms] US [www.v2nodes.com] ss-US-"
-      - "[67ms] US [www.v2nodes.com] ss-US-"
-      - "[69ms] US [www.v2nodes.com] ss-US-"
-      - "[70ms] US [www.v2nodes.com] ss-US-"
-      - "[81ms] US [www.v2nodes.com] ss-US-"
-      - "[106ms] JP 日本3|@ripaojiedian"
-      - "[134ms] GB [www.v2nodes.com] ss-GB-"
-      - "[135ms] GB [www.v2nodes.com] ss-GB-"
-      - "[138ms] GB [www.v2nodes.com] ss-GB-"
-      - "[142ms] FR [www.v2nodes.com] ss-FR-"
-      - "[144ms] DE [www.v2nodes.com] ss-DE-"
-      - "[145ms] NL [www.v2nodes.com] ss-NL-"
-      - "[146ms] BE [www.v2nodes.com] ss-BE-"
-      - "[146ms] NL [www.v2nodes.com] ss-NL-"
-      - "[148ms] EE [www.v2nodes.com] ss-EE-"
-      - "[148ms] -- [www.v2nodes.com] ss-IS-"
-      - "[150ms] ES [www.v2nodes.com] ss-ES-"
-      - "[151ms] DE [www.v2nodes.com] ss-DE-"
-      - "[151ms] ES [www.v2nodes.com] ss-ES-"
-      - "[154ms] NL [www.v2nodes.com] ss-NL-"
-      - "[155ms] CH [www.v2nodes.com] ss-CH-"
-      - "[156ms] CH [www.v2nodes.com] ss-CH-"
-      - "[157ms] CH [www.v2nodes.com] ss-CH-"
-      - "[157ms] CZ [www.v2nodes.com] ss-CZ-"
-      - "[158ms] IT [www.v2nodes.com] ss-IT-"
-      - "[158ms] NL [www.v2nodes.com] ss-NL-"
-      - "[161ms] NL [www.v2nodes.com] ss-NL-"
-      - "[161ms] PL [www.v2nodes.com] ss-PL-"
-      - "[163ms] IT [www.v2nodes.com] ss-IT-"
-      - "[163ms] SE [www.v2nodes.com] ss-SE-"
-      - "[164ms] SE [www.v2nodes.com] ss-SE-"
-      - "[165ms] PL [www.v2nodes.com] ss-PL-"
-      - "[167ms] NL [www.v2nodes.com] ss-NL-"
-      - "[169ms] SE [www.v2nodes.com] ss-SE-"
-      - "[170ms] SE [www.v2nodes.com] ss-SE-"
-      - "[173ms] BR [www.v2nodes.com] ss-BR-"
+      - "[26ms] CA [www.v2nodes.com] ss-CA-"
+      - "[26ms] -- 🏳[www.v2nodes.com] ss"
+      - "[26ms] US [www.v2nodes.com] ss-US-"
+      - "[26ms] US [www.v2nodes.com] ss-US-"
+      - "[27ms] CA [www.v2nodes.com] ss-CA-"
+      - "[27ms] CA [www.v2nodes.com] ss-CA-"
+      - "[28ms] CA [www.v2nodes.com] ss-CA-"
+      - "[31ms] CA [www.v2nodes.com] ss-CA-"
+      - "[31ms] CA [www.v2nodes.com] ss-CA-"
+      - "[34ms] US [www.v2nodes.com] ss-US-"
+      - "[35ms] US [www.v2nodes.com] ss-US-"
+      - "[59ms] US 美国3|@ripaojiedian"
+      - "[65ms] US 美国|@ripaojiedian"
+      - "[66ms] US 美国2|@ripaojiedian"
+      - "[85ms] FR [www.v2nodes.com] ss-FR-"
+      - "[89ms] DE [www.v2nodes.com] ss-DE-"
+      - "[89ms] GB [www.v2nodes.com] ss-GB-"
+      - "[91ms] DE [www.v2nodes.com] ss-DE-"
+      - "[95ms] -- [www.v2nodes.com] ss-MD-"
+      - "[95ms] NL [www.v2nodes.com] ss-NL-"
+      - "[95ms] NL [www.v2nodes.com] ss-NL-"
+      - "[96ms] ES [www.v2nodes.com] ss-ES-"
+      - "[98ms] CH [www.v2nodes.com] ss-CH-"
+      - "[98ms] CH [www.v2nodes.com] ss-CH-"
+      - "[98ms] DE [www.v2nodes.com] ss-DE-"
+      - "[98ms] EE [www.v2nodes.com] ss-EE-"
+      - "[98ms] ES [www.v2nodes.com] ss-ES-"
+      - "[98ms] NL [www.v2nodes.com] ss-NL-"
+      - "[98ms] NL [www.v2nodes.com] ss-NL-"
+      - "[99ms] DE [www.v2nodes.com] ss-DE-"
+      - "[100ms] CH [www.v2nodes.com] ss-CH-"
+      - "[100ms] NL [www.v2nodes.com] ss-NL-"
+      - "[101ms] CZ [www.v2nodes.com] ss-CZ-"
+      - "[102ms] IT [www.v2nodes.com] ss-IT-"
+      - "[103ms] CH [www.v2nodes.com] ss-CH-"
+      - "[103ms] IT [www.v2nodes.com] ss-IT-"
+      - "[106ms] IT [www.v2nodes.com] ss-IT-"
+      - "[107ms] NL [www.v2nodes.com] ss-NL-"
+      - "[108ms] PL [www.v2nodes.com] ss-PL-"
+      - "[109ms] NL [www.v2nodes.com] ss-NL-"
+      - "[114ms] SE [www.v2nodes.com] ss-SE-"
+      - "[118ms] SE [www.v2nodes.com] ss-SE-"
+      - "[118ms] SE [www.v2nodes.com] ss-SE-"
+      - "[126ms] SE [www.v2nodes.com] ss-SE-"
+      - "[5ms] US 美国 CloudFlare节点"
+      - "[5ms] US 美国 CloudFlare节点"
+      - "[5ms] US 美国 CloudFlare节点"
+      - "[5ms] US 美国 CloudFlare节点"
+      - "[5ms] US +US+美国+69"
+      - "[5ms] US +US+美国+64"
 
 rules:
   - GEOIP,CN,DIRECT

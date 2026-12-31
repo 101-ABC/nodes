@@ -448,7 +448,8 @@ def main():
     log_hist.insert(0, {"t": now[11:], "add": added, "drop": dead, "keep": len(front)})
     log_hist = log_hist[:12]
     log_path.write_text(json.dumps(log_hist, ensure_ascii=False), encoding="utf-8")
-    state_path.write_text(json.dumps(fresh, ensure_ascii=False), encoding="utf-8")
+    kept_state = {f["fp"]: fresh[f["fp"]] for f in front if f["fp"] in fresh}
+    state_path.write_text(json.dumps(kept_state, ensure_ascii=False), encoding="utf-8")
 
     # 每源贡献（按最终全量节点统计）
     contrib = {}

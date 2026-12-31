@@ -54,6 +54,14 @@ def check_clash(mihomo: str, path: Path):
 
 
 def check_singbox(sb: str, path: Path):
+    try:
+        data = __import__("json").loads(path.read_text(encoding="utf-8"))
+        outs = [o for o in data.get("outbounds", []) if o.get("type") not in ("selector", "urltest", "direct", "block")]
+        if not outs:
+            print(f"  [SKIP] {path.name}: 空订阅（本轮 0 条）")
+            return True
+    except Exception:
+        pass
     rc, out = _run([sb, "check", "-c", str(path)])
     if rc != 0:
         print(f"  [FAIL] {path.name}: sing-box check 退出 {rc}\n{(out or '').strip()[-800:]}")
@@ -73,34 +81,25 @@ def main():
     sb = os.environ.get("SING_BOX_BIN") or shutil.which("sing-box")
     mihomo = os.environ.get("MIHOMO_BIN") or shutil.which("mihomo")
 
-    for name in ("singbox.json", "singbox-best.json"):
-        p = SUB / name
-        if not p.exists():
-            continue
+    for p in sorted(SUB.glob("singbox*.json")):
         if not sb:
-            print(f"  [WARN] 没有 sing-box 二进制，跳过 {name}")
+            print(f"  [WARN] 没有 sing-box 二进制，跳过 {p.name}")
             continue
         ok = check_singbox(sb, p) and ok
 
-    for name in ("clash.yaml", "clash-best.yaml"):
-        p = SUB / name
-        if not p.exists():
-            continue
+    for p in sorted(SUB.glob("clash*.yaml")):
         if not mihomo:
-            print(f"  [WARN] 没有 mihomo 二进制，跳过 {name}")
+            print(f"  [WARN] 没有 mihomo 二进制，跳过 {p.name}")
             continue
         ok = check_clash(mihomo, p) and ok
 
-    for name in ("base64.txt", "base64-best.txt"):
-        p = SUB / name
-        if not p.exists():
-            continue
+    for p in sorted(SUB.glob("base64*.txt")):
         txt = p.read_text(encoding="utf-8").strip()
         n = 0
         if txt:
             dec = base64.b64decode(txt).decode("utf-8", "ignore")
             n = len([x for x in dec.splitlines() if "://" in x])
-        print(f"  [OK]   {name}: {n} 条链接")
+        print(f"  [OK]   {p.name}: {n} 条链接")
 
     if not ok:
         sys.exit(1)

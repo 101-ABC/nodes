@@ -1,10 +1,11 @@
-# NODARIUM · 节点订阅站
+# NODARIUM · 节点军械库
 
-一个纯静态的免费节点聚合站：每 3 小时自动抓取高星 GitHub 源 → 解析去重 → TCP 测活 → 生成 Clash / Base64 / sing-box 三种订阅，页面即时展示。
+一个纯静态的免费节点聚合站：**每 3 小时**在 GitHub Actions 里自动抓取 16 个高星（≥1000★）GitHub 源 → 解析去重 → TCP 预筛 → **用 sing-box 真连测活**（204 + 256KB 下载 + 出口归属）→ 剔除已死节点、只留真能用的 → 生成 Clash / Base64 / sing-box 三套订阅（全量 + 精选共 6 份）→ 页面即时展示。
 
-- 前端：单文件 `web/index.html`（构建时生成根目录 `index.html`），无后端、无 CDN 依赖
-- 采集器：`collector/*.py`，**只用 Python 标准库**，无需 pip 安装任何东西
-- 托管：GitHub Actions 定时跑 + GitHub Pages 静态托管，**零费用**
+- 前端：单文件 `web/index.html`（构建时替换占位符生成根目录 `index.html`），无后端、无外部依赖
+- 采集器：`collector/*.py`，**只用 Python 标准库**，不用 pip 安装任何东西；测活内核（sing-box / mihomo）由 `fetch_cores.py` 在 CI 里现下
+- 托管：GitHub Actions 定时跑 + GitHub Pages 静态托管，零费用
+- 你手机、电脑都只需要填同一个订阅地址，客户端自己拉取；**不在你本机测速**
 
 ---
 
@@ -12,50 +13,84 @@
 
 ```
 .
-├─ index.html                 # 构建产物（由 web/index.html 替换 USERNAME 后生成）
-├─ web/index.html             # 页面模板（改这里，不要改根目录的）
+├─ index.html                 # 构建产物（由 web/index.html 替换 USERNAME / 镜像地址后生成）
+├─ web/index.html             # 页面模板（改这里，生成时会覆盖根目录 index.html）
 ├─ collector/
-│  ├─ sources.json            # 数据源清单 + 参数（唯一需要你改的配置）
-│  ├─ parse.py                # 订阅文本 → 标准节点（vmess/vless/trojan/ss/hy2/tuic）
-│  ├─ probe.py                # asyncio 并发 TCP 测活
-│  ├─ build.py                # 生成 clash/base64/singbox/nodes.json
+│  ├─ sources.json            # 数据源清单 + 测活参数 + 输出配置（唯一需要改的配置）
+│  ├─ parse.py                # 订阅文本 → 标准节点（vless/vmess/trojan/ss/hysteria2/tuic）
+│  ├─ probe.py                # asyncio TCP 预筛 + sing-box 分批真连测活（204/下载/出口）
+│  ├─ build.py                # 生成 Clash / base64 / sing-box / nodes.json（补齐 flow/reality/ws/grpc 等参数）
+│  ├─ fetch_cores.py          # 从 GitHub Releases 下载最新 sing-box / mihomo 内核
+│  ├─ validate.py             # 用 sing-box check / mihomo -t 校验订阅是否合法、有无重名
 │  ├─ main.py                 # 主流程
-│  └─ report.py               # Actions 摘要
+│  └─ report.py               # Actions 摘要（Step Summary）
 ├─ sub/                       # 订阅产物（自动生成）
 │  ├─ clash.yaml / clash-best.yaml
 │  ├─ base64.txt / base64-best.txt
 │  └─ singbox.json / singbox-best.json
-├─ data/                      # 页面数据 + 存活历史（自动生成）
+├─ data/                      # 页面数据 + 真活档案（自动生成）
+│  ├─ nodes.json / nodes.js   # 页面数据（node.js 给前端注入 window.__NODES__）
+│  ├─ state.json              # 真活档案：只保存本轮真连通过的节点（fp → 连续轮数/延迟历史/出口）
+│  └─ log.json                # 每轮新增/剔除/保留
 └─ .github/workflows/update.yml
 ```
 
 ---
 
-## 部署（一次就好）
+## 订阅地址（手机 / 电脑填同一个）
 
-1. 在 GitHub 新建**公开**仓库，名字随意（下面以 `nodes` 为例）。
-2. 把本目录全部文件推上去。
-3. 打开 `collector/sources.json`，把 `output.user` 改成你的 GitHub 用户名：
+| 用途 | 全量（本轮所有真连通过） | 精选（连续真活 ≥6 轮，日常推荐） |
+|---|---|---|
+| Clash Verge Rev / Mihomo Party / Stash / Karing | `/sub/clash.yaml` | `/sub/clash-best.yaml` |
+| v2rayNG / 小火箭 Shadowrocket / v2rayN | `/sub/base64.txt` | `/sub/base64-best.txt` |
+| sing-box 官方客户端 / NekoBox | `/sub/singbox.json` | `/sub/singbox-best.json` |
 
-   ```json
-   "output": {
-     "user": "你的用户名",
-     "base_url": "https://你的用户名.github.io/nodes"
-   }
-   ```
+完整地址：`https://101-abc.github.io/nodes/sub/<文件名>`；镜像：`https://cdn.jsdelivr.net/gh/101-ABC/nodes@main/sub/<文件名>`（github.io 打不开时用，jsDelivr 有几分钟到几小时缓存）。
 
-4. 仓库 → **Settings → Pages** → Source 选 **Deploy from a branch** → 分支 `main`、目录 `/ (root)` → Save。
-5. 仓库 → **Actions** → 左侧 `sync-nodes` → **Run workflow** 手动跑一次，等 2–5 分钟。
-6. 打开 `https://你的用户名.github.io/nodes/`。
+页面「订阅中心」里直接点复制、扫码或一键导入（Clash 系 `clash://install-config?url=`，sing-box `sing-box://import-remote-profile?url=`，Base64 `v2rayng://install-sub?url=`）。
 
-订阅地址（生成后）：
+---
 
-| 用途 | 地址 |
-|---|---|
-| Karing / Clash Verge / Mihomo Party | `.../sub/clash.yaml` |
-| Karing 精选（推荐日常） | `.../sub/clash-best.yaml` |
-| 小火箭 / v2rayN / v2rayNG | `.../sub/base64.txt` |
-| sing-box | `.../sub/singbox.json` |
+## 判定逻辑（什么叫“真能用”）
+
+1. **抓取**：16 个高星源，GitHub API（带 token）→ raw → fastly.jsdelivr → jsDelivr 多路回退；星数与最近更新时间每轮用 GitHub API 实时读
+2. **解析去重**：`sha1(协议|服务器|端口|密钥|传输|路径|SNI|reality公钥|flow)` 前 16 位做指纹，同一节点被 N 个源收录只留一条（记录所有来源）
+3. **TCP 预筛**：1.5 秒握手，端口不通直接淘汰（只为省时间，不代表能用）
+4. **真连测活**（sing-box 1.14 分批复现全部协议参数，curl 走 `--socks5-hostname` 发真实请求）：
+   - 访问 `http://www.gstatic.com/generate_204`，返回 **204** 才算活；失败重试 1 次
+   - 延迟 = 这次 204 请求的完整往返耗时（毫秒），是**真代理延迟**，不是 TCP 握手
+   - 经节点下载 256KB（`speed.cloudflare.com/__down?bytes=262144`，备选 cachefly），**低于 30 KB/s 剔除**
+   - 访问 `cloudflare.com/cdn-cgi/trace` 取出口 IP / 国家，再批量查 ip-api 补 ASN / 运营方 / IP 类型（机房/宽带/未知）
+5. **剔除与留存**：每轮只把真连通过的节点写进 `data/state.json`；上一轮在、这一轮没过的节点直接消失（不保留墓碑），订单独缺不留
+6. **连续真活轮数（streak）**：连续多少轮都真连通过，掉一次就清零；`streak ≥ 6`（约 18 小时）进精选，最多 50 条，不足 10 条时用全量最快节点垫位
+7. **命名**：`国旗 + 出口地区 + 协议 + 指纹前 4 位`，重名自动加长指纹前缀，保证 250 条以内零重名
+8. **校验**：每轮用 `sing-box check` 验 JSON、`mihomo -t` 验 YAML（还会查重名），两类校验不过不让提交
+
+> 延迟与可用性是 **GitHub Actions 海外机房** 视角的真连结果，只能当参考：一个节点在机房能通，不代表你所在的国内网络/运营商也能握手；反过来机房到欧美节点 RTT 天然比国内高。建议结合「连续轮数」挑，连续活得久、延迟靠前的优先。
+
+---
+
+## 数据源标准（`collector/sources.json`）
+
+- 只收 **≥1000 星**、近期仍在更新的公开仓库；几十星的小仓一律不用（怕投毒/早已停更）
+- 当前 16 个：Pawdroid/Free-servers、free-nodes/v2rayfree、ermaozi/get_subscribe、chengaopan/AutoMergePublicNodes、awesome-vpn/awesome-vpn、free18/v2ray、mahdibland/V2RayAggregator、mahdibland/ShadowsocksAggregator、peasoft/NoMoreWalls、Barabama/FreeNodes、barry-far/V2ray-Config、ripaojiedian/freenode、snakem982/proxypool、Leon406/SubCrawler、Au1rxx/free-vpn-subscriptions、0xRadikal/Free-v2ray-Configs
+- 已剔除：`w1770946466/Auto_proxy`（405 星且 2024 年停更）、各种改名/404 的老仓库（`barry-far/V2ray-Configs`→`V2ray-Config`、`aiboboxx/v2rayfree`→`free-nodes/v2rayfree` 等已修正）、以及只有 Clash YAML 输出、无法解析的源
+- 新增源只需在 `sources.json` 里加一行 `{id, repo, branch, path, stars, cat}`，并确认 `https://cdn.jsdelivr.net/gh/<repo>@<branch>/<path>` 能打开
+
+---
+
+## 关键参数（`collector/sources.json`）
+
+| 字段 | 含义 | 默认 |
+|---|---|---|
+| `interval_hours` | 同步间隔（同时改 `update.yml` 的 cron） | 3 |
+| `probe.tcp_timeout` / `tcp_concurrency` | TCP 预筛超时、并发 | 1.5s / 800 |
+| `probe.test_timeout` / `test_concurrency` | 单节点 204 超时、并发 | 8s / 48 |
+| `probe.batch_size` | 每批 sing-box 实例的节点数（一批一个本地端口） | 150 |
+| `probe.test_url` | 真连测活地址（要返回 204） | `http://www.gstatic.com/generate_204` |
+| `probe.speed_bytes` / `speed_timeout` / `min_speed_kbps` | 轻量下载大小、超时、最低下载速度 | 256KB / 10s / 30 KB/s |
+| `probe.best_min_streak` / `best_limit` / `full_limit` | 精选门槛、精选上限、全量上限 | 6 / 50 / 250 |
+| `sources[].enable` | 单个源开关 | true |
 
 ---
 
@@ -65,48 +100,26 @@
 # 只抓取解析，不测活不写盘（看源还活着没）
 python collector/main.py --dry
 
-# 只处理前 200 个节点，快速验证
-python collector/main.py --limit 200
+# 调试：只处理前 200 个节点，跳过 sing-box 真连，产物写到别处（勿用于上线）
+python collector/main.py --limit 200 --skip-real --out ./_dev
+
+# 真连调试（需先准备内核）
+python collector/fetch_cores.py --dir ./.bin --os windows   # 或 --os linux
+SING_BOX_BIN=./.bin/sing-box.exe python collector/main.py --limit 200 --out ./_dev
+SING_BOX_BIN=./.bin/sing-box.exe MIHOMO_BIN=./.bin/mihomo.exe python collector/validate.py --root ./_dev
 ```
 
-> 本机在墙内时 `raw.githubusercontent.com` 直连会全部失败（URLError），这是网络问题不是代码问题。
-> 采集器在 GitHub Actions（海外机房）上跑才通。
-
----
-
-## 关键参数（`collector/sources.json`）
-
-| 字段 | 含义 | 默认 |
-|---|---|---|
-| `interval_hours` | 同步间隔（同时改 `update.yml` 的 cron） | 3 |
-| `probe.timeout` | TCP 握手超时（秒） | 2.0 |
-| `probe.concurrency` | 并发探测数 | 512 |
-| `probe.best_min_streak` | 进「精选」所需的连续存活轮数 | 6 |
-| `probe.best_limit` / `full_limit` | 精选 / 全量的条数上限 | 50 / 500 |
-| `probe.state_ttl_hours` | 掉线节点在历史里保留多久 | 72 |
-| `sources[].enable` | 单个源开关 | true |
-
----
-
-## 判定逻辑
-
-- **去重**：`sha1(协议|服务器|端口|密钥)`，同一节点被 10 个源收录只留一条
-- **测活**：TCP 连接 `server:port` 成功即算存活，同时记录 RTT
-- **连续存活轮数（streak）**：连续多少轮都测活成功，掉线一次清零
-- **精选**：`streak ≥ 6`（约 18 小时）的节点，最多 50 条
-- **失效处理**：不保留、不进订阅，直接从产物中消失
-
-> 延迟是 **GitHub 海外机房**测出来的，只能当参考。真实可用性以你手机 Karing 里的内置测速为准。
+> 本机在墙内时 `raw.githubusercontent.com` 直连会失败（URLError），采集器会自动回退到 `fastly.jsdelivr.net`；Actions 在海外机房则优先走 GitHub API（带 `GITHUB_TOKEN`），更快更稳。
 
 ---
 
 ## 常见问题
 
 **Q：Actions 跑完但页面没变？**
-Pages 构建有延迟，等 1–2 分钟刷新；或看 Actions 里有没有红色失败。
+Pages 构建有延迟，等 1–2 分钟刷新；或看 Actions 里有没有红色失败。页面侧栏底部 `BUILD LIVE` 表示拿到的是真实构建数据。
 
-**Q：某天源全挂 / 节点变很少？**
-看 Actions 摘要里的「失败源」列表。把 `sources.json` 里那个源的 `enable` 改 `false`，或换新仓库地址。
+**Q：某天真连通过变少？**
+公共免费节点本来就死得快：一轮 1.6 万条原始节点里 TCP 通约 500 多条、真连通过几十条是常态。看 Actions 摘要里的每个源贡献；连续掉就说明该换源/加源了。
 
 **Q：会不会被 GitHub 暂停？**
 仓库连续 60 天没有任何提交才会暂停。每 3 小时一次自动提交，不会触发。
@@ -116,7 +129,9 @@ Pages 构建有延迟，等 1–2 分钟刷新；或看 Actions 里有没有红�
 
 ---
 
-## 免责
+## 免责（务必看）
 
-节点全部来自公开仓库，本站只做聚合与连通性探测，不存储、不代理任何流量。
-免费公共节点安全性未知，不要用于登录银行、支付等高价值账号。
+- 节点全部来自公开仓库，本站只做聚合与**真连连通性测试**，不存储、不代理任何流量，也不对任何节点的安全性负责
+- 所有源仓库只提供纯文本订阅，**不要从任何来源下载/运行来历不明的客户端、安装包、脚本或证书**
+- 免费公共节点运营方可以看到你的真实 IP、访问域名、流量大小等元数据；不要用免费节点登录银行、支付、邮箱、政务、公司内网等高价值账号
+- 测活是自动化程序发的 204/256KB 请求，不代表节点“干净”或“安全”，只代表它此刻能连通

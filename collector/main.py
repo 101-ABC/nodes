@@ -36,6 +36,26 @@ CF_IP = re.compile(
     r"173\.245\.48\.|103\.21\.244\.|103\.22\.200\.|103\.31\.4\.|103\.31\.200\.|131\.0\.72\.|"
     r"141\.101\.64\.|108\.162\.(19[2-9]|2[0-5][0-9])\.)")
 
+ASIA_CODES = {"HK", "TW", "JP", "SG", "KR", "MO", "MY", "TH", "VN", "PH", "ID", "IN",
+              "KH", "LA", "MM", "MN", "BN", "AU", "NZ"}
+US_CODES = {"US", "CA", "MX"}
+EU_CODES = {"GB", "DE", "FR", "NL", "FI", "SE", "NO", "DK", "PL", "CH", "AT", "BE", "IE",
+            "IT", "ES", "PT", "CZ", "SK", "HU", "RO", "BG", "GR", "RS", "HR", "SI", "LT",
+            "LV", "EE", "IS", "LU", "MT", "CY", "UA", "MD", "AL", "BA", "MK", "ME", "XK",
+            "BY", "RU", "TR"}
+BUCKETS = ("asia", "us", "eu", "other")
+
+
+def bucket_of(code: str) -> str:
+    c = (code or "").upper()
+    if c in ASIA_CODES:
+        return "asia"
+    if c in US_CODES:
+        return "us"
+    if c in EU_CODES:
+        return "eu"
+    return "other"
+
 
 def now_str() -> str:
     return datetime.now(CST).strftime("%Y-%m-%d %H:%M:%S")
@@ -228,19 +248,30 @@ def to_frontend(n, r, st, name, geo, stars_map, now):
     if not risks:
         risks.append({"lv": "lo", "t": "真连 204 通过，延迟与下载正常"})
     yaml = "\n".join(build.clash_proxy_lines(name, n) or [])
+    rtts = st.get("rtts") or [rtt]
+    jitter = (max(rtts) - min(rtts)) if len(rtts) > 1 else 0
+    compats = []
+    if n["type"] in ("vless", "vmess", "ss", "trojan"):
+        compats = ["Clash", "v2rayN", "v2rayNG", "NekoBox", "sing-box"]
+    else:
+        compats = ["Mihomo 内核", "sing-box"]
     return {
         "fp": n["fp"],
         "name": name,
         "region": region,
         "city": city,
         "flag": code,
+        "bucket": bucket_of(code),
         "note": clean_note(n, region, n["type"], 0),
         "proto": n["type"],
+        "compat": compats,
         "cat": cat,
         "catTxt": {"public": "公益聚合", "free": "公开免费"}.get(cat, cat),
         "host": n["server"],
         "port": n["port"],
         "rtt": rtt,
+        "jitter": jitter,
+        "score": round(rtt + 0.4 * jitter - min(speed, 3000.0) / 600.0, 2),
         "speed": round(speed, 1),
         "streak": streak,
         "isNew": streak <= 1,
@@ -385,16 +416,88 @@ def main():
         if not build.singbox_outbound(n, "x") or not build.clash_proxy_lines("x", n):
             continue
         st = fresh.get(n["fp"], {})
-        valid.append((n, r, st))
-    valid.sort(key=lambda x: (x[1].get("rtt") or 0, x[0]["fp"]))
+        info = geo.get(r.get("exit_ip") or "") or {}
+        rtt = int(r.get("rtt") or 0)
+        rtts = st.get("rtts") or [rtt]
+        jitter = (max(rtts) - min(rtts)) if len(rtts) > 1 else 0
+        speed = float(r.get("speed") or 0)
+        score = round(rtt + 0.4 * jitter - min(speed, 3000.0) / 600.0, 2)
+        code = (r.get("exit_loc") or n.get("country") or "--").upper()
+        if code not in parse.COUNTRIES:
+            code = n.get("country") if n.get("country") in parse.COUNTRIES else "--"
+        valid.append({"n": n, "r": r, "st": st, "code": code, "bucket": bucket_of(code),
+                      "score": score, "jitter": jitter,
+                      "host": (n.get("server") or "").lower(),
+                      "ip": r.get("exit_ip") or "",
+                      "asn": info.get("as") or "—",
+                      "proto": n.get("type") or ""})
+    valid.sort(key=lambda x: (x["score"], -float(x["r"].get("speed") or 0), x["n"]["fp"]))
+
+    full_limit = int(pcfg.get("full_limit", 250))
+    best_limit = int(pcfg.get("best_limit", 50))
+    best_min = int(pcfg.get("best_min_streak", 6))
+    full_quota = pcfg.get("region_quota") or {"asia": 110, "us": 60, "eu": 40, "other": 40}
+    best_quota = pcfg.get("best_region_quota") or {"asia": 24, "us": 14, "eu": 8, "other": 4}
+    proto_cap = pcfg.get("proto_cap") or {}
+    max_host = int(pcfg.get("max_per_host", 1))
+    max_ip = int(pcfg.get("max_per_exit_ip", 3))
+    max_asn = int(pcfg.get("max_per_asn", 20))
+
+    def pick_balanced(pool, total, quota):
+        """按地区配额挑节点，带单域名/单出口 IP/单 ASN/协议占比上限，地区内按综合分排序。"""
+        from collections import Counter
+        chosen, chosen_fp = [], set()
+        used_host, used_ip, used_asn, used_proto = Counter(), Counter(), Counter(), Counter()
+        caps = {p: max(1, int(total * float(v))) for p, v in proto_cap.items()}
+
+        def try_add(rec, strict_proto):
+            fp = rec["n"]["fp"]
+            if len(chosen) >= total or fp in chosen_fp:
+                return False
+            if max_host and used_host[rec["host"]] >= max_host:
+                return False
+            if rec["ip"] and used_ip[rec["ip"]] >= max_ip:
+                return False
+            if rec["asn"] and rec["asn"] != "—" and used_asn[rec["asn"]] >= max_asn:
+                return False
+            if strict_proto and rec["proto"] in caps and used_proto[rec["proto"]] >= caps[rec["proto"]]:
+                return False
+            chosen.append(rec)
+            chosen_fp.add(fp)
+            used_host[rec["host"]] += 1
+            if rec["ip"]:
+                used_ip[rec["ip"]] += 1
+            if rec["asn"] and rec["asn"] != "—":
+                used_asn[rec["asn"]] += 1
+            used_proto[rec["proto"]] += 1
+            return True
+
+        for b in BUCKETS:
+            want = int(quota.get(b, 0))
+            if want <= 0:
+                continue
+            got = 0
+            for strict in (True, False):
+                for rec in pool:
+                    if got >= want or len(chosen) >= total:
+                        break
+                    if rec["bucket"] != b:
+                        continue
+                    if try_add(rec, strict):
+                        got += 1
+        for rec in pool:
+            if len(chosen) >= total:
+                break
+            try_add(rec, False)
+        return chosen
+
+    full_recs = pick_balanced(valid, full_limit, full_quota)
 
     # 稳定且唯一的名字：国旗 + 出口地区 + 协议 + fp 前缀
     used = set()
     front_all, pairs_all = [], []
-    for i, (n, r, st) in enumerate(valid):
-        code = (r.get("exit_loc") or n.get("country") or "--").upper()
-        if code not in parse.COUNTRIES:
-            code = n.get("country") if n.get("country") in parse.COUNTRIES else "--"
+    for rec in full_recs:
+        n, r, st, code = rec["n"], rec["r"], rec["st"], rec["code"]
         region = parse.COUNTRIES.get(code, "未知")
         head = f"{parse.flag_emoji(code)} {region} {n['type']}"
         for ln in (4, 5, 6, 8, 16):
@@ -405,29 +508,42 @@ def main():
         fe = to_frontend(n, r, st, name, geo, stars_map, now)
         front_all.append(fe)
         pairs_all.append((name, n))
-
-    full_limit = int(pcfg.get("full_limit", 250))
-    best_limit = int(pcfg.get("best_limit", 50))
-    best_min = int(pcfg.get("best_min_streak", 6))
-    full_pairs = pairs_all[:full_limit]
-    front = front_all[:full_limit]
+        rec["name"] = name
+    front = front_all
     for i, f in enumerate(front, 1):
         f["id"] = i
 
-    best_pairs = [(nm, n) for (nm, n), f in zip(pairs_all, front_all)
-                  if f["streak"] >= best_min][:best_limit]
-    if len(best_pairs) < 10:
-        best_pairs = full_pairs[: min(best_limit, len(full_pairs))]
-    best_names = {nm for nm, _ in best_pairs}
+    best_pool = [rec for rec in full_recs if int(rec["st"].get("streak", 1)) >= best_min]
+    best_recs = pick_balanced(best_pool, min(best_limit, len(full_recs)), best_quota) if best_pool else []
+    if len(best_recs) < 10:
+        best_recs = pick_balanced(list(full_recs), min(best_limit, len(full_recs)), best_quota)
+    best_names = {rec["name"] for rec in best_recs}
     for f in front:
         f["isBest"] = f["name"] in best_names
+    full_pairs = pairs_all
+    best_pairs = [(rec["name"], rec["n"]) for rec in best_recs]
+
+    buckets_front = {b: sum(1 for f in front if f.get("bucket") == b) for b in BUCKETS}
+    proto_front = {}
+    for f in front:
+        proto_front[f["proto"]] = proto_front.get(f["proto"], 0) + 1
+    regions_map = {}
+    for f in front:
+        key = f["flag"] if f["flag"] and f["flag"] != "--" else "??"
+        item = regions_map.setdefault(key, {"flag": f["flag"] or "🏳", "region": f["region"] or "未知",
+                                            "bucket": f.get("bucket") or "other", "count": 0})
+        item["count"] += 1
+    regions_list = sorted(regions_map.values(), key=lambda x: -x["count"])
 
     avg = round(sum(f["rtt"] for f in front) / max(1, len(front)))
     added = sum(1 for f in front if f["isNew"])
     stats_page = {"full": len(front), "best": len(best_pairs), "avg": avg, "added": added,
-                  "dedup": len(nodes), "tcp": len(cand), "tested": len(passed) + slow,
-                  "sources_ok": ok_src, "sources_total": len(sources)}
+                  "passed": len(passed), "dedup": len(nodes), "tcp": len(cand), "tested": len(passed) + slow,
+                  "sources_ok": ok_src, "sources_total": len(sources),
+                  "buckets": buckets_front, "protocols": proto_front, "bestMin": best_min,
+                  "intervalHours": int(cfg.get("interval_hours", 3))}
     print(f"      全量 {len(front)} / 精选 {len(best_pairs)} / 平均 {avg}ms / 新增 {added} / 剔除旧节点 {dead}")
+    print(f"      地区分布 {buckets_front} / 协议 {proto_front}")
 
     print("[6/6] 生成产物…")
     sub = out / "sub"
@@ -439,6 +555,16 @@ def main():
     build.write_base64(sub / "base64-best.txt", best_pairs)
     build.write_singbox(sub / "singbox.json", full_pairs)
     build.write_singbox(sub / "singbox-best.json", best_pairs)
+    # 分地区订阅（亚/美/欧 × 全量/精选 × 三种格式）
+    for b in ("asia", "us", "eu"):
+        fb = [pair for rec, pair in zip(full_recs, full_pairs) if rec["bucket"] == b]
+        bb = [pair for rec, pair in zip(best_recs, best_pairs) if rec["bucket"] == b]
+        build.write_clash(sub / f"clash-{b}.yaml", fb)
+        build.write_base64(sub / f"base64-{b}.txt", fb)
+        build.write_singbox(sub / f"singbox-{b}.json", fb)
+        build.write_clash(sub / f"clash-{b}-best.yaml", bb)
+        build.write_base64(sub / f"base64-{b}-best.txt", bb)
+        build.write_singbox(sub / f"singbox-{b}-best.json", bb)
 
     # 日志
     log_path = data_dir_out / "log.json"
@@ -478,6 +604,9 @@ def main():
         "sources": page_sources,
         "log": log_hist,
         "srcdrop": page_srcdrop,
+        "regions": regions_list,
+        "funnel": {"dedup": len(nodes), "tcp": len(cand), "tested": len(passed) + slow,
+                   "passed": len(passed), "full": len(front)},
     }
     build.write_nodes_json(data_dir_out / "nodes.json", front, payload)
     (data_dir_out / "nodes.js").write_text(

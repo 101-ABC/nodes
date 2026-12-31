@@ -1,0 +1,799 @@
+# NODARIUM 自动生成，请勿手改（真连 204 测活通过）
+mixed-port: 7890
+allow-lan: false
+bind-address: '*'
+mode: rule
+log-level: warning
+ipv6: false
+
+proxies:
+  - name: "🇺🇸 美国 ss 4083"
+    type: ss
+    server: "23.157.40.70"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss 90f8"
+    type: ss
+    server: "167.88.61.61"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 vmess 0ebe"
+    type: vmess
+    server: "169.197.142.22"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇺🇸 美国 ss c851"
+    type: ss
+    server: "45.86.49.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss ea7f"
+    type: ss
+    server: "167.88.61.44"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss d135"
+    type: ss
+    server: "169.197.142.83"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss 5a22"
+    type: ss
+    server: "169.197.142.122"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 vmess 077c"
+    type: vmess
+    server: "172.252.128.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 ss 238b"
+    type: ss
+    server: "169.197.142.218"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 vmess 3ac7"
+    type: vmess
+    server: "172.252.128.44"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess aa4c"
+    type: vmess
+    server: "169.197.142.196"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vless 4690"
+    type: vless
+    server: "47.251.163.147"
+    port: 443
+    uuid: "0aa4c943-cb18-4c8c-80be-34424b93ee29"
+    udp: true
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "MMrWC_Whh5pSNr4KM9D7X8FqLHsvdIt7qBk44mP2OVA"
+      short-id: "d981ca1f40d41290"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇺🇸 美国 vmess c7d9"
+    type: vmess
+    server: "172.252.128.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess dcc6"
+    type: vmess
+    server: "172.252.128.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess 38df"
+    type: vmess
+    server: "167.88.61.119"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess 11af"
+    type: vmess
+    server: "172.252.128.42"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess 0e9d"
+    type: vmess
+    server: "45.86.49.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess 2091"
+    type: vmess
+    server: "172.252.128.26"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess fc49"
+    type: vmess
+    server: "169.197.142.139"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess 587d"
+    type: vmess
+    server: "45.86.49.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess e45b"
+    type: vmess
+    server: "45.86.49.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess 5a2f"
+    type: vmess
+    server: "23.157.40.16"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vless 6d34"
+    type: vless
+    server: "172.252.128.25"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇺🇸 美国 vless f43d"
+    type: vless
+    server: "172.67.74.177"
+    port: 2083
+    uuid: "d342d11e-d424-4583-b36e-524ab1f0afa4"
+    udp: true
+    tls: true
+    servername: "wk1.f1w.de5.net"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "wk1.f1w.de5.net"
+  - name: "🇺🇸 美国 vless 76ec"
+    type: vless
+    server: "172.252.128.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇺🇸 美国 vless 8df0"
+    type: vless
+    server: "172.252.128.43"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇺🇸 美国 vless 60b0"
+    type: vless
+    server: "167.88.61.28"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇺🇸 美国 vmess 56ba"
+    type: vmess
+    server: "45.86.49.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess f4d8"
+    type: vmess
+    server: "169.197.142.68"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess 1389"
+    type: vmess
+    server: "45.43.206.170"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vless 3dbe"
+    type: vless
+    server: "169.197.142.126"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇺🇸 美国 vless 5cda"
+    type: vless
+    server: "176.126.192.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇺🇸 美国 vless 05b3"
+    type: vless
+    server: "176.126.194.43"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇺🇸 美国 vmess 7189"
+    type: vmess
+    server: "176.126.194.44"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess 904b"
+    type: vmess
+    server: "185.122.130.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess 7e08"
+    type: vmess
+    server: "176.126.194.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess acba"
+    type: vmess
+    server: "45.43.206.69"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess c3d0"
+    type: vmess
+    server: "45.43.206.42"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vless 5d6a"
+    type: vless
+    server: "108.181.14.35"
+    port: 443
+    uuid: "0c537c79-8bf2-450b-a713-6cbe938df91c"
+    udp: true
+    tls: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "grv-cXqC1lkiff7RHIdylDZXBFowubLzG7i9CndZjgg"
+      short-id: "f31e089fd01a4285"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vless 7c2f"
+    type: vless
+    server: "167.88.61.143"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇺🇸 美国 vless 148a"
+    type: vless
+    server: "79.110.53.18"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇺🇸 美国 vless 34c2"
+    type: vless
+    server: "45.43.206.79"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇺🇸 美国 vmess f985"
+    type: vmess
+    server: "176.126.192.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess 01dc"
+    type: vmess
+    server: "176.126.192.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess 0022"
+    type: vmess
+    server: "45.43.206.150"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess dd18"
+    type: vmess
+    server: "185.122.130.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess 81c2"
+    type: vmess
+    server: "45.43.206.80"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vless 90e7"
+    type: vless
+    server: "185.122.130.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇺🇸 美国 vmess ccfc"
+    type: vmess
+    server: "45.43.206.114"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess 97be"
+    type: vmess
+    server: "82.102.31.114"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess 71b4"
+    type: vmess
+    server: "185.242.5.218"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vless 22f7"
+    type: vless
+    server: "45.43.206.88"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇺🇸 美国 vmess d463"
+    type: vmess
+    server: "45.43.206.105"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vless 085b"
+    type: vless
+    server: "23.238.110.6"
+    port: 443
+    uuid: "052ff513-0ecd-42cd-b724-190fb42c67b4"
+    udp: true
+    tls: true
+    servername: "apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "1_CSS7nA3U8kSSv58ByLZ00QiWviEabgHdH6KpjwBTs"
+      short-id: "b53f8b8c"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇺🇸 美国 vmess 3471"
+    type: vmess
+    server: "45.43.206.33"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess faed"
+    type: vmess
+    server: "45.43.206.51"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vless 758b"
+    type: vless
+    server: "38.145.220.193"
+    port: 443
+    uuid: "07a4351f-f5c8-4739-b70a-f76c08c9c9a0"
+    udp: true
+    tls: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY"
+      short-id: "446efed1ff571486"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇺🇸 美国 vmess 51d3"
+    type: vmess
+    server: "176.126.194.24"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess 6ea3"
+    type: vmess
+    server: "185.122.130.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess bbf5"
+    type: vmess
+    server: "185.122.130.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+
+proxy-groups:
+  - name: "自动选择"
+    type: url-test
+    url: "http://www.gstatic.com/generate_204"
+    interval: 300
+    tolerance: 60
+    proxies:
+      - "🇺🇸 美国 ss 4083"
+      - "🇺🇸 美国 ss 90f8"
+      - "🇺🇸 美国 vmess 0ebe"
+      - "🇺🇸 美国 ss c851"
+      - "🇺🇸 美国 ss ea7f"
+      - "🇺🇸 美国 ss d135"
+      - "🇺🇸 美国 ss 5a22"
+      - "🇺🇸 美国 vmess 077c"
+      - "🇺🇸 美国 ss 238b"
+      - "🇺🇸 美国 vmess 3ac7"
+      - "🇺🇸 美国 vmess aa4c"
+      - "🇺🇸 美国 vless 4690"
+      - "🇺🇸 美国 vmess c7d9"
+      - "🇺🇸 美国 vmess dcc6"
+  - name: "故障转移"
+    type: fallback
+    url: "http://www.gstatic.com/generate_204"
+    interval: 300
+    proxies:
+      - "🇺🇸 美国 ss 4083"
+      - "🇺🇸 美国 ss 90f8"
+      - "🇺🇸 美国 vmess 0ebe"
+      - "🇺🇸 美国 ss c851"
+      - "🇺🇸 美国 ss ea7f"
+      - "🇺🇸 美国 ss d135"
+      - "🇺🇸 美国 ss 5a22"
+      - "🇺🇸 美国 vmess 077c"
+      - "🇺🇸 美国 ss 238b"
+      - "🇺🇸 美国 vmess 3ac7"
+      - "🇺🇸 美国 vmess aa4c"
+      - "🇺🇸 美国 vless 4690"
+      - "🇺🇸 美国 vmess c7d9"
+      - "🇺🇸 美国 vmess dcc6"
+  - name: "手动选择"
+    type: select
+    proxies:
+      - "自动选择"
+      - "故障转移"
+      - "🇺🇸 美国 ss 4083"
+      - "🇺🇸 美国 ss 90f8"
+      - "🇺🇸 美国 vmess 0ebe"
+      - "🇺🇸 美国 ss c851"
+      - "🇺🇸 美国 ss ea7f"
+      - "🇺🇸 美国 ss d135"
+      - "🇺🇸 美国 ss 5a22"
+      - "🇺🇸 美国 vmess 077c"
+      - "🇺🇸 美国 ss 238b"
+      - "🇺🇸 美国 vmess 3ac7"
+      - "🇺🇸 美国 vmess aa4c"
+      - "🇺🇸 美国 vless 4690"
+      - "🇺🇸 美国 vmess c7d9"
+      - "🇺🇸 美国 vmess dcc6"
+      - "🇺🇸 美国 vmess 38df"
+      - "🇺🇸 美国 vmess 11af"
+      - "🇺🇸 美国 vmess 0e9d"
+      - "🇺🇸 美国 vmess 2091"
+      - "🇺🇸 美国 vmess fc49"
+      - "🇺🇸 美国 vmess 587d"
+      - "🇺🇸 美国 vmess e45b"
+      - "🇺🇸 美国 vmess 5a2f"
+      - "🇺🇸 美国 vless 6d34"
+      - "🇺🇸 美国 vless f43d"
+      - "🇺🇸 美国 vless 76ec"
+      - "🇺🇸 美国 vless 8df0"
+      - "🇺🇸 美国 vless 60b0"
+      - "🇺🇸 美国 vmess 56ba"
+      - "🇺🇸 美国 vmess f4d8"
+      - "🇺🇸 美国 vmess 1389"
+      - "🇺🇸 美国 vless 3dbe"
+      - "🇺🇸 美国 vless 5cda"
+      - "🇺🇸 美国 vless 05b3"
+      - "🇺🇸 美国 vmess 7189"
+      - "🇺🇸 美国 vmess 904b"
+      - "🇺🇸 美国 vmess 7e08"
+      - "🇺🇸 美国 vmess acba"
+      - "🇺🇸 美国 vmess c3d0"
+      - "🇺🇸 美国 vless 5d6a"
+      - "🇺🇸 美国 vless 7c2f"
+      - "🇺🇸 美国 vless 148a"
+      - "🇺🇸 美国 vless 34c2"
+      - "🇺🇸 美国 vmess f985"
+      - "🇺🇸 美国 vmess 01dc"
+      - "🇺🇸 美国 vmess 0022"
+      - "🇺🇸 美国 vmess dd18"
+      - "🇺🇸 美国 vmess 81c2"
+      - "🇺🇸 美国 vless 90e7"
+      - "🇺🇸 美国 vmess ccfc"
+      - "🇺🇸 美国 vmess 97be"
+      - "🇺🇸 美国 vmess 71b4"
+      - "🇺🇸 美国 vless 22f7"
+      - "🇺🇸 美国 vmess d463"
+      - "🇺🇸 美国 vless 085b"
+      - "🇺🇸 美国 vmess 3471"
+      - "🇺🇸 美国 vmess faed"
+      - "🇺🇸 美国 vless 758b"
+      - "🇺🇸 美国 vmess 51d3"
+      - "🇺🇸 美国 vmess 6ea3"
+      - "🇺🇸 美国 vmess bbf5"
+
+rules:
+  - GEOIP,CN,DIRECT
+  - MATCH,自动选择

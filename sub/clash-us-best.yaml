@@ -1,0 +1,223 @@
+# NODARIUM 自动生成，请勿手改（真连 204 测活通过）
+mixed-port: 7890
+allow-lan: false
+bind-address: '*'
+mode: rule
+log-level: warning
+ipv6: false
+
+proxies:
+  - name: "🇺🇸 美国 ss 4083"
+    type: ss
+    server: "23.157.40.70"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 vmess 0ebe"
+    type: vmess
+    server: "169.197.142.22"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇺🇸 美国 vmess 077c"
+    type: vmess
+    server: "172.252.128.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess 3ac7"
+    type: vmess
+    server: "172.252.128.44"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess aa4c"
+    type: vmess
+    server: "169.197.142.196"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vless 4690"
+    type: vless
+    server: "47.251.163.147"
+    port: 443
+    uuid: "0aa4c943-cb18-4c8c-80be-34424b93ee29"
+    udp: true
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "MMrWC_Whh5pSNr4KM9D7X8FqLHsvdIt7qBk44mP2OVA"
+      short-id: "d981ca1f40d41290"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇺🇸 美国 vmess c7d9"
+    type: vmess
+    server: "172.252.128.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess dcc6"
+    type: vmess
+    server: "172.252.128.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess 38df"
+    type: vmess
+    server: "167.88.61.119"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess 11af"
+    type: vmess
+    server: "172.252.128.42"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess 0e9d"
+    type: vmess
+    server: "45.86.49.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess 2091"
+    type: vmess
+    server: "172.252.128.26"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess fc49"
+    type: vmess
+    server: "169.197.142.139"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇺🇸 美国 vmess 587d"
+    type: vmess
+    server: "45.86.49.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+
+proxy-groups:
+  - name: "自动选择"
+    type: url-test
+    url: "http://www.gstatic.com/generate_204"
+    interval: 300
+    tolerance: 60
+    proxies:
+      - "🇺🇸 美国 ss 4083"
+      - "🇺🇸 美国 vmess 0ebe"
+      - "🇺🇸 美国 vmess 077c"
+      - "🇺🇸 美国 vmess 3ac7"
+      - "🇺🇸 美国 vmess aa4c"
+      - "🇺🇸 美国 vless 4690"
+      - "🇺🇸 美国 vmess c7d9"
+      - "🇺🇸 美国 vmess dcc6"
+      - "🇺🇸 美国 vmess 38df"
+      - "🇺🇸 美国 vmess 11af"
+      - "🇺🇸 美国 vmess 0e9d"
+      - "🇺🇸 美国 vmess 2091"
+      - "🇺🇸 美国 vmess fc49"
+      - "🇺🇸 美国 vmess 587d"
+  - name: "故障转移"
+    type: fallback
+    url: "http://www.gstatic.com/generate_204"
+    interval: 300
+    proxies:
+      - "🇺🇸 美国 ss 4083"
+      - "🇺🇸 美国 vmess 0ebe"
+      - "🇺🇸 美国 vmess 077c"
+      - "🇺🇸 美国 vmess 3ac7"
+      - "🇺🇸 美国 vmess aa4c"
+      - "🇺🇸 美国 vless 4690"
+      - "🇺🇸 美国 vmess c7d9"
+      - "🇺🇸 美国 vmess dcc6"
+      - "🇺🇸 美国 vmess 38df"
+      - "🇺🇸 美国 vmess 11af"
+      - "🇺🇸 美国 vmess 0e9d"
+      - "🇺🇸 美国 vmess 2091"
+      - "🇺🇸 美国 vmess fc49"
+      - "🇺🇸 美国 vmess 587d"
+  - name: "手动选择"
+    type: select
+    proxies:
+      - "自动选择"
+      - "故障转移"
+      - "🇺🇸 美国 ss 4083"
+      - "🇺🇸 美国 vmess 0ebe"
+      - "🇺🇸 美国 vmess 077c"
+      - "🇺🇸 美国 vmess 3ac7"
+      - "🇺🇸 美国 vmess aa4c"
+      - "🇺🇸 美国 vless 4690"
+      - "🇺🇸 美国 vmess c7d9"
+      - "🇺🇸 美国 vmess dcc6"
+      - "🇺🇸 美国 vmess 38df"
+      - "🇺🇸 美国 vmess 11af"
+      - "🇺🇸 美国 vmess 0e9d"
+      - "🇺🇸 美国 vmess 2091"
+      - "🇺🇸 美国 vmess fc49"
+      - "🇺🇸 美国 vmess 587d"
+
+rules:
+  - GEOIP,CN,DIRECT
+  - MATCH,自动选择

@@ -366,6 +366,72 @@ tbody tr:hover .chev{color:var(--gold2);transform:translateX(3px)}
   .pb-hint{bottom:auto;top:96px;right:12px}
 }
 </style>
+<style>
+/* ===== 第二批扩展：漏斗 / 地区 / 卡片 / 详情二维码 / 热力分组 ===== */
+.regtabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.regtabs .fmt em{font-style:normal;font-family:ui-monospace,Consolas,monospace;font-size:10px;color:var(--bone3);margin-left:5px}
+.regtabs .fmt.on em{color:var(--gold2)}
+.submeta{font-size:10.5px;color:var(--bone3);font-family:ui-monospace,Consolas,monospace;line-height:1.7;margin:-2px 0 12px;letter-spacing:.02em}
+.funnel{display:grid;grid-template-columns:1.15fr 1fr;gap:20px}
+.frow{display:flex;align-items:center;gap:10px;margin:9px 0;font-size:11px}
+.frow .lb{width:76px;color:var(--bone2);white-space:nowrap;letter-spacing:.04em}
+.frow .track{flex:1;height:9px;background:#0b1220;border:1px solid var(--line);position:relative;overflow:hidden}
+.frow .fill{display:block;height:100%;background:linear-gradient(90deg,var(--blue2),var(--blue3))}
+.frow .fill.gold{background:linear-gradient(90deg,var(--gold),var(--gold2))}
+.frow .val{width:74px;text-align:right;font-family:ui-monospace,Consolas,monospace;color:var(--bone2);white-space:nowrap}
+.rbar{display:flex;align-items:center;gap:7px;margin:5px 0;font-size:10.5px}
+.rbar .nm{width:98px;color:var(--bone2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rbar .track{flex:1;height:7px;background:#0b1220;overflow:hidden}
+.rbar .fill{display:block;height:100%;background:linear-gradient(90deg,#2b6a62,var(--ok))}
+.rbar .ct{font-family:ui-monospace,Consolas,monospace;color:var(--bone3);width:38px;text-align:right}
+.protoline{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;align-items:center}
+.protoline .pchip{cursor:default;font-size:10px}
+.regchips{display:flex;gap:6px;overflow-x:auto;margin-bottom:10px;padding-bottom:3px;scrollbar-width:none}
+.regchips::-webkit-scrollbar{display:none}
+.regchip{flex:none;border:1px solid var(--line2);background:#080d14;color:var(--bone2);font:inherit;font-size:11px;padding:6px 9px;cursor:pointer;transition:.15s;white-space:nowrap}
+.regchip:hover{border-color:var(--blue3);color:#fff}
+.regchip.on{border-color:var(--gold);background:rgba(184,151,74,.14);color:var(--gold2)}
+.xchips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.sortrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:10px;font-size:11px;color:var(--bone3)}
+.sortrow select{background:#0b1018;border:1px solid var(--line2);color:var(--bone2);font:inherit;font-size:11.5px;padding:6px 8px;outline:none}
+.loadmore{display:block;width:100%;margin-top:12px;padding:11px;background:#0b1220;border:1px solid var(--line2);color:var(--bone2);font:inherit;font-size:12px;letter-spacing:.08em;cursor:pointer;transition:.15s}
+.loadmore:hover{border-color:var(--gold);color:var(--gold2)}
+.dqr{display:flex;align-items:center;gap:12px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.dqr canvas{width:104px;height:104px;background:#f2ede1;padding:5px;image-rendering:pixelated;flex:none}
+.dqr .t{font-size:10.5px;color:var(--bone3);line-height:1.75}
+.perf.four{grid-template-columns:repeat(4,1fr)}
+.heatgroup{padding:14px 18px 2px;border-bottom:1px solid rgba(29,43,61,.6)}
+.heatgroup:last-of-type{border-bottom:0}
+.heatgroup h4{font-size:11px;letter-spacing:.18em;color:var(--gold2);font-weight:400;margin:0 0 9px;display:flex;gap:8px;align-items:baseline}
+.heatgroup h4 em{font-style:normal;color:var(--bone3);font-family:ui-monospace,Consolas,monospace;font-size:10px}
+.heatgroup .heatgrid{padding:0 0 12px}
+.heat{cursor:pointer;transition:.12s}
+.heat:hover{outline:1px solid var(--gold2);transform:scale(1.06);z-index:1}
+.mobilebar{display:none}
+@media (max-width:900px){
+  .funnel{grid-template-columns:1fr;gap:14px}
+  .perf.four{grid-template-columns:1fr 1fr}
+  .dqr canvas{width:92px;height:92px}
+  td.c-addr,td.c-tag{display:none}
+  td.c-reg{grid-column:1/-1}
+  td.c-rtt{grid-column:1;grid-row:2}
+  td.c-speed{grid-column:2;grid-row:2;text-align:right}
+  td.c-proto{grid-column:1;grid-row:3}
+  td.c-streak{grid-column:2;grid-row:3;text-align:right;position:static}
+  td.c-src{grid-column:1;grid-row:4}
+  td.c-chev{position:absolute;right:12px;bottom:12px}
+  td.c-chev::before{display:none}
+  tbody tr{padding:12px 13px 14px}
+  main{padding-bottom:150px}
+  body[data-view="sub"] .mobilebar,body[data-view="list"] .mobilebar{display:flex}
+  .mobilebar{position:fixed;left:12px;right:12px;bottom:68px;z-index:70;gap:8px;
+    background:rgba(10,14,22,.95);border:1px solid var(--line2);padding:7px;backdrop-filter:blur(8px)}
+  .mobilebar button{flex:1;border:1px solid var(--line2);background:#0b1220;color:var(--bone2);
+    font:inherit;font-size:11.5px;padding:8px 4px;cursor:pointer}
+  .mobilebar button.gold{border-color:var(--gold);color:var(--gold2)}
+  .heatgroup{padding:12px 13px 0}
+}
+</style>
 </head>
 <body>
 
@@ -411,6 +477,8 @@ tbody tr:hover .chev{color:var(--gold2);transform:translateX(3px)}
       <div class="mono hide-m" id="ts">2026-11-15 12:20:07 +08:00</div>
       <div class="spacer"></div>
       <button class="badge hide-m" id="fogbtn">氛围 开</button>
+      <div class="badge hide-m" id="nextup">下轮 --:--</div>
+      <button class="badge" id="refreshbtn" title="重新加载最新数据">↻ 刷新</button>
       <div class="badge hide-m">每 3 小时</div>
       <div class="badge" id="online">— 条真活</div>
     </div>
@@ -419,10 +487,23 @@ tbody tr:hover .chev{color:var(--gold2);transform:translateX(3px)}
     <section class="view on" id="v-sub">
       <div class="h"><h2>订阅中心</h2><span class="rule"></span><span class="tag">Subscriptio</span></div>
       <div class="stats">
-        <div class="plate stat"><div class="k">本轮真连通过</div><div class="v" id="s1">0</div><div class="d">204 + 256KB 下载实测</div></div>
-        <div class="plate stat"><div class="k">精选节点</div><div class="v" id="s2">0<small>条</small></div><div class="d">连续真活 ≥6 轮</div></div>
-        <div class="plate stat"><div class="k">平均延迟</div><div class="v" id="s3">0<small>ms</small></div><div class="d">GitHub 机房真连 204 往返</div></div>
+        <div class="plate stat"><div class="k">全量入榜</div><div class="v" id="s1">0</div><div class="d" id="s1d">真连通过 — 条</div></div>
+        <div class="plate stat"><div class="k">精选节点</div><div class="v" id="s2">0<small>条</small></div><div class="d">连续真活 ≥6 轮 · 按地区补齐</div></div>
+        <div class="plate stat"><div class="k">平均延迟（机房）</div><div class="v" id="s3">0<small>ms</small></div><div class="d">GitHub 美国机房→节点 RTT，非本机</div></div>
         <div class="plate stat"><div class="k">本轮新增</div><div class="v" id="s4">0</div><div class="d">首次通过真连</div></div>
+      </div>
+
+      <div class="plate panel" style="margin-bottom:20px">
+        <div class="ph">本轮测活漏斗 · Probatio</div>
+        <div class="funnel">
+          <div id="funnel"></div>
+          <div>
+            <div class="ph" style="margin-bottom:4px">地区分布 · Regiones</div>
+            <div id="regionbars"></div>
+            <div class="protoline" id="protobars"></div>
+          </div>
+        </div>
+        <div class="hint" id="funnelnote" style="margin-top:8px"></div>
       </div>
 
       <div class="subwrap">
@@ -430,6 +511,12 @@ tbody tr:hover .chev{color:var(--gold2);transform:translateX(3px)}
           <div class="subtabs" id="subtabs">
             <button class="on" data-tier="full">全量订阅<em id="tFull">0</em></button>
             <button data-tier="best">精选订阅<em id="tBest">0</em></button>
+          </div>
+          <div class="regtabs" id="regtabs">
+            <button class="fmt on" data-reg="all">全部地区<em id="rAll">0</em></button>
+            <button class="fmt" data-reg="asia">亚洲优先<em id="rAsia">0</em></button>
+            <button class="fmt" data-reg="us">北美<em id="rUs">0</em></button>
+            <button class="fmt" data-reg="eu">欧洲<em id="rEu">0</em></button>
           </div>
           <div class="fmtrow" id="fmtrow">
             <button class="fmt on" data-fmt="clash">Clash / Mihomo</button>
@@ -445,8 +532,10 @@ tbody tr:hover .chev{color:var(--gold2);transform:translateX(3px)}
             <code id="submirror" style="color:var(--bone2)">镜像：加载中…</code>
             <button class="btn" id="copymirror" style="border-color:var(--blue2);background:rgba(45,95,158,.16);color:#a8cdf0">复制镜像</button>
           </div>
+          <div class="submeta" id="submeta">加载中…</div>
           <div class="hint">
             <b>订阅地址：</b>手机和电脑填同一个就行，客户端会自动拉取最新一轮的真连结果，不用在本机测速。<br>
+            <b>分地区：</b>上方可切换 亚洲优先 / 北美 / 欧洲，手机想优先走亚洲就选「亚洲优先」那份，格式不变。<br>
             <b>Clash Verge Rev / Mihomo Party / Stash：</b>选 Clash / Mihomo 那份；<b>Karing：</b>配置 → 添加订阅 → 粘贴地址 → 自动更新 360 分钟。<br>
             <b>v2rayNG / 小火箭 Shadowrocket / v2rayN：</b>选 Base64 通用那份。<br>
             <b>sing-box 官方客户端 / NekoBox：</b>选 sing-box 那份。<br>
@@ -461,11 +550,13 @@ tbody tr:hover .chev{color:var(--gold2);transform:translateX(3px)}
         <div class="plate qrside">
           <canvas id="qrcv" width="150" height="150"></canvas>
           <span id="qrtxt">扫码导入</span>
+          <span id="nextsub" style="letter-spacing:.04em;text-transform:none;font-family:ui-monospace,Consolas,monospace">下轮 --:--</span>
         </div>
       </div>
 
       <div class="note">
-        <b>精选 vs 全量：</b>全量 = 本轮经 sing-box 真连 204 通过、且 256KB 下载 ≥ 30KB/s 的节点（按真连延迟排序，最多 250 条）；精选 = 其中连续真活 ≥ 6 轮（约 18 小时）的节点（最多 50 条，不足 10 条时用全量最快节点垫位）。延迟是 GitHub Actions 机房到节点的真连耗时，不是你的本机延迟，仅供参考。
+        <b>精选 vs 全量：</b>全量 = 本轮经 sing-box 真连 204 通过、且 256KB 下载 ≥ 30KB/s 的节点，按地区配额（亚洲 110 / 北美 60 / 欧洲 40 / 其他 40）和综合分（延迟 + 近 5 轮波动 + 速度）挑最多 250 条；同一域名/出口 IP/ASN 和协议占比都有上限，避免被单一机房刷屏。精选 = 其中连续真活 ≥ 6 轮（约 18 小时）的节点，最多 50 条，按地区比例补齐。<br>
+        <b>延迟口径：</b>延迟是 GitHub Actions 美国机房到节点的真连耗时，不是你的手机/本机真实延迟；不同地区节点在页面上延迟有差异主要来自测点位置，入手后以本地体验为准。
       </div>
     </section>
 
@@ -479,11 +570,19 @@ tbody tr:hover .chev{color:var(--gold2);transform:translateX(3px)}
         <button data-t="vet">在役精锐<em id="cVet">0</em></button>
       </div>
 
+      <div class="regchips" id="regchips"></div>
+
       <div class="filters">
         <div class="search"><input id="q" placeholder="搜索地区 / 地址 / ASN / 端口…"></div>
         <button class="chip on" data-f="all">全部类别</button>
         <button class="chip" data-f="public">公益聚合</button>
         <button class="chip" data-f="free">公开免费</button>
+      </div>
+
+      <div class="xchips" id="xchips">
+        <button class="chip" data-x="notcf">只看非 Cloudflare</button>
+        <button class="chip" data-x="best">只看精选</button>
+        <button class="chip" data-x="speed">只看有下载速度</button>
       </div>
 
       <div class="protorow" id="protorow">
@@ -497,25 +596,39 @@ tbody tr:hover .chev{color:var(--gold2);transform:translateX(3px)}
         <button class="pchip" data-p="tuic">tuic</button>
       </div>
 
+      <div class="sortrow">
+        <span>排序</span>
+        <select id="sortsel">
+          <option value="score">综合推荐（延迟 + 波动 + 速度）</option>
+          <option value="rtt">延迟最低</option>
+          <option value="speed">下载最快</option>
+          <option value="streak">连续存活最久</option>
+          <option value="srcs">收录源最多</option>
+        </select>
+        <span id="listcount"></span>
+      </div>
+
       <div class="tablewrap">
         <table>
           <thead><tr>
             <th>地区</th>
             <th>地址</th>
-            <th class="sortable" data-s="rtt">延迟<span class="ar">↕</span></th>
-            <th>类型</th>
-            <th>类别</th>
-            <th class="sortable" data-s="streak">连续存活<span class="ar">↕</span></th>
+            <th class="sortable" data-s="score">综合分<span class="ar">↕</span></th>
+            <th class="sortable" data-s="speed">速度<span class="ar">↕</span></th>
+            <th>协议</th>
+            <th>标签</th>
+            <th class="sortable" data-s="streak">存活<span class="ar">↕</span></th>
             <th class="sortable" data-s="srcs">收录源<span class="ar">↕</span></th>
             <th></th>
           </tr></thead>
           <tbody id="rows"></tbody>
         </table>
       </div>
+      <button class="loadmore" id="loadmore" style="display:none">加载更多</button>
 
       <div class="note">
-        <b>点表头可排序</b>（延迟 / 连续存活 / 收录源）。免费节点里「活得久」比「延迟低」更值钱，建议先按连续存活排。<br>
-        <b>点任意一行</b>查看原始分享链接、单节点 YAML、出口 IP 与下载速度；链接均为源仓库原样内容，未做任何改写。
+        <b>筛选与排序：</b>点地区标签可按国家多选；「综合推荐」不是只看延迟，会把近 5 轮波动和下载速度算进去；也可按延迟、速度、存活、收录源排序。默认每页 60 条，手机端自动切成卡片式列表。<br>
+        <b>点任意一行</b>查看原始分享链接、单节点二维码、兼容客户端、近 5 轮延迟折线和出口 IP；链接均为源仓库原样内容，未做任何改写。
       </div>
     </section>
 
@@ -531,6 +644,11 @@ tbody tr:hover .chev{color:var(--gold2);transform:translateX(3px)}
           <button class="btn" id="dcopy">复制完整链接</button>
           <button class="btn" id="dyaml" style="border-color:var(--blue2);background:rgba(45,95,158,.18);color:#a8cdf0">复制单节点 YAML</button>
         </div>
+        <div class="compat" id="dcompat"></div>
+        <div class="dqr">
+          <canvas id="dqrcv" width="150" height="150"></canvas>
+          <div class="t" id="dqrtxt">单节点二维码：手机扫码导入</div>
+        </div>
       </div>
 
       <div class="grid2">
@@ -540,8 +658,9 @@ tbody tr:hover .chev{color:var(--gold2);transform:translateX(3px)}
 
       <div class="plate panel" style="margin-bottom:16px">
         <div class="ph">性能与寿命 · Vita</div>
-        <div class="perf">
-          <div class="p"><div class="k">当前延迟</div><div class="v" id="dRtt">—</div></div>
+        <div class="perf four">
+          <div class="p"><div class="k">当前延迟（机房）</div><div class="v" id="dRtt">—</div></div>
+          <div class="p"><div class="k">近5轮波动</div><div class="v" id="dJit">—</div></div>
           <div class="p"><div class="k">连续存活</div><div class="v" id="dStreak">—</div></div>
           <div class="p"><div class="k">下载速度</div><div class="v" id="dSpeed">—</div></div>
         </div>
@@ -564,7 +683,7 @@ tbody tr:hover .chev{color:var(--gold2);transform:translateX(3px)}
     <section class="view" id="v-heat">
       <div class="h"><h2>延迟热力</h2><span class="rule"></span><span class="tag">Latentia</span></div>
       <div class="plate">
-        <div class="heatgrid" id="heat"></div>
+        <div class="heatwrap" id="heat"></div>
         <div class="legend">
           <span class="sq" style="background:#12212e"></span>离线
           <span class="sq" style="background:#3f6d63"></span>&lt;200ms
@@ -572,7 +691,7 @@ tbody tr:hover .chev{color:var(--gold2);transform:translateX(3px)}
           <span class="sq" style="background:#7a3325"></span>&gt;500ms
         </div>
       </div>
-      <div class="note"><b>说明：</b>每格代表一条本轮真连通过的节点，按真连延迟从低到高取前 96 条；悬停查看地区与延迟。失效节点不显示。</div>
+      <div class="note"><b>说明：</b>热力图按亚洲 / 北美 / 欧洲 / 其他分组，每组内按综合分排序；每格代表一条本轮真连通过的节点，悬停查看地区、延迟、近 5 轮波动和存活轮数，点击直接进详情。延迟为 GitHub 机房测点到节点的 RTT，不是本机延迟。</div>
     </section>
 
     <!-- ========== IV 日志 ========== -->
@@ -617,16 +736,24 @@ tbody tr:hover .chev{color:var(--gold2);transform:translateX(3px)}
 </div>
 <div class="pb-hint" id="pbHint">浏览器拦截了自动播放 · 点一下或移动鼠标即响</div>
 
+<div class="mobilebar" id="mobilebar">
+  <button id="mcopy" class="gold">复制当前订阅</button>
+  <button onclick="go('list')">节点总表</button>
+  <button id="mrefresh">刷新</button>
+</div>
+
 <script src="data/nodes.js"></script>
 <script>
 /* ================= 空骨架（真实数据由 data/nodes.js 注入） ================= */
 const MOCK = {
   updated:"—",
-  stats:{full:0, best:0, avg:0, added:0},
+  stats:{full:0, best:0, avg:0, added:0, passed:0, dedup:0, tcp:0, tested:0, buckets:{asia:0,us:0,eu:0,other:0}, intervalHours:3},
   nodes:[],
   log:[],
   srcdrop:[],
-  sources:[]
+  sources:[],
+  regions:[],
+  funnel:{}
 };
 
 /* 构建产物注入：data/nodes.js 会定义 window.__NODES__ */
@@ -638,6 +765,8 @@ if (typeof window !== "undefined" && window.__NODES__ && Array.isArray(window.__
   if (Array.isArray(R.sources)) MOCK.sources = R.sources;
   if (Array.isArray(R.log))     MOCK.log = R.log;
   if (Array.isArray(R.srcdrop)) MOCK.srcdrop = R.srcdrop;
+  if (Array.isArray(R.regions)) MOCK.regions = R.regions;
+  if (R.funnel) MOCK.funnel = R.funnel;
   document.documentElement.dataset.live = "1";
 }
 /* ================= 亚空间风暴：四神色涡旋 ================= */
@@ -1015,30 +1144,48 @@ const fmt=n=>n.toLocaleString("en-US");
 const rttClass=v=>v<200?"g":v<500?"y":"r";
 const rttPct=v=>Math.min(100,Math.max(6,v/800*100))+"%";
 const protoCls=p=>(p==="hysteria2"||p==="tuic")?"hy":(p==="ss"?"ssh":"");
+const ASIA_SET=new Set(["HK","TW","JP","SG","KR","MO","MY","TH","VN","PH","ID","IN","KH","LA","MM","MN","BN","AU","NZ"]);
+const US_SET=new Set(["US","CA","MX"]);
+const EU_SET=new Set(["GB","DE","FR","NL","FI","SE","NO","DK","PL","CH","AT","BE","IE","IT","ES","PT","CZ","SK","HU","RO","BG","GR","RS","HR","SI","LT","LV","EE","IS","LU","MT","CY","UA","MD","AL","BA","MK","ME","XK","BY","RU","TR"]);
+function bucketOfCode(c){ c=(c||"").toUpperCase(); return ASIA_SET.has(c)?"asia":US_SET.has(c)?"us":EU_SET.has(c)?"eu":"other"; }
+MOCK.nodes.forEach(n=>{
+  n.bucket=n.bucket||bucketOfCode(n.flag);
+  n.speed=n.speed||0;
+  n.rtts=Array.isArray(n.rtts)&&n.rtts.length?n.rtts:[n.rtt||0];
+  n.jitter=n.jitter!=null?n.jitter:(n.rtts.length>1?Math.max(...n.rtts)-Math.min(...n.rtts):0);
+  n.score=n.score!=null?n.score:Math.round((n.rtt||0)+0.4*n.jitter);
+});
 
 /* ================= 订阅区 ================= */
 const SUB_BASE="https://USERNAME.github.io/nodes/sub/";
 const MIRROR_BASE="__MIRROR_BASE__";
 const FORMATS={ clash:"clash.yaml", base64:"base64.txt", singbox:"singbox.json" };
-let curTier="full", curFmt="clash";
-function subFile(tier,fmt){
-  const f=FORMATS[fmt];
-  if(fmt==="clash") return (tier==="best" ? "clash-best.yaml" : "clash.yaml");
-  return (tier==="best" ? f.replace(".", "-best.") : f);
+const REG_LABEL={all:"全部地区",asia:"亚洲优先",us:"北美",eu:"欧洲"};
+let curTier="full", curFmt="clash", curReg="all";
+function subFile(tier,fmt,reg){
+  reg=reg||curReg;
+  if(reg==="all"){
+    if(fmt==="clash") return tier==="best" ? "clash-best.yaml" : "clash.yaml";
+    return tier==="best" ? FORMATS[fmt].replace(".", "-best.") : FORMATS[fmt];
+  }
+  return `${fmt}-${reg}${tier==="best"?"-best":""}.${fmt==="clash"?"yaml":fmt==="base64"?"txt":"json"}`;
 }
-function subUrl(tier,fmt){ return SUB_BASE + subFile(tier,fmt); }
-function mirrorUrl(tier,fmt){ return MIRROR_BASE ? MIRROR_BASE + subFile(tier,fmt) : ""; }
+function subUrl(tier,fmt,reg){ return SUB_BASE + subFile(tier,fmt,reg); }
+function mirrorUrl(tier,fmt,reg){ return MIRROR_BASE ? MIRROR_BASE + subFile(tier,fmt,reg) : ""; }
 function importDeepLink(fmt,u){
   if(fmt==="clash") return "clash://install-config?url="+encodeURIComponent(u);
   if(fmt==="singbox") return "sing-box://import-remote-profile?url="+encodeURIComponent(u);
   return "v2rayng://install-sub?url="+encodeURIComponent(u);
 }
 function paintSub(){
-  const u=subUrl(curTier,curFmt);
-  const m=mirrorUrl(curTier,curFmt);
+  const u=subUrl(curTier,curFmt), m=mirrorUrl(curTier,curFmt);
   $("#suburl").textContent=u;
   $("#submirror").textContent = m ? ("镜像："+m) : "镜像：未配置";
-  $("#qrtxt").textContent = curFmt==="clash" ? "扫码导入 · Clash" : (curFmt==="base64" ? "扫码导入 · Base64" : "sing-box 需粘贴");
+  $("#qrtxt").textContent = (curFmt==="clash" ? "扫码导入 · Clash" : (curFmt==="base64" ? "扫码导入 · Base64" : "sing-box 需粘贴")) + (curReg!=="all" ? " · "+REG_LABEL[curReg] : "");
+  const list=MOCK.nodes.filter(n=>(curTier!=="best"||n.isBest||n.streak>=6)&&(curReg==="all"||n.bucket===curReg));
+  const avg=list.length?Math.round(list.reduce((s,n)=>s+(n.rtt||0),0)/list.length):0;
+  const fmtName=curFmt==="clash"?"Clash / Mihomo":curFmt==="base64"?"Base64 通用":"sing-box";
+  $("#submeta").textContent=`${MOCK.updated} 更新 · ${REG_LABEL[curReg]} · ${curTier==="best"?"精选":"全量"} · ${list.length} 条 · 机房均延迟 ${avg}ms · 格式：${fmtName}`;
   if(curFmt==="singbox"){
     const c=$("#qrcv"), ctx=c.getContext("2d");
     ctx.fillStyle="#f2ede1"; ctx.fillRect(0,0,c.width,c.height);
@@ -1054,6 +1201,11 @@ $("#subtabs").addEventListener("click",e=>{
   document.querySelectorAll("#subtabs button").forEach(x=>x.classList.remove("on"));
   b.classList.add("on"); curTier=b.dataset.tier; paintSub();
 });
+$("#regtabs").addEventListener("click",e=>{
+  const b=e.target.closest("button[data-reg]"); if(!b) return;
+  document.querySelectorAll("#regtabs button").forEach(x=>x.classList.remove("on"));
+  b.classList.add("on"); curReg=b.dataset.reg; paintSub();
+});
 $("#fmtrow").addEventListener("click",e=>{
   const b=e.target.closest("button[data-fmt]"); if(!b) return;
   document.querySelectorAll("#fmtrow .fmt").forEach(x=>x.classList.remove("on"));
@@ -1066,87 +1218,161 @@ $("#importbtn").onclick=e=>{
   const a=document.createElement("a"); a.href=importDeepLink(curFmt,u); a.style.display="none"; document.body.appendChild(a); a.click(); document.body.removeChild(a);
   const o=e.target.textContent; e.target.textContent="已唤起客户端"; setTimeout(()=>e.target.textContent=o,1600);
 };
+$("#refreshbtn").onclick=()=>location.reload();
+$("#mrefresh").onclick=()=>location.reload();
+$("#mcopy").onclick=e=>copy(subUrl(curTier,curFmt),e.target);
 
 /* ================= 统计 ================= */
 $("#ts").textContent=String(MOCK.updated||"—").includes("+08")?MOCK.updated:(MOCK.updated+" +08:00");
 $("#online").textContent=fmt(MOCK.stats.full)+" 条真活";
 $("#s1").textContent=fmt(MOCK.stats.full);
+$("#s1d").textContent="真连通过 "+fmt(MOCK.stats.passed||0)+" 条 · 入榜上限 250";
 $("#s2").innerHTML=MOCK.stats.best+"<small>条</small>";
 $("#s3").innerHTML=MOCK.stats.avg+"<small>ms</small>";
 $("#s4").textContent=fmt(MOCK.stats.added);
 $("#tFull").textContent=MOCK.stats.full;
 $("#tBest").textContent=MOCK.stats.best;
+(function(){
+  const B=MOCK.stats.buckets||{};
+  $("#rAll").textContent=MOCK.stats.full;
+  $("#rAsia").textContent=B.asia||0;
+  $("#rUs").textContent=B.us||0;
+  $("#rEu").textContent=B.eu||0;
+})();
 if(document.documentElement.dataset.live==="1"){
   $("#buildTag").textContent="LIVE"; $("#buildState").textContent="";
   $("#buildSub").textContent="真连实测 · 自动同步 · "+fmt(MOCK.stats.dedup||0)+" 条去重";
 }
 paintSub();
+(function(){
+  const st=MOCK.stats||{};
+  const f=Object.assign({dedup:st.dedup||0,tcp:st.tcp||0,tested:st.tested||0,passed:st.passed||0,full:st.full||0}, MOCK.funnel||{});
+  const steps=[["候选去重",f.dedup,""],["TCP 预筛",f.tcp,""],["真连测试",f.tested,""],["真连达标",f.passed,""],["入榜数量",f.full,"gold"]];
+  const max=Math.max(1,f.dedup||f.full||1);
+  $("#funnel").innerHTML=steps.map(([k,v,c])=>`<div class="frow"><span class="lb">${k}</span><span class="track"><span class="fill ${c}" style="width:${Math.max(2,(v/max*100)).toFixed(1)}%"></span></span><span class="val">${fmt(v)} 条</span></div>`).join("");
+  let regs = Array.isArray(MOCK.regions)&&MOCK.regions.length ? MOCK.regions.slice() : [];
+  if(!regs.length){
+    const m={};
+    MOCK.nodes.forEach(n=>{ const k=n.flag||"??"; const it=m[k]||(m[k]={flag:k,region:n.region||"未知",bucket:n.bucket||"other",count:0}); it.count++; });
+    regs=Object.values(m);
+  }
+  regs.sort((a,b)=>b.count-a.count);
+  const maxR=Math.max(1,...regs.map(r=>r.count));
+  $("#regionbars").innerHTML = regs.length ? regs.slice(0,14).map(r=>`<div class="rbar" title="${r.flag} ${r.region} · ${r.count} 条"><span class="nm">${r.flag} ${r.region}</span><span class="track"><span class="fill" style="width:${Math.max(3,r.count/maxR*100).toFixed(1)}%"></span></span><span class="ct">${r.count}</span></div>`).join("") : `<div style="font-size:11px;color:#5b6472">暂无数据</div>`;
+  const pm = Object.keys(st.protocols||{}).length ? st.protocols : MOCK.nodes.reduce((a,n)=>{a[n.proto]=(a[n.proto]||0)+1;return a;},{});
+  $("#protobars").innerHTML = `<span style="font-size:9.5px;letter-spacing:.18em;color:var(--bone3)">协议构成</span>` + Object.entries(pm).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<span class="pchip">${k} ${v}</span>`).join("");
+  $("#funnelnote").textContent=`测活流程：${fmt(f.dedup)} 条去重候选 → TCP 预筛剩 ${fmt(f.tcp)} 条 → 真正走 sing-box 204 + 256KB 下载测了 ${fmt(f.tested)} 条 → 真连达标 ${fmt(f.passed)} 条 → 按地区配额与综合分入选 ${fmt(f.full)} 条。`;
+})();
+(function(){
+  const iv=((MOCK.stats&&MOCK.stats.intervalHours)||3)*3600000;
+  function tick(){
+    const now=Date.now();
+    const next=(Math.floor(now/iv)+1)*iv;
+    const d=Math.max(0,next-now), h=Math.floor(d/3600000), m=Math.floor(d%3600000/60000), s=Math.floor(d%60000/1000);
+    const p=x=>String(x).padStart(2,"0");
+    $("#nextup").textContent=`下轮 ${p(h)}:${p(m)}`;
+    $("#nextsub").textContent=`下轮自动跑测 ${p(h)}:${p(m)}:${p(s)}`;
+  }
+  tick(); setInterval(tick,1000);
+})();
 
 /* ================= 总表 ================= */
-let tierSel="all", catSel="all", protoSel="all", kw="", sortKey=null, sortDir=1;
-
-function nodeSrcCount(n){ return n.srcs.length; }
-function renderRows(){
-  let list=MOCK.nodes.filter(n=>{
-    const okT = tierSel==="all" || (tierSel==="new"&&n.isNew) || (tierSel==="vet"&&n.streak>=6);
-    const okC = catSel==="all" || n.cat===catSel;
-    const okP = protoSel==="all" || n.proto===protoSel;
-    const hay=(n.region+n.note+n.host+n.proto+n.catTxt+n.asn+" "+n.port).toLowerCase();
-    const okK = !kw || hay.includes(kw);
-    return okT&&okC&&okP&&okK;
-  });
-  if(sortKey){
-    list=list.slice().sort((a,b)=>{
-      const va = sortKey==="rtt" ? a.rtt : (sortKey==="streak" ? a.streak : nodeSrcCount(a));
-      const vb = sortKey==="rtt" ? b.rtt : (sortKey==="streak" ? b.streak : nodeSrcCount(b));
-      return (va-vb)*sortDir;
+let tierSel="all", catSel="all", protoSel="all", kw="", sortKey="score", sortDir=1, regSel=new Set(), extra={}, shown=60;
+const PAGE=60;
+function nodeSrcCount(n){ return (n.srcs||[]).length; }
+(function(){
+  const counts={};
+  MOCK.nodes.forEach(n=>{ const k=n.flag||"??"; counts[k]=(counts[k]||0)+1; });
+  const arr=Object.entries(counts).sort((a,b)=>b[1]-a[1]);
+  $("#regchips").innerHTML=`<button class="regchip on" data-region="all">全部 ${MOCK.nodes.length}</button>`+arr.map(([k,v])=>`<button class="regchip" data-region="${k}">${k} ${v}</button>`).join("");
+  document.querySelectorAll("#regchips .regchip").forEach(b=>b.onclick=()=>{
+    const k=b.dataset.region;
+    if(k==="all") regSel.clear(); else { if(regSel.has(k)) regSel.delete(k); else regSel.add(k); }
+    document.querySelectorAll("#regchips .regchip").forEach(x=>{
+      if(x.dataset.region==="all") x.classList.toggle("on", regSel.size===0);
+      else x.classList.toggle("on", regSel.has(x.dataset.region));
     });
-  }
-  $("#rows").innerHTML=list.map(n=>`<tr data-id="${n.id}">
-    <td data-l="地区"><div class="region"><span class="flag">${n.flag}</span>
-      <span class="nm">${n.region}${n.isNew?'<span class="newtag">NEW</span>':""}<em>${n.note}</em></span></div></td>
-    <td data-l="地址"><span class="addr">${n.host}:${n.port}</span></td>
-    <td data-l="延迟"><div class="rtt"><span class="bar"><i class="${rttClass(n.rtt)}" style="width:${rttPct(n.rtt)}"></i></span>
-      <span class="rttval">${n.rtt}ms</span></div></td>
-    <td data-l="类型"><span class="proto ${protoCls(n.proto)}">${n.proto}</span></td>
-    <td data-l="类别"><span class="cat ${n.cat}">${n.catTxt}</span></td>
-    <td data-l="连续存活"><span class="streak"><b>${n.streak}</b> 轮</span></td>
-    <td data-l="收录源"><span class="streak">${nodeSrcCount(n)}<span style="color:#6b7585">/${MOCK.sources.length||"—"}</span></span></td>
-    <td><span class="chev">›</span></td>
-  </tr>`).join("") || `<tr><td colspan="8" style="padding:26px;text-align:center;color:#5b6472">${MOCK.nodes.length?"无匹配节点":"暂无真连通过节点，等待 GitHub Actions 首次运行"}</td></tr>`;
+    shown=PAGE; renderRows();
+  });
+})();
+function filteredList(){
+  let list=MOCK.nodes.filter(n=>{
+    const okT=tierSel==="all"||(tierSel==="new"&&n.isNew)||(tierSel==="vet"&&(n.isBest||n.streak>=6));
+    const okC=catSel==="all"||n.cat===catSel;
+    const okP=protoSel==="all"||n.proto===protoSel;
+    const okR=!regSel.size||regSel.has(n.flag);
+    const okX=(!extra.notcf||!n.isCF)&&(!extra.best||n.isBest||n.streak>=6)&&(!extra.speed||(n.speed||0)>=30);
+    const hay=(n.region+n.note+n.host+n.proto+n.catTxt+n.asn+" "+(n.port||"")+" "+(n.flag||"")).toLowerCase();
+    return okT&&okC&&okP&&okR&&okX&&(!kw||hay.includes(kw));
+  });
+  list.sort((a,b)=>{
+    if(sortKey==="rtt") return ((a.rtt||0)-(b.rtt||0))*sortDir;
+    if(sortKey==="score") return (((a.score!=null?a.score:a.rtt)||0)-((b.score!=null?b.score:b.rtt)||0))*sortDir;
+    const get=n=>sortKey==="speed"?(n.speed||0):sortKey==="streak"?(n.streak||0):nodeSrcCount(n);
+    return (get(b)-get(a))*sortDir;
+  });
+  return list;
+}
+function renderRows(){
+  const list=filteredList();
+  const total=list.length, view=list.slice(0,shown);
+  $("#listcount").textContent=`共 ${total} 条 · 已显示 ${Math.min(shown,total)} 条`;
+  $("#rows").innerHTML=view.map(n=>{
+    const best=n.isBest||n.streak>=6;
+    return `<tr data-id="${n.id}">
+    <td class="c-reg" data-l="地区"><div class="region"><span class="flag">${n.flag}</span>
+      <span class="nm">${n.region}${n.isNew?'<span class="newtag">NEW</span>':""}${best?'<span class="newtag" style="background:var(--ok);color:#06110f">精选</span>':""}<em>${n.note}</em></span></div></td>
+    <td class="c-addr" data-l="地址"><span class="addr">${n.host}:${n.port}</span></td>
+    <td class="c-rtt" data-l="延迟"><div class="rtt"><span class="bar"><i class="${rttClass(n.rtt)}" style="width:${rttPct(n.rtt)}"></i></span>
+      <span class="rttval">${n.rtt}ms</span></div>${n.jitter?`<span style="font-size:9.5px;color:#6b7585;font-family:ui-monospace,monospace">±${n.jitter}ms</span>`:""}</td>
+    <td class="c-speed" data-l="速度"><span class="streak">${Math.round(n.speed||0)}<span style="color:#6b7585"> KB/s</span></span></td>
+    <td class="c-proto" data-l="协议"><span class="proto ${protoCls(n.proto)}">${n.proto}</span></td>
+    <td class="c-tag" data-l="标签"><span class="cat ${n.cat}">${n.catTxt}</span>${n.isCF?' <span class="proto" style="border-color:#5a4a2a;color:#c9a45c">CF</span>':""}</td>
+    <td class="c-streak" data-l="连续存活"><span class="streak"><b>${n.streak}</b> 轮</span></td>
+    <td class="c-src" data-l="收录源"><span class="streak">${nodeSrcCount(n)}<span style="color:#6b7585">/${MOCK.sources.length||"—"}</span></span></td>
+    <td class="c-chev"><span class="chev">›</span></td>
+  </tr>`;
+  }).join("") || `<tr><td colspan="9" style="padding:26px;text-align:center;color:#5b6472">${MOCK.nodes.length?"无匹配节点，放宽筛选项试试":"暂无真连通过节点，等待 GitHub Actions 首次运行"}</td></tr>`;
   document.querySelectorAll("#rows tr[data-id]").forEach(tr=>tr.onclick=()=>openDetail(+tr.dataset.id));
+  const lm=$("#loadmore");
+  if(total>shown){ lm.style.display="block"; lm.textContent=`加载更多（剩余 ${total-shown} 条）`; } else lm.style.display="none";
   $("#cAll").textContent=MOCK.nodes.length;
   $("#cNew").textContent=MOCK.nodes.filter(n=>n.isNew).length;
-  $("#cVet").textContent=MOCK.nodes.filter(n=>n.streak>=6).length;
+  $("#cVet").textContent=MOCK.nodes.filter(n=>n.isBest||n.streak>=6).length;
+}
+$("#loadmore").onclick=()=>{ shown+=PAGE; renderRows(); };
+function bindFilter(){ shown=PAGE; renderRows(); }
+function syncSortUI(){
+  const sel=$("#sortsel"); if(sel && [...sel.options].some(o=>o.value===sortKey)) sel.value=sortKey;
+  document.querySelectorAll("thead th.sortable").forEach(x=>{
+    const ar=x.querySelector(".ar");
+    if(x.dataset.s===sortKey){ x.classList.remove("asc","desc"); x.classList.add(sortDir>0?"asc":"desc"); ar.textContent=sortDir>0?"↑":"↓"; }
+    else { x.classList.remove("asc","desc"); if(ar) ar.textContent="↕"; }
+  });
 }
 document.querySelectorAll("#tier button").forEach(b=>b.onclick=()=>{
   document.querySelectorAll("#tier button").forEach(x=>x.classList.remove("on"));
-  b.classList.add("on"); tierSel=b.dataset.t; renderRows();
+  b.classList.add("on"); tierSel=b.dataset.t; bindFilter();
 });
 document.querySelectorAll(".chip[data-f]").forEach(c=>c.onclick=()=>{
   document.querySelectorAll(".chip[data-f]").forEach(x=>x.classList.remove("on"));
-  c.classList.add("on"); catSel=c.dataset.f; renderRows();
+  c.classList.add("on"); catSel=c.dataset.f; bindFilter();
 });
-document.querySelectorAll(".pchip").forEach(c=>c.onclick=()=>{
-  document.querySelectorAll(".pchip").forEach(x=>x.classList.remove("on"));
-  c.classList.add("on"); protoSel=c.dataset.p; renderRows();
+document.querySelectorAll(".pchip[data-p]").forEach(c=>c.onclick=()=>{
+  document.querySelectorAll(".pchip[data-p]").forEach(x=>x.classList.remove("on"));
+  c.classList.add("on"); protoSel=c.dataset.p; bindFilter();
+});
+document.querySelectorAll("#xchips .chip").forEach(c=>c.onclick=()=>{
+  c.classList.toggle("on"); extra[c.dataset.x]=c.classList.contains("on"); bindFilter();
 });
 document.querySelectorAll("thead th.sortable").forEach(th=>th.onclick=()=>{
   const k=th.dataset.s;
   if(sortKey===k){ sortDir=-sortDir; } else { sortKey=k; sortDir=1; }
-  document.querySelectorAll("thead th.sortable").forEach(x=>{
-    x.classList.remove("asc","desc");
-    if(x.dataset.s===sortKey) x.classList.add(sortDir>0?"asc":"desc");
-  });
-  document.querySelectorAll("thead th.sortable .ar")[0];
-  document.querySelectorAll("thead th.sortable").forEach(x=>{
-    const ar=x.querySelector(".ar");
-    if(x.dataset.s===sortKey) ar.textContent = sortDir>0 ? "↑" : "↓";
-    else ar.textContent="↕";
-  });
-  renderRows();
+  syncSortUI(); bindFilter();
 });
-$("#q").oninput=e=>{ kw=e.target.value.trim().toLowerCase(); renderRows(); };
+$("#sortsel").onchange=e=>{ sortKey=e.target.value; sortDir=1; syncSortUI(); bindFilter(); };
+$("#q").oninput=e=>{ kw=e.target.value.trim().toLowerCase(); bindFilter(); };
+syncSortUI();
 renderRows();
 
 /* ================= 详情 ================= */
@@ -1198,9 +1424,12 @@ function openDetail(id){
     <dt>路径</dt><dd>${n.path}</dd>
     <dt>端口</dt><dd>${n.port}</dd>`;
   $("#dRtt").innerHTML=`${n.rtt}<small>ms</small>`;
+  $("#dJit").innerHTML=`${Math.round(n.jitter||0)}<small>ms</small>`;
   $("#dStreak").innerHTML=`${n.streak}<small>轮</small>`;
   $("#dSpeed").innerHTML=`${Math.round(n.speed||0)}<small>KB/s</small>`;
   $("#dspark").innerHTML=spark(n.rtts && n.rtts.length ? n.rtts : [n.rtt]);
+  const compat=n.compat || (["vless","vmess","ss","trojan"].includes(n.proto) ? ["Clash","v2rayN","v2rayNG","NekoBox","sing-box"] : ["Mihomo 内核","sing-box"]);
+  $("#dcompat").innerHTML=`<span style="border-color:var(--gold);color:var(--gold2)">协议兼容</span>`+compat.map(c=>`<span>${c}</span>`).join("");
   $("#dsrc").innerHTML=n.srcs.map(s=>`<div class="srcrow"><span class="r">${s.repo}</span><span class="s">★ ${s.star}</span></div>`).join("");
   $("#drisk").innerHTML=n.risk.map(r=>`<div class="rk ${r.lv}">
       <span class="ico">${r.lv==="hi"?"▲":r.lv==="md"?"●":"▼"}</span><span class="tx">${r.t}</span></div>`).join("");
@@ -1213,18 +1442,43 @@ function openDetail(id){
   document.querySelectorAll("#dasn .asnrow").forEach(r=>r.onclick=()=>openDetail(+r.dataset.jump));
   $("#dcopy").onclick=e=>copy(link,e.target);
   $("#dyaml").onclick=e=>copy(toYaml(n),e.target);
+  (function(){
+    const cv=$("#dqrcv"), tx=$("#dqrtxt");
+    if(!cv||!cv.getContext) return;
+    const raw=(link||"").trim();
+    if(raw && raw.length<=104){
+      try{ QR.draw(cv,raw); tx.textContent="单节点二维码：手机扫码直接导入（原始分享链接）"; return; }catch(e){}
+    }
+    const deep=location.origin+location.pathname+"#n"+n.id;
+    try{
+      QR.draw(cv,deep);
+      tx.textContent="链接较长，无法把整段链接编进二维码：手机扫这个码会打开本节点页，在手机上点「复制完整链接 / 复制 YAML」即可导入";
+    }catch(e){ tx.textContent="暂无法生成二维码，请直接复制链接或 YAML"; }
+  })();
   go("detail");
 }
 
 /* ================= 热力 / 日志 / 源 ================= */
 (function(){
-  const g=$("#heat"); let h="";
-  const list=MOCK.nodes.slice().sort((a,b)=>a.rtt-b.rtt).slice(0,96);
-  for(const n of list){
-    const c=n.rtt<200?"#3f6d63":n.rtt<500?"#8c7430":"#7a3325";
-    h+=`<div class="heat" style="background:${c}" title="${n.region} · ${n.rtt}ms · ${n.proto}">${n.rtt}</div>`;
+  const g=$("#heat");
+  if(!MOCK.nodes.length){ g.innerHTML=`<div style="padding:22px;text-align:center;color:#5b6472;font-size:12px">暂无真连通过节点</div>`; return; }
+  const labels={asia:"亚洲优先",us:"北美",eu:"欧洲",other:"其他"};
+  const groups={asia:[],us:[],eu:[],other:[]};
+  MOCK.nodes.forEach(n=>{ (groups[n.bucket]||groups.other).push(n); });
+  let h="";
+  for(const b of ["asia","us","eu","other"]){
+    const list=(groups[b]||[]).slice().sort((x,y)=>(x.score!=null?x.score:x.rtt)-(y.score!=null?y.score:y.rtt));
+    if(!list.length) continue;
+    h+=`<div class="heatgroup"><h4>${labels[b]} <em>${list.length} 条 · 按综合分排序</em></h4><div class="heatgrid">`;
+    for(const n of list){
+      const c=n.rtt<200?"#3f6d63":n.rtt<500?"#8c7430":"#7a3325";
+      const tip=`${n.flag} ${n.region} · ${n.rtt}ms · 近5轮波动±${n.jitter||0}ms · 存活${n.streak}轮 · ${n.proto}`;
+      h+=`<div class="heat" data-id="${n.id}" style="background:${c}" title="${tip}">${n.rtt}</div>`;
+    }
+    h+=`</div></div>`;
   }
-  g.innerHTML=h || `<div style="grid-column:1/-1;padding:22px;text-align:center;color:#5b6472;font-size:12px">暂无真连通过节点</div>`;
+  g.innerHTML=h;
+  g.querySelectorAll(".heat[data-id]").forEach(el=>el.onclick=()=>openDetail(+el.dataset.id));
 })();
 $("#logrows").innerHTML=MOCK.log.map(l=>`<div class="logrow">
   <span class="t">${l.t}</span><span class="a">+${fmt(l.add)} 新增</span>
@@ -1255,6 +1509,8 @@ $("#srclist").innerHTML=MOCK.sources.map(s=>`<div class="plate src">
 function go(v){
   document.querySelectorAll("section.view").forEach(s=>s.classList.toggle("on", s.id==="v-"+v));
   document.querySelectorAll("#nav button,#mnav button").forEach(b=>b.classList.toggle("on", b.dataset.v===v));
+  document.body.dataset.view=v;
+  try{ localStorage.setItem("nodarium_view",v); }catch(e){}
   if(location.hash!=="#"+v){ try{ history.replaceState(null,"","#"+v); }catch(e){} }
   window.scrollTo({top:0,behavior:"instant"});
 }
@@ -1311,7 +1567,12 @@ function copy(text,btn){
 /* ================= 深链 ================= */
 function applyHash(){
   const h=(location.hash||"").replace("#","");
-  if(!h) return;
+  if(!h){
+    let saved=""; try{ saved=localStorage.getItem("nodarium_view")||""; }catch(e){}
+    if(saved && ["sub","list","heat","log","src"].includes(saved)){ go(saved); return; }
+    document.body.dataset.view="sub";
+    return;
+  }
   if(h[0]==="n"){ const id=+h.slice(1); if(MOCK.nodes.some(x=>x.id===id)) return openDetail(id); }
   if(["sub","list","heat","log","src"].includes(h)) go(h);
 }

@@ -13,7 +13,13 @@
     "min_speed_kbps": 30,
     "best_min_streak": 6,
     "best_limit": 50,
-    "full_limit": 250
+    "full_limit": 250,
+    "region_quota": {"asia": 110, "us": 60, "eu": 40, "other": 40},
+    "best_region_quota": {"asia": 24, "us": 14, "eu": 8, "other": 4},
+    "max_per_host": 1,
+    "max_per_exit_ip": 3,
+    "max_per_asn": 20,
+    "proto_cap": {"vmess": 0.4, "ss": 0.3}
   },
   "output": {
     "user": "101-ABC",

@@ -27,7 +27,8 @@
 ├─ sub/                       # 订阅产物（自动生成）
 │  ├─ clash.yaml / clash-best.yaml
 │  ├─ base64.txt / base64-best.txt
-│  └─ singbox.json / singbox-best.json
+│  ├─ singbox.json / singbox-best.json
+│  └─ *-asia.* / *-us.* / *-eu.*（分地区订阅，全量与精选各有）
 ├─ data/                      # 页面数据 + 真活档案（自动生成）
 │  ├─ nodes.json / nodes.js   # 页面数据（node.js 给前端注入 window.__NODES__）
 │  ├─ state.json              # 真活档案：只保存本轮真连通过的节点（fp → 连续轮数/延迟历史/出口）
@@ -62,9 +63,10 @@
    - 经节点下载 256KB（`speed.cloudflare.com/__down?bytes=262144`，备选 cachefly），**低于 30 KB/s 剔除**
    - 访问 `cloudflare.com/cdn-cgi/trace` 取出口 IP / 国家，再批量查 ip-api 补 ASN / 运营方 / IP 类型（机房/宽带/未知）
 5. **剔除与留存**：每轮只把真连通过的节点写进 `data/state.json`；上一轮在、这一轮没过的节点直接消失（不保留墓碑），订单独缺不留
-6. **连续真活轮数（streak）**：连续多少轮都真连通过，掉一次就清零；`streak ≥ 6`（约 18 小时）进精选，最多 50 条，不足 10 条时用全量最快节点垫位
-7. **命名**：`国旗 + 出口地区 + 协议 + 指纹前 4 位`，重名自动加长指纹前缀，保证 250 条以内零重名
-8. **校验**：每轮用 `sing-box check` 验 JSON、`mihomo -t` 验 YAML（还会查重名），两类校验不过不让提交
+6. **地区配额与综合分**：全量最多 250 条，按地区配额（亚洲 110 / 北美 60 / 欧洲 40 / 其他 40）挑选，地区内按综合分（延迟 + 近 5 轮波动 ×0.4 − 速度加成）排序；同一域名只留 1 条、同一出口 IP 最多 3 条、同一 ASN 最多 20 条，协议占比 vmess ≤40%、ss ≤30%，避免被单一机房或单一协议刷屏。另生成 `asia / us / eu` 三套分地区订阅
+7. **连续真活轮数（streak）**：连续多少轮都真连通过，掉一次就清零；`streak ≥ 6`（约 18 小时）进精选，最多 50 条，按地区比例（24 / 14 / 8 / 4）补齐，不足 10 条时用全量节点按同样配额垫位
+8. **命名**：`国旗 + 出口地区 + 协议 + 指纹前 4 位`，重名自动加长指纹前缀，保证 250 条以内零重名
+9. **校验**：每轮用 `sing-box check` 验 JSON、`mihomo -t` 验 YAML（还会查重名），全部订阅文件（含分地区变体）都校验不过不让提交
 
 > 延迟与可用性是 **GitHub Actions 海外机房** 视角的真连结果，只能当参考：一个节点在机房能通，不代表你所在的国内网络/运营商也能握手；反过来机房到欧美节点 RTT 天然比国内高。建议结合「连续轮数」挑，连续活得久、延迟靠前的优先。
 
@@ -90,6 +92,9 @@
 | `probe.test_url` | 真连测活地址（要返回 204） | `http://www.gstatic.com/generate_204` |
 | `probe.speed_bytes` / `speed_timeout` / `min_speed_kbps` | 轻量下载大小、超时、最低下载速度 | 256KB / 10s / 30 KB/s |
 | `probe.best_min_streak` / `best_limit` / `full_limit` | 精选门槛、精选上限、全量上限 | 6 / 50 / 250 |
+| `probe.region_quota` / `best_region_quota` | 全量/精选按地区配额 | asia 110 / us 60 / eu 40 / other 40；精选 24/14/8/4 |
+| `probe.max_per_host` / `max_per_exit_ip` / `max_per_asn` | 单域名、单出口 IP、单 ASN 数量上限 | 1 / 3 / 20 |
+| `probe.proto_cap` | 协议占比上限 | vmess 0.4 / ss 0.3 |
 | `sources[].enable` | 单个源开关 | true |
 
 ---
@@ -119,7 +124,7 @@ SING_BOX_BIN=./.bin/sing-box.exe MIHOMO_BIN=./.bin/mihomo.exe python collector/v
 Pages 构建有延迟，等 1–2 分钟刷新；或看 Actions 里有没有红色失败。页面侧栏底部 `BUILD LIVE` 表示拿到的是真实构建数据。
 
 **Q：某天真连通过变少？**
-公共免费节点本来就死得快：一轮 1.6 万条原始节点里 TCP 通约 500 多条、真连通过几十条是常态。看 Actions 摘要里的每个源贡献；连续掉就说明该换源/加源了。
+公共免费节点本来就死得快。正常一轮约 1.5 万条原始节点、TCP 预筛通约 1 万条、真连+速度达标约 6 千条，最终按地区配额选 250 条；如果骤降，看 Actions 摘要里是不是像 GitHub 限流/源停更。
 
 **Q：会不会被 GitHub 暂停？**
 仓库连续 60 天没有任何提交才会暂停。每 3 小时一次自动提交，不会触发。

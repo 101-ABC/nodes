@@ -394,7 +394,7 @@ tbody tr:hover .chev{color:var(--gold2);transform:translateX(3px)}
       <button data-v="log"><span class="num">IV</span>更新日志</button>
       <button data-v="src"><span class="num">V</span>数据源</button>
     </nav>
-    <footer>BUILD <b>—</b> MOCK<br>模板预览 · 非真实数据</footer>
+    <footer>BUILD <b id="buildTag">—</b> <span id="buildState">WAIT</span><br><span id="buildSub">等待 Actions 首次构建</span></footer>
   </aside>
 
   <main>
@@ -412,39 +412,46 @@ tbody tr:hover .chev{color:var(--gold2);transform:translateX(3px)}
       <div class="spacer"></div>
       <button class="badge hide-m" id="fogbtn">氛围 开</button>
       <div class="badge hide-m">每 3 小时</div>
-      <div class="badge" id="online">— 在役</div>
+      <div class="badge" id="online">— 条真活</div>
     </div>
 
     <!-- ========== I 订阅中心 ========== -->
     <section class="view on" id="v-sub">
       <div class="h"><h2>订阅中心</h2><span class="rule"></span><span class="tag">Subscriptio</span></div>
       <div class="stats">
-        <div class="plate stat"><div class="k">在役节点</div><div class="v" id="s1">428</div><div class="d">已剔除失效</div></div>
-        <div class="plate stat"><div class="k">精选节点</div><div class="v" id="s2">50<small>条</small></div><div class="d">存活 ≥6 轮</div></div>
-        <div class="plate stat"><div class="k">平均延迟</div><div class="v" id="s3">196<small>ms</small></div><div class="d">数据中心测得</div></div>
-        <div class="plate stat"><div class="k">本轮新增</div><div class="v" id="s4">74</div><div class="d">首次进入</div></div>
+        <div class="plate stat"><div class="k">本轮真连通过</div><div class="v" id="s1">0</div><div class="d">204 + 256KB 下载实测</div></div>
+        <div class="plate stat"><div class="k">精选节点</div><div class="v" id="s2">0<small>条</small></div><div class="d">连续真活 ≥6 轮</div></div>
+        <div class="plate stat"><div class="k">平均延迟</div><div class="v" id="s3">0<small>ms</small></div><div class="d">GitHub 机房真连 204 往返</div></div>
+        <div class="plate stat"><div class="k">本轮新增</div><div class="v" id="s4">0</div><div class="d">首次通过真连</div></div>
       </div>
 
       <div class="subwrap">
         <div class="plate submain">
           <div class="subtabs" id="subtabs">
-            <button class="on" data-tier="full">全量订阅<em id="tFull">428</em></button>
-            <button data-tier="best">精选订阅<em id="tBest">50</em></button>
+            <button class="on" data-tier="full">全量订阅<em id="tFull">0</em></button>
+            <button data-tier="best">精选订阅<em id="tBest">0</em></button>
           </div>
           <div class="fmtrow" id="fmtrow">
             <button class="fmt on" data-fmt="clash">Clash / Mihomo</button>
             <button class="fmt" data-fmt="base64">Base64 通用</button>
             <button class="fmt" data-fmt="singbox">sing-box</button>
+            <button class="fmt" id="importbtn" style="border-color:var(--gold);color:var(--gold2)">一键导入到客户端</button>
           </div>
           <div class="urlbox">
             <code id="suburl">https://USERNAME.github.io/nodes/sub/clash.yaml</code>
             <button class="btn" id="copybtn">复制</button>
           </div>
+          <div class="urlbox" style="border-style:dashed">
+            <code id="submirror" style="color:var(--bone2)">镜像：加载中…</code>
+            <button class="btn" id="copymirror" style="border-color:var(--blue2);background:rgba(45,95,158,.16);color:#a8cdf0">复制镜像</button>
+          </div>
           <div class="hint">
-            <b>Karing：</b>配置 → 添加订阅 → 粘贴地址 → 自动更新 360 分钟。<br>
-            <b>小火箭 / Shadowrocket：</b>用 Base64 那份，添加订阅后手动更新。<br>
-            <b>v2rayN / v2rayNG：</b>Base64 那一份直接导入。<br>
-            <b>Clash Verge / Mihomo Party：</b>用 Clash 那一份。
+            <b>订阅地址：</b>手机和电脑填同一个就行，客户端会自动拉取最新一轮的真连结果，不用在本机测速。<br>
+            <b>Clash Verge Rev / Mihomo Party / Stash：</b>选 Clash / Mihomo 那份；<b>Karing：</b>配置 → 添加订阅 → 粘贴地址 → 自动更新 360 分钟。<br>
+            <b>v2rayNG / 小火箭 Shadowrocket / v2rayN：</b>选 Base64 通用那份。<br>
+            <b>sing-box 官方客户端 / NekoBox：</b>选 sing-box 那份。<br>
+            <b>一键导入：</b>需本机已装对应客户端（Clash 系走 clash://，sing-box 走 sing-box://，Base64 走 v2rayng://），没反应就复制地址手动添加。<br>
+            <b>镜像地址：</b>主地址 github.io 打不开或被墙时用镜像（jsDelivr CDN，内容一样，缓存约几分钟到几小时）。
           </div>
           <div class="compat">
             <span>Karing</span><span>Shadowrocket</span><span>Clash Verge Rev</span><span>Mihomo Party</span>
@@ -458,7 +465,7 @@ tbody tr:hover .chev{color:var(--gold2);transform:translateX(3px)}
       </div>
 
       <div class="note">
-        <b>精选 vs 全量：</b>精选只收「连续存活 ≥ 6 轮（约 18 小时）」的 50 条，几乎都能用；全量含所有当前可连的节点，多但良莠不齐。建议 Karing 同时挂两个订阅，日常切精选。
+        <b>精选 vs 全量：</b>全量 = 本轮经 sing-box 真连 204 通过、且 256KB 下载 ≥ 30KB/s 的节点（按真连延迟排序，最多 250 条）；精选 = 其中连续真活 ≥ 6 轮（约 18 小时）的节点（最多 50 条，不足 10 条时用全量最快节点垫位）。延迟是 GitHub Actions 机房到节点的真连耗时，不是你的本机延迟，仅供参考。
       </div>
     </section>
 
@@ -467,15 +474,14 @@ tbody tr:hover .chev{color:var(--gold2);transform:translateX(3px)}
       <div class="h"><h2>节点总表</h2><span class="rule"></span><span class="tag">Copia</span></div>
 
       <div class="tier" id="tier">
-        <button class="on" data-t="all">全部<em id="cAll">10</em></button>
-        <button data-t="new">最新到货<em id="cNew">4</em></button>
-        <button data-t="vet">在役精锐<em id="cVet">5</em></button>
+        <button class="on" data-t="all">全部<em id="cAll">0</em></button>
+        <button data-t="new">最新到货<em id="cNew">0</em></button>
+        <button data-t="vet">在役精锐<em id="cVet">0</em></button>
       </div>
 
       <div class="filters">
         <div class="search"><input id="q" placeholder="搜索地区 / 地址 / ASN / 端口…"></div>
         <button class="chip on" data-f="all">全部类别</button>
-        <button class="chip" data-f="airport">机场</button>
         <button class="chip" data-f="public">公益聚合</button>
         <button class="chip" data-f="free">公开免费</button>
       </div>
@@ -488,6 +494,7 @@ tbody tr:hover .chev{color:var(--gold2);transform:translateX(3px)}
         <button class="pchip" data-p="trojan">trojan</button>
         <button class="pchip" data-p="ss">ss</button>
         <button class="pchip" data-p="hysteria2">hysteria2</button>
+        <button class="pchip" data-p="tuic">tuic</button>
       </div>
 
       <div class="tablewrap">
@@ -508,7 +515,7 @@ tbody tr:hover .chev{color:var(--gold2);transform:translateX(3px)}
 
       <div class="note">
         <b>点表头可排序</b>（延迟 / 连续存活 / 收录源）。免费节点里「活得久」比「延迟低」更值钱，建议先按连续存活排。<br>
-        <b>点任意一行</b>查看完整链接与详细参数。
+        <b>点任意一行</b>查看原始分享链接、单节点 YAML、出口 IP 与下载速度；链接均为源仓库原样内容，未做任何改写。
       </div>
     </section>
 
@@ -536,7 +543,7 @@ tbody tr:hover .chev{color:var(--gold2);transform:translateX(3px)}
         <div class="perf">
           <div class="p"><div class="k">当前延迟</div><div class="v" id="dRtt">—</div></div>
           <div class="p"><div class="k">连续存活</div><div class="v" id="dStreak">—</div></div>
-          <div class="p"><div class="k">首次发现</div><div class="v" id="dFirst" style="font-size:13px">—</div></div>
+          <div class="p"><div class="k">下载速度</div><div class="v" id="dSpeed">—</div></div>
         </div>
         <svg class="spark" id="dspark" viewBox="0 0 300 64" preserveAspectRatio="none"></svg>
       </div>
@@ -565,7 +572,7 @@ tbody tr:hover .chev{color:var(--gold2);transform:translateX(3px)}
           <span class="sq" style="background:#7a3325"></span>&gt;500ms
         </div>
       </div>
-      <div class="note"><b>说明：</b>每格代表一个在役节点，悬停查看地区与延迟。失效节点不显示。</div>
+      <div class="note"><b>说明：</b>每格代表一条本轮真连通过的节点，按真连延迟从低到高取前 96 条；悬停查看地区与延迟。失效节点不显示。</div>
     </section>
 
     <!-- ========== IV 日志 ========== -->
@@ -577,14 +584,14 @@ tbody tr:hover .chev{color:var(--gold2);transform:translateX(3px)}
         <div class="ph">按数据源统计 · Fons</div>
         <div id="srcdrop"></div>
       </div>
-      <div class="note"><b>读法：</b>剔除率高说明这个源在灌快死节点；贡献高而剔除低，就是优质源。</div>
+      <div class="note"><b>读法：</b>未入选率 = 该源解析出的行里没有进入全量订阅的占比（被别源重复收录 + 没通过 TCP/真连/速度门槛）。比率高说明这个源灌水或快死节点多；贡献高且比率低，就是优质源。</div>
     </section>
 
     <!-- ========== V 数据源 ========== -->
     <section class="view" id="v-src">
       <div class="h"><h2>数据源</h2><span class="rule"></span><span class="tag">Fontes</span></div>
       <div class="srclist" id="srclist"></div>
-      <div class="note"><b>条形图：</b>该仓库本轮贡献的节点条数。星数为模板占位值，正式版由 GitHub API 实时获取。</div>
+      <div class="note"><b>条形图：</b>该仓库本轮贡献的节点条数（去重后进入全量订阅的才算）。星数与最近更新时间由 GitHub API 实时读取；所有源均要求 ≥1000 星且近期活跃，低星小仓一律不收录。</div>
     </section>
   </main>
 </div>
@@ -612,116 +619,25 @@ tbody tr:hover .chev{color:var(--gold2);transform:translateX(3px)}
 
 <script src="data/nodes.js"></script>
 <script>
-/* ================= 假数据 ================= */
-const REPOS = [
-  "peasoft/NoMoreWalls","barry-far/V2ray-Configs","Epodonios/v2ray-configs",
-  "mahdibland/ShadowsocksAggregator","ripaojiedian/freenode","ermaozi/get_subscribe"
-];
+/* ================= 空骨架（真实数据由 data/nodes.js 注入） ================= */
 const MOCK = {
-  updated:"2026-11-15 12:20:07 +08:00",
-  stats:{full:428, best:50, avg:196, added:74},
-  nodes:[
-    {id:1, region:"日本 · 东京", city:"Tokyo", flag:"JP", note:"JP-TYO-01", proto:"vless", cat:"public", catTxt:"公益聚合",
-     host:"103.151.24.18", port:443, rtt:86, streak:14, isNew:false, tls:true, transport:"ws", enc:"none",
-     sni:"cdn.jp-edge.top", path:"/ray", asn:"AS51847", org:"Nearoute Ltd", ipType:"机房 IDC", isCF:true,
-     first:"11-13 04:20", lastOk:"12:20", rtts:[132,118,95,90,86],
-     srcs:[{repo:REPOS[0],star:"16.2k"},{repo:REPOS[1],star:"8.4k"},{repo:REPOS[2],star:"6.1k"},{repo:REPOS[3],star:"5.7k"}],
-     risk:[{lv:"lo",t:"Cloudflare 中转，IP 段常见但容忍度较高"},{lv:"md",t:"与 3 个已失效节点处于同一 /24 段，可能整段被限"}]},
-    {id:2, region:"新加坡", city:"Singapore", flag:"SG", note:"SG-PRE-03", proto:"vmess", cat:"airport", catTxt:"机场",
-     host:"sg3.node-preview.top", port:8443, rtt:104, streak:3, isNew:true, tls:true, transport:"grpc", enc:"auto",
-     sni:"sg3.node-preview.top", path:"/raygun", asn:"AS14061", org:"DigitalOcean LLC", ipType:"机房 IDC", isCF:false,
-     first:"11-15 09:50", lastOk:"12:20", rtts:[188,150,121,108,104],
-     srcs:[{repo:REPOS[4],star:"4.9k"},{repo:"aiboboxx/v2rayfree",star:"3.8k"}],
-     risk:[{lv:"md",t:"机场试用入口，运营方通常 3–7 天更换域名"},{lv:"lo",t:"非 Cloudflare 直连，被墙后无法自动迁移"}]},
-    {id:3, region:"香港 · 荃湾", city:"Tsuen Wan", flag:"HK", note:"HK-CN2-07", proto:"trojan", cat:"airport", catTxt:"机场",
-     host:"hk07.airline-demo.net", port:443, rtt:57, streak:22, isNew:false, tls:true, transport:"tcp", enc:"tls1.3",
-     sni:"hk07.airline-demo.net", path:"—", asn:"AS4766", org:"Korea Telecom", ipType:"机房 IDC", isCF:false,
-     first:"11-12 18:10", lastOk:"12:20", rtts:[74,66,61,59,57],
-     srcs:[{repo:REPOS[3],star:"5.7k"},{repo:REPOS[4],star:"4.9k"},{repo:REPOS[5],star:"4.2k"}],
-     risk:[{lv:"lo",t:"CN2 线路，延迟低但带宽易被挤占"}]},
-    {id:4, region:"美国 · 洛杉矶", city:"Los Angeles", flag:"US", note:"US-LAX-12", proto:"vless", cat:"public", catTxt:"公益聚合",
-     host:"45.77.182.203", port:2087, rtt:312, streak:9, isNew:false, tls:true, transport:"ws", enc:"none",
-     sni:"lax.cdn-mirror.click", path:"/vless", asn:"AS20473", org:"Vultr Holdings", ipType:"机房 IDC", isCF:true,
-     first:"11-13 22:40", lastOk:"12:20", rtts:[420,380,352,330,312],
-     srcs:[{repo:REPOS[0],star:"16.2k"},{repo:REPOS[1],star:"8.4k"},{repo:REPOS[2],star:"6.1k"},{repo:REPOS[3],star:"5.7k"},{repo:REPOS[4],star:"4.9k"}],
-     risk:[{lv:"md",t:"延迟偏高，视频够用但游戏不理想"}]},
-    {id:5, region:"韩国 · 首尔", city:"Seoul", flag:"KR", note:"KR-SEL-02", proto:"hysteria2", cat:"free", catTxt:"公开免费",
-     host:"211.234.88.14", port:8443, rtt:132, streak:1, isNew:true, tls:true, transport:"quic", enc:"tls1.3",
-     sni:"211.234.88.14", path:"—", asn:"AS3786", org:"LG Powercomm", ipType:"家宽", isCF:false,
-     first:"11-15 11:50", lastOk:"12:20", rtts:[156,148,140,136,132],
-     srcs:[{repo:REPOS[2],star:"6.1k"}],
-     risk:[{lv:"hi",t:"家宽 IP，仅 1 源收录，随时可能关停"},{lv:"md",t:"hysteria2 需 Karing 支持 QUIC，部分网络会失败"}]},
-    {id:6, region:"台湾 · 台北", city:"Taipei", flag:"TW", note:"TW-TPE-05", proto:"ss", cat:"free", catTxt:"公开免费",
-     host:"1.34.209.51", port:8388, rtt:178, streak:7, isNew:false, tls:false, transport:"tcp", enc:"aes-256-gcm",
-     sni:"—", path:"—", asn:"AS3462", org:"HiNet", ipType:"家宽", isCF:false,
-     first:"11-13 15:30", lastOk:"12:20", rtts:[240,215,198,185,178],
-     srcs:[{repo:REPOS[1],star:"8.4k"},{repo:REPOS[2],star:"6.1k"},{repo:REPOS[3],star:"5.7k"},{repo:REPOS[4],star:"4.9k"}],
-     risk:[{lv:"md",t:"明文 Shadowsocks 新版协议，特征明显易被识别"},{lv:"hi",t:"家宽 IP 长期暴露，通常不超过 48 小时"}]},
-    {id:7, region:"德国 · 法兰克福", city:"Frankfurt", flag:"DE", note:"DE-FRA-09", proto:"vmess", cat:"public", catTxt:"公益聚合",
-     host:"88.198.44.102", port:443, rtt:420, streak:11, isNew:false, tls:true, transport:"http2", enc:"auto",
-     sni:"de.frank-cdn.site", path:"/h2", asn:"AS24940", org:"Hetzner Online", ipType:"机房 IDC", isCF:true,
-     first:"11-14 02:15", lastOk:"12:20", rtts:[520,480,450,432,420],
-     srcs:[{repo:REPOS[0],star:"16.2k"},{repo:REPOS[1],star:"8.4k"},{repo:REPOS[2],star:"6.1k"}],
-     risk:[{lv:"lo",t:"延迟高但稳定，适合大文件下载"}]},
-    {id:8, region:"英国 · 伦敦", city:"London", flag:"GB", note:"UK-LON-04", proto:"vless", cat:"airport", catTxt:"机场",
-     host:"uk04.line-demo.io", port:443, rtt:368, streak:2, isNew:true, tls:true, transport:"ws", enc:"none",
-     sni:"uk04.line-demo.io", path:"/ws", asn:"AS16276", org:"OVH SAS", ipType:"机房 IDC", isCF:false,
-     first:"11-15 10:20", lastOk:"12:20", rtts:[452,410,388,375,368],
-     srcs:[{repo:REPOS[3],star:"5.7k"},{repo:REPOS[5],star:"4.2k"}],
-     risk:[{lv:"md",t:"试用节点，免费期结束后域名失效"}]},
-    {id:9, region:"荷兰 · 阿姆斯特丹", city:"Amsterdam", flag:"NL", note:"NL-AMS-01", proto:"trojan", cat:"free", catTxt:"公开免费",
-     host:"185.220.101.44", port:1443, rtt:455, streak:5, isNew:false, tls:true, transport:"tcp", enc:"tls1.3",
-     sni:"185.220.101.44", path:"—", asn:"AS205100", org:"F3 Netze e.V.", ipType:"机房 IDC", isCF:false,
-     first:"11-14 08:05", lastOk:"12:20", rtts:[560,512,490,470,455],
-     srcs:[{repo:REPOS[1],star:"8.4k"}],
-     risk:[{lv:"hi",t:"Tor 出口段，被大量服务风控，登录类网站可能拒绝"},{lv:"md",t:"单源收录，可信度低"}]},
-    {id:10, region:"俄罗斯 · 莫斯科", city:"Moscow", flag:"RU", note:"RU-MOW-06", proto:"ss", cat:"free", catTxt:"公开免费",
-     host:"95.213.207.88", port:2590, rtt:612, streak:1, isNew:true, tls:false, transport:"tcp", enc:"chacha20-ietf-poly1305",
-     sni:"—", path:"—", asn:"AS49505", org:"Selectel", ipType:"机房 IDC", isCF:false,
-     first:"11-15 12:20", lastOk:"12:20", rtts:[712,688,650,630,612],
-     srcs:[{repo:"yebekhe/TelegramV2rayCollector",star:"2.6k"}],
-     risk:[{lv:"hi",t:"延迟 600ms+，实际可用性差"},{lv:"hi",t:"首轮发现，尚未经过存活验证"}]}
-  ],
-  log:[
-    {t:"12:20:07", add:74, drop:86, keep:428},
-    {t:"09:20:05", add:80, drop:77, keep:432},
-    {t:"06:20:03", add:69, drop:90, keep:429},
-    {t:"03:20:06", add:75, drop:81, keep:450},
-    {t:"00:20:04", add:86, drop:74, keep:457}
-  ],
-  srcdrop:[
-    {repo:"peasoft/NoMoreWalls",     add:182, drop:61},
-    {repo:"barry-far/V2ray-Configs", add:141, drop:38},
-    {repo:"Epodonios/v2ray-configs", add:96,  drop:22},
-    {repo:"mahdibland/ShadowsocksAggregator", add:74, drop:31},
-    {repo:"ripaojiedian/freenode",   add:52,  drop:9},
-    {repo:"ermaozi/get_subscribe",   add:41,  drop:14}
-  ],
-  sources:[
-    {repo:"peasoft/NoMoreWalls",star:"16.2k",kind:"公益聚合",desc:"CI 自动聚合多源，格式最全，v2ray/clash 双份",contrib:182},
-    {repo:"barry-far/V2ray-Configs",star:"8.4k",kind:"公益聚合",desc:"纯 base64 订阅，分包更新，量大",contrib:141},
-    {repo:"Epodonios/v2ray-configs",star:"6.1k",kind:"公益聚合",desc:"按协议分文件，含 hy2/tuic",contrib:96},
-    {repo:"mahdibland/ShadowsocksAggregator",star:"5.7k",kind:"公益聚合",desc:"Clash yaml + base64 双输出",contrib:74},
-    {repo:"ripaojiedian/freenode",star:"4.9k",kind:"公益聚合",desc:"老牌日更，稳定",contrib:52},
-    {repo:"ermaozi/get_subscribe",star:"4.2k",kind:"公益聚合",desc:"clash / v2ray 双格式",contrib:41},
-    {repo:"aiboboxx/v2rayfree",star:"3.8k",kind:"公益聚合",desc:"高频更新",contrib:33},
-    {repo:"mfuu/v2ray",star:"3.1k",kind:"公益聚合",desc:"带内置测速结果",contrib:28},
-    {repo:"Pawdroid/Free-servers",star:"2.9k",kind:"公益聚合",desc:"高星老仓",contrib:21},
-    {repo:"yebekhe/TelegramV2rayCollector",star:"2.6k",kind:"TG 聚合",desc:"频道采集，量大质量参差",contrib:18},
-    {repo:"soroushmirzaei/telegram-configs-collector",star:"2.2k",kind:"TG 聚合",desc:"按协议分文件",contrib:12},
-    {repo:"w1770946466/Auto_proxy",star:"1.9k",kind:"公益聚合",desc:"Trojan / VLESS 为主",contrib:9}
-  ]
+  updated:"—",
+  stats:{full:0, best:0, avg:0, added:0},
+  nodes:[],
+  log:[],
+  srcdrop:[],
+  sources:[]
 };
 
 /* 构建产物注入：data/nodes.js 会定义 window.__NODES__ */
-if (typeof window !== "undefined" && window.__NODES__ && Array.isArray(window.__NODES__.nodes) && window.__NODES__.nodes.length) {
+if (typeof window !== "undefined" && window.__NODES__ && Array.isArray(window.__NODES__.nodes)) {
   const R = window.__NODES__;
   if (R.updated) MOCK.updated = R.updated;
-  if (R.stats)   MOCK.stats = R.stats;
+  if (R.stats)   MOCK.stats = Object.assign({}, MOCK.stats, R.stats);
   MOCK.nodes = R.nodes;
-  if (R.sources && R.sources.length) MOCK.sources = R.sources;
-  if (R.log && R.log.length)         MOCK.log = R.log;
-  if (R.srcdrop && R.srcdrop.length) MOCK.srcdrop = R.srcdrop;
+  if (Array.isArray(R.sources)) MOCK.sources = R.sources;
+  if (Array.isArray(R.log))     MOCK.log = R.log;
+  if (Array.isArray(R.srcdrop)) MOCK.srcdrop = R.srcdrop;
   document.documentElement.dataset.live = "1";
 }
 /* ================= 亚空间风暴：四神色涡旋 ================= */
@@ -1102,16 +1018,26 @@ const protoCls=p=>(p==="hysteria2"||p==="tuic")?"hy":(p==="ss"?"ssh":"");
 
 /* ================= 订阅区 ================= */
 const SUB_BASE="https://USERNAME.github.io/nodes/sub/";
+const MIRROR_BASE="__MIRROR_BASE__";
 const FORMATS={ clash:"clash.yaml", base64:"base64.txt", singbox:"singbox.json" };
 let curTier="full", curFmt="clash";
-function subUrl(tier,fmt){
+function subFile(tier,fmt){
   const f=FORMATS[fmt];
-  if(fmt==="clash") return SUB_BASE + (tier==="best" ? "clash-best.yaml" : "clash.yaml");
-  return SUB_BASE + (tier==="best" ? f.replace(".", "-best.") : f);
+  if(fmt==="clash") return (tier==="best" ? "clash-best.yaml" : "clash.yaml");
+  return (tier==="best" ? f.replace(".", "-best.") : f);
+}
+function subUrl(tier,fmt){ return SUB_BASE + subFile(tier,fmt); }
+function mirrorUrl(tier,fmt){ return MIRROR_BASE ? MIRROR_BASE + subFile(tier,fmt) : ""; }
+function importDeepLink(fmt,u){
+  if(fmt==="clash") return "clash://install-config?url="+encodeURIComponent(u);
+  if(fmt==="singbox") return "sing-box://import-remote-profile?url="+encodeURIComponent(u);
+  return "v2rayng://install-sub?url="+encodeURIComponent(u);
 }
 function paintSub(){
   const u=subUrl(curTier,curFmt);
+  const m=mirrorUrl(curTier,curFmt);
   $("#suburl").textContent=u;
+  $("#submirror").textContent = m ? ("镜像："+m) : "镜像：未配置";
   $("#qrtxt").textContent = curFmt==="clash" ? "扫码导入 · Clash" : (curFmt==="base64" ? "扫码导入 · Base64" : "sing-box 需粘贴");
   if(curFmt==="singbox"){
     const c=$("#qrcv"), ctx=c.getContext("2d");
@@ -1134,16 +1060,26 @@ $("#fmtrow").addEventListener("click",e=>{
   b.classList.add("on"); curFmt=b.dataset.fmt; paintSub();
 });
 $("#copybtn").onclick=e=>copy($("#suburl").textContent,e.target);
+$("#copymirror").onclick=e=>{ const t=$("#submirror").textContent.replace(/^镜像：/,""); if(!t||t==="未配置"){ e.target.textContent="未配置"; return; } copy(t,e.target); };
+$("#importbtn").onclick=e=>{
+  const u=subUrl(curTier,curFmt);
+  const a=document.createElement("a"); a.href=importDeepLink(curFmt,u); a.style.display="none"; document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  const o=e.target.textContent; e.target.textContent="已唤起客户端"; setTimeout(()=>e.target.textContent=o,1600);
+};
 
 /* ================= 统计 ================= */
-$("#ts").textContent=MOCK.updated;
-$("#online").textContent=fmt(MOCK.stats.full)+" 在役";
+$("#ts").textContent=String(MOCK.updated||"—").includes("+08")?MOCK.updated:(MOCK.updated+" +08:00");
+$("#online").textContent=fmt(MOCK.stats.full)+" 条真活";
 $("#s1").textContent=fmt(MOCK.stats.full);
 $("#s2").innerHTML=MOCK.stats.best+"<small>条</small>";
 $("#s3").innerHTML=MOCK.stats.avg+"<small>ms</small>";
 $("#s4").textContent=fmt(MOCK.stats.added);
 $("#tFull").textContent=MOCK.stats.full;
 $("#tBest").textContent=MOCK.stats.best;
+if(document.documentElement.dataset.live==="1"){
+  $("#buildTag").textContent="LIVE"; $("#buildState").textContent="";
+  $("#buildSub").textContent="真连实测 · 自动同步 · "+fmt(MOCK.stats.dedup||0)+" 条去重";
+}
 paintSub();
 
 /* ================= 总表 ================= */
@@ -1175,9 +1111,9 @@ function renderRows(){
     <td data-l="类型"><span class="proto ${protoCls(n.proto)}">${n.proto}</span></td>
     <td data-l="类别"><span class="cat ${n.cat}">${n.catTxt}</span></td>
     <td data-l="连续存活"><span class="streak"><b>${n.streak}</b> 轮</span></td>
-    <td data-l="收录源"><span class="streak">${nodeSrcCount(n)}<span style="color:#6b7585">/12</span></span></td>
+    <td data-l="收录源"><span class="streak">${nodeSrcCount(n)}<span style="color:#6b7585">/${MOCK.sources.length||"—"}</span></span></td>
     <td><span class="chev">›</span></td>
-  </tr>`).join("") || `<tr><td colspan="8" style="padding:26px;text-align:center;color:#5b6472">无匹配节点</td></tr>`;
+  </tr>`).join("") || `<tr><td colspan="8" style="padding:26px;text-align:center;color:#5b6472">${MOCK.nodes.length?"无匹配节点":"暂无真连通过节点，等待 GitHub Actions 首次运行"}</td></tr>`;
   document.querySelectorAll("#rows tr[data-id]").forEach(tr=>tr.onclick=()=>openDetail(+tr.dataset.id));
   $("#cAll").textContent=MOCK.nodes.length;
   $("#cNew").textContent=MOCK.nodes.filter(n=>n.isNew).length;
@@ -1215,27 +1151,7 @@ renderRows();
 
 /* ================= 详情 ================= */
 let curNode=null;
-function buildLink(n){
-  const uid="0f8a3c1e-7b2d-4a6f-9c5e-"+String(n.id).padStart(6,"0")+"b1d2";
-  if(n.proto==="vless"){
-    const q=new URLSearchParams({encryption:n.enc,security:n.tls?"tls":"none",type:n.transport,host:n.sni,sni:n.sni,path:n.path,fp:"chrome"});
-    return `vless://${uid}@${n.host}:${n.port}?${q}#${encodeURIComponent(n.region+" "+n.note)}`;
-  }
-  if(n.proto==="vmess"){
-    const o={v:"2",ps:n.region+" "+n.note,add:n.host,port:String(n.port),id:uid,aid:"0",scy:n.enc,net:n.transport,type:"none",host:n.sni,path:n.path,tls:n.tls?"tls":""};
-    return "vmess://"+b64utf8(JSON.stringify(o));
-  }
-  if(n.proto==="trojan")
-    return `trojan://p4ss-${n.id}x91@${n.host}:${n.port}?security=tls&sni=${n.sni}&type=tcp#${encodeURIComponent(n.region+" "+n.note)}`;
-  if(n.proto==="hysteria2")
-    return `hysteria2://p4ss-${n.id}x91@${n.host}:${n.port}?sni=${n.sni}&insecure=0#${encodeURIComponent(n.region+" "+n.note)}`;
-  return `ss://${b64utf8("aes-256-gcm:p4ss-"+n.id+"x91")}@${n.host}:${n.port}#${encodeURIComponent(n.region+" "+n.note)}`;
-}
-function b64utf8(str){
-  const bytes=new TextEncoder().encode(str); let bin="";
-  for(const b of bytes) bin+=String.fromCharCode(b);
-  return btoa(bin);
-}
+function buildLink(n){ return n.raw || ""; }
 function spark(rtts){
   const max=Math.max(...rtts), min=Math.min(...rtts), span=Math.max(1,max-min), pad=span*0.18;
   const pts=rtts.map((v,i)=>{
@@ -1249,14 +1165,7 @@ function spark(rtts){
   return `<line x1="10" y1="56" x2="290" y2="56" stroke="#1d2b3d" stroke-width="1"/>
           <path class="ar" d="${area}"/><path class="ln" d="${line}"/>${dots}`;
 }
-function toYaml(n){
-  const uid="0f8a3c1e-7b2d-4a6f-9c5e-"+String(n.id).padStart(6,"0")+"b1d2";
-  const base=`- name: "${n.region} ${n.note}"\n  server: ${n.host}\n  port: ${n.port}\n`;
-  if(n.proto==="ss") return base+`  type: ss\n  cipher: ${n.enc}\n  password: "p4ss-${n.id}x91"\n`;
-  return base+`  type: ${n.proto}\n  uuid: ${uid}\n  cipher: auto\n`+
-    (n.tls?`  tls: true\n  servername: ${n.sni}\n`:"")+
-    (n.transport==="ws"?`  network: ws\n  ws-opts:\n    path: ${n.path}\n`:"");
-}
+function toYaml(n){ return n.yaml || ""; }
 function openDetail(id){
   const n=MOCK.nodes.find(x=>x.id===id); if(!n) return;
   curNode=n;
@@ -1266,36 +1175,41 @@ function openDetail(id){
     ${n.isNew?'<span class="newtag">NEW</span>':""}
     <span class="streak" style="margin-left:auto">连续 <b>${n.streak}</b> 轮</span>`;
   const link=buildLink(n);
-  $("#dlink").textContent=link.replace(/#(.*)$/, (m,f)=>{ try{ return "#"+decodeURIComponent(f); }catch(e){ return m; } });
+  $("#dlink").textContent = link ? link.replace(/#(.*)$/, (m,f)=>{ try{ return "#"+decodeURIComponent(f); }catch(e){ return m; } }) : "（该节点没有保存原始链接）";
+  const cityTxt = n.city ? `（${n.city}）` : "";
+  const exitTxt = n.exitIP && n.exitIP!=="—" ? `${n.exitIP}${n.exitCountry?" · "+n.exitCountry:""}` : "—（本轮未取到出口信息）";
   $("#dident").innerHTML=`
-    <dt>地区</dt><dd class="plain">${n.region}（${n.city}）</dd>
+    <dt>地区</dt><dd class="plain">${n.region}${cityTxt}</dd>
     <dt>备注</dt><dd>${n.note}</dd>
+    <dt>出口 IP</dt><dd>${exitTxt}</dd>
     <dt>ASN</dt><dd>${n.asn}</dd>
     <dt>运营方</dt><dd class="plain">${n.org}</dd>
     <dt>IP 类型</dt><dd class="plain">${n.ipType}</dd>
-    <dt>Cloudflare</dt><dd class="plain">${n.isCF?"是 · 经 CF 中转":"否 · 直连"}</dd>
-    <dt>最后验证</dt><dd>${n.lastOk}（数据中心）</dd>`;
+    <dt>Cloudflare</dt><dd class="plain">${n.isCF?"是 · 共享出口":"否 · 直连"}</dd>
+    <dt>首次发现</dt><dd>${n.first}</dd>
+    <dt>最后验证</dt><dd>${n.lastOk}（GitHub 机房真连）</dd>`;
   $("#dproto").innerHTML=`
     <dt>协议</dt><dd>${n.proto}</dd>
     <dt>传输</dt><dd>${n.transport}</dd>
     <dt>加密</dt><dd>${n.enc}</dd>
-    <dt>TLS</dt><dd class="plain">${n.tls?"启用 · 1.3":"未启用"}</dd>
+    <dt>TLS</dt><dd class="plain">${n.tls?"启用":"未启用"}${n.reality?" · Reality":""}</dd>
+    ${n.flow?`<dt>Flow</dt><dd>${n.flow}</dd>`:""}
     <dt>SNI / Host</dt><dd>${n.sni}</dd>
     <dt>路径</dt><dd>${n.path}</dd>
     <dt>端口</dt><dd>${n.port}</dd>`;
   $("#dRtt").innerHTML=`${n.rtt}<small>ms</small>`;
   $("#dStreak").innerHTML=`${n.streak}<small>轮</small>`;
-  $("#dFirst").textContent=n.first;
-  $("#dspark").innerHTML=spark(n.rtts);
+  $("#dSpeed").innerHTML=`${Math.round(n.speed||0)}<small>KB/s</small>`;
+  $("#dspark").innerHTML=spark(n.rtts && n.rtts.length ? n.rtts : [n.rtt]);
   $("#dsrc").innerHTML=n.srcs.map(s=>`<div class="srcrow"><span class="r">${s.repo}</span><span class="s">★ ${s.star}</span></div>`).join("");
   $("#drisk").innerHTML=n.risk.map(r=>`<div class="rk ${r.lv}">
       <span class="ico">${r.lv==="hi"?"▲":r.lv==="md"?"●":"▼"}</span><span class="tx">${r.t}</span></div>`).join("");
-  const same=MOCK.nodes.filter(x=>x.asn===n.asn && x.id!==n.id);
+  const same=n.asn && n.asn!=="—" ? MOCK.nodes.filter(x=>x.asn===n.asn && x.id!==n.id) : [];
   $("#dasn").innerHTML = same.length
     ? same.map(x=>`<div class="asnrow" data-jump="${x.id}">
         <span class="flag">${x.flag}</span><span class="nm2">${x.region} · ${x.note}</span>
         <span class="addr">${x.host}:${x.port}</span><span class="mv">${x.rtt}ms ›</span></div>`).join("")
-    : `<div style="font-size:12px;color:#6b7585">该 ASN 下暂无其它在役节点</div>`;
+    : `<div style="font-size:12px;color:#6b7585">${n.asn && n.asn!=="—" ? "该 ASN 下暂无其它真活节点" : "未查到出口归属，无法比对同机房节点"}</div>`;
   document.querySelectorAll("#dasn .asnrow").forEach(r=>r.onclick=()=>openDetail(+r.dataset.jump));
   $("#dcopy").onclick=e=>copy(link,e.target);
   $("#dyaml").onclick=e=>copy(toYaml(n),e.target);
@@ -1305,37 +1219,37 @@ function openDetail(id){
 /* ================= 热力 / 日志 / 源 ================= */
 (function(){
   const g=$("#heat"); let h="";
-  for(let i=0;i<96;i++){
-    const n=MOCK.nodes[i%MOCK.nodes.length];
-    const base=n.rtt*(0.6+Math.random()*0.9);
-    const c=base<200?"#3f6d63":base<500?"#8c7430":"#7a3325";
-    h+=`<div class="heat" style="background:${c}" title="${n.region} · ${Math.round(base)}ms">${Math.round(base)}</div>`;
+  const list=MOCK.nodes.slice().sort((a,b)=>a.rtt-b.rtt).slice(0,96);
+  for(const n of list){
+    const c=n.rtt<200?"#3f6d63":n.rtt<500?"#8c7430":"#7a3325";
+    h+=`<div class="heat" style="background:${c}" title="${n.region} · ${n.rtt}ms · ${n.proto}">${n.rtt}</div>`;
   }
-  g.innerHTML=h;
+  g.innerHTML=h || `<div style="grid-column:1/-1;padding:22px;text-align:center;color:#5b6472;font-size:12px">暂无真连通过节点</div>`;
 })();
 $("#logrows").innerHTML=MOCK.log.map(l=>`<div class="logrow">
   <span class="t">${l.t}</span><span class="a">+${fmt(l.add)} 新增</span>
-  <span class="b">-${fmt(l.drop)} 失效剔除</span><span class="n">保留 ${fmt(l.keep)}</span></div>`).join("");
+  <span class="b">-${fmt(l.drop)} 失效剔除</span><span class="n">保留 ${fmt(l.keep)}</span></div>`).join("") || `<div class="logrow"><span class="n">暂无更新记录</span></div>`;
 
 $("#srcdrop").innerHTML=MOCK.srcdrop.map(s=>{
-  const rate=(s.drop/(s.add+s.drop));
+  const tot=(s.add||0)+(s.drop||0);
+  const rate=tot ? s.drop/tot : 0;
   const col= rate>0.35 ? "var(--bad)" : rate>0.2 ? "var(--warn)" : "var(--ok)";
   return `<div class="srcrow">
     <span class="r">${s.repo}</span>
-    <span class="s">贡献 ${s.add} · 剔除 ${s.drop} · <b style="color:${col}">${(rate*100).toFixed(0)}%</b></span>
+    <span class="s">贡献 ${s.add} · 未入选 ${s.drop} · <b style="color:${col}">${tot?(rate*100).toFixed(0)+"%":"—"}</b></span>
   </div>`;
-}).join("");
+}).join("") || `<div class="srcrow"><span class="r">暂无统计</span></div>`;
 
-const maxC=Math.max(...MOCK.sources.map(s=>s.contrib));
+const maxC=Math.max(1,...MOCK.sources.map(s=>s.contrib||0));
 $("#srclist").innerHTML=MOCK.sources.map(s=>`<div class="plate src">
   <div class="top"><a href="https://github.com/${s.repo}" target="_blank" rel="noopener">${s.repo}</a>
-    <span class="star">★ ${s.star}</span></div>
+    <span class="star">★ ${s.star}${s.last?" · "+s.last:""}</span></div>
   <p>${s.desc}</p>
   <div class="contrib">
-    <div class="cb"><i style="width:${(s.contrib/maxC*100).toFixed(0)}%"></i></div>
-    <div class="cl"><span>${s.kind}</span><span><b>${s.contrib}</b> 条</span></div>
+    <div class="cb"><i style="width:${((s.contrib||0)/maxC*100).toFixed(0)}%"></i></div>
+    <div class="cl"><span>${s.kind}</span><span><b>${s.contrib||0}</b> 条</span></div>
   </div>
-</div>`).join("");
+</div>`).join("") || `<div class="plate panel" style="color:#6b7585;font-size:12px">暂无数据源信息</div>`;
 
 /* ================= 导航 ================= */
 function go(v){

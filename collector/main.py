@@ -1,12 +1,15 @@
-﻿"""NODARIUM 采集器：抓取 -> 解析 -> 去重 -> 测活 -> 生成四类产物。
+﻿"""NODARIUM 采集器：抓取 -> 解析去重 -> TCP 预筛 -> sing-box 真连测活 -> 生成订阅与页面数据。
 
 用法：
-    python collector/main.py            # 正常跑一轮
-    python collector/main.py --dry      # 只抓取解析，不测活、不写文件
-    python collector/main.py --limit 200
+    python collector/main.py               # 正常跑一轮（需要 sing-box 二进制）
+    python collector/main.py --dry         # 只抓取解析，不测活、不写文件
+    python collector/main.py --limit 200   # 只处理前 200 个去重节点（调试）
+    python collector/main.py --skip-real   # 本地调试：跳过真连，用 TCP 结果代替（勿用于上线）
+    python collector/main.py --out DIR     # 把产物写到别的目录（调试用）
 """
 import argparse
 import json
+import os
 import re
 import sys
 import time
@@ -25,52 +28,114 @@ import parse  # noqa: E402
 import probe  # noqa: E402
 
 CST = timezone(timedelta(hours=8))
-UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
+
+CF_IP = re.compile(
+    r"^(104\.(1[6-9]|2[0-7])\.|172\.6[4-9]\.|172\.7[0-1]\.|162\.159\.|188\.114\.|198\.41\.|"
+    r"173\.245\.48\.|103\.21\.244\.|103\.22\.200\.|103\.31\.4\.|103\.31\.200\.|131\.0\.72\.|"
+    r"141\.101\.64\.|108\.162\.(19[2-9]|2[0-5][0-9])\.)")
 
 
 def now_str() -> str:
     return datetime.now(CST).strftime("%Y-%m-%d %H:%M:%S")
 
 
-def fetch(url: str, timeout: int = 20) -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read().decode("utf-8", "ignore")
+def format_stars(n) -> str:
+    try:
+        n = int(n)
+    except (TypeError, ValueError):
+        return "—"
+    if n >= 1000:
+        s = f"{n / 1000:.1f}".rstrip("0").rstrip(".")
+        return s + "k"
+    return str(n)
+
+
+def infer_ip_type(org: str) -> str:
+    o = (org or "").lower()
+    if any(k in o for k in ("cloud", "hosting", "host", "vps", "server", "datacenter", "data center",
+                            "llc", "ltd", "limited", "s.r.l", "gmbh", "inc", "ovh", "hetzner", "lease",
+                            "digitalocean", "amazon", "aws", "google", "microsoft", "azure", "vultr",
+                            "contabo", "oracle", "alibaba", "tencent", "linode", "leaseweb", "m247", "cdn")):
+        return "机房"
+    if any(k in o for k in ("broadband", "cable", "fiber", "telecom", "comcast", "verizon",
+                            "chinanet", "china mobile", "china unicom", "internet service")):
+        return "宽带"
+    return "未知"
 
 
 def load_sources():
     cfg = json.loads((HERE / "sources.json").read_text(encoding="utf-8"))
-    return cfg, [s for s in cfg["sources"] if s.get("enable", True)]
+    out = []
+    for s in cfg["sources"]:
+        if not s.get("enable", True):
+            continue
+        repo = s["repo"]
+        br = s.get("branch") or "main"
+        path = s.get("path") or ""
+        s = dict(s)
+        s["_raw"] = f"https://raw.githubusercontent.com/{repo}/{br}/{path}"
+        s["_jsd"] = f"https://cdn.jsdelivr.net/gh/{repo}@{br}/{path}"
+        s["_api"] = f"https://api.github.com/repos/{repo}/contents/{path}?ref={br}"
+        s["_fastly"] = f"https://fastly.jsdelivr.net/gh/{repo}@{br}/{path}"
+        out.append(s)
+    return cfg, out
 
 
-def gather(sources):
-    """并发抓取所有源，返回 {id: text|None} 与耗时统计。"""
-    result = {}
-    t0 = time.time()
-    with ThreadPoolExecutor(max_workers=min(12, len(sources) or 1)) as pool:
-        futs = {pool.submit(fetch, s["url"]): s for s in sources}
-        for fut, s in futs.items():
-            pass
-        for fut, s in [(f, futs[f]) for f in futs]:
-            sid = s["id"]
-            try:
-                result[sid] = fut.result()
-            except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError, OSError) as e:
-                result[sid] = None
-                print(f"  [FAIL] {sid:14s} {type(e).__name__}")
-    return result, time.time() - t0
+def _http(url, headers, timeout=35):
+    req = urllib.request.Request(url, headers=headers)
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read()
+
+
+def fetch_one(s, token):
+    """按 GitHub API（带 token）→ raw → jsDelivr 的顺序抓；返回 (text, via, errors)。"""
+    errs = []
+    order = (["api"] if token else []) + ["raw", "fastly", "jsdelivr"]
+    for via in order:
+        try:
+            h = {"User-Agent": UA, "Accept": "*/*"}
+            if via == "api":
+                u = s["_api"]
+                h["Authorization"] = "Bearer " + token
+                h["Accept"] = "application/vnd.github.raw+json"
+            elif via == "raw":
+                u = s["_raw"]
+            elif via == "fastly":
+                u = s["_fastly"]
+            else:
+                u = s["_jsd"]
+            data = _http(u, h, 25)
+            if len(data) < 30:
+                raise ValueError("empty")
+            return data.decode("utf-8", "ignore"), via, errs
+        except Exception as e:
+            errs.append(f"{via}:{getattr(e, 'code', type(e).__name__)}")
+    return None, None, errs
+
+
+def fetch_repo_meta(s, token):
+    """取真实星数与最近 push 时间；失败返回 None。"""
+    if not token:
+        return None
+    try:
+        h = {"User-Agent": UA, "Accept": "application/vnd.github+json",
+             "Authorization": "Bearer " + token}
+        j = json.loads(_http(f"https://api.github.com/repos/{s['repo']}", h, 20).decode("utf-8", "ignore"))
+        return {"stars": int(j.get("stargazers_count") or 0),
+                "pushed": (j.get("pushed_at") or "")[:10]}
+    except Exception:
+        return None
 
 
 def collect(sources, payloads):
-    """解析 + 去重，返回 nodes 列表（含 sources 集合）。"""
+    """解析 + 去重，返回 nodes（含 srcs/cats 集合）与每个源的统计。"""
     by_fp = {}
     stats = []
     for s in sources:
-        text = payloads.get(s["id"])
-        if not text:
-            stats.append({"id": s["id"], "repo": s["repo"], "ok": False, "lines": 0, "parsed": 0})
-            continue
-        lines = parse.split_lines(text)
+        text = payloads.get(s["id"], {}).get("text")
+        lines = parse.split_lines(text) if text else []
         parsed = 0
         for line in lines:
             n = parse.parse_line(line)
@@ -80,237 +145,356 @@ def collect(sources, payloads):
             fp = n["fp"]
             if fp in by_fp:
                 by_fp[fp]["srcs"].add(s["repo"])
+                by_fp[fp]["cats"].add(s.get("cat", "public"))
                 continue
             n["srcs"] = {s["repo"]}
-            n["cats"] = {s["cat"]}
+            n["cats"] = {s.get("cat", "public")}
             n["country"] = parse.guess_country(n["name"])
             by_fp[fp] = n
-        stats.append({"id": s["id"], "repo": s["repo"], "ok": True, "lines": len(lines), "parsed": parsed})
+        stats.append({"id": s["id"], "repo": s["repo"], "ok": bool(text),
+                      "via": payloads.get(s["id"], {}).get("via"),
+                      "errors": payloads.get(s["id"], {}).get("errors", []),
+                      "lines": len(lines), "parsed": parsed})
     return list(by_fp.values()), stats
 
 
-def load_state(path: Path):
-    if path.exists():
+def load_json(path: Path, default):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return default
+
+
+def ip_geo(ips):
+    """ip-api 批量查出口 IP 的 ASN/运营方；失败返回空 dict。"""
+    out = {}
+    uniq = [x for x in dict.fromkeys(ips) if x]
+    for i in range(0, len(uniq), 100):
+        chunk = uniq[i:i + 100]
         try:
-            return json.loads(path.read_text(encoding="utf-8"))
-        except json.JSONDecodeError:
-            return {}
-    return {}
+            body = json.dumps([{"query": x} for x in chunk]).encode("utf-8")
+            req = urllib.request.Request(
+                "http://ip-api.com/batch?fields=status,country,countryCode,city,as,asname,isp,org,query",
+                data=body, headers={"Content-Type": "application/json", "User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=25) as r:
+                arr = json.loads(r.read().decode("utf-8", "ignore"))
+            for x in arr:
+                if isinstance(x, dict) and x.get("status") == "success":
+                    out[x.get("query", "")] = x
+        except Exception as e:
+            print(f"      [WARN] ip-api 查询失败：{type(e).__name__}")
+    return out
 
 
-def to_frontend(n, rtt, st, cfg, idx):
-    country = n["country"]
-    raw_name = n["name"] or f"{build.country_name(country)}-{idx:03d}"
-    short = re.sub(r"[\U0001F1E6-\U0001F1FF]{2}", "", raw_name)
-    short = re.sub(r"\s{2,}", " ", short).strip(" |-—·_")
-    if country != "--" and short.upper().startswith(country):
-        short = short[len(country):].strip(" |-—·_")
-    short = short[:24] or f"{country}-{idx:03d}"
-    srcs = sorted(n["srcs"])
+def clean_note(n, region, type_, idx):
+    raw = n.get("name") or ""
+    s = re.sub(r"[\U0001F1E6-\U0001F1FF]{2}", "", raw)
+    s = re.sub(r"\s{2,}", " ", s).strip(" |-—·_")
+    return (s[:24] or f"{region}-{type_}-{idx:03d}").strip()
+
+
+def to_frontend(n, r, st, name, geo, stars_map, now):
+    exit_ip = r.get("exit_ip") or ""
+    code = (r.get("exit_loc") or n.get("country") or "--").upper()
+    if code not in parse.COUNTRIES:
+        code = n.get("country") if n.get("country") in parse.COUNTRIES else "--"
+    region = parse.COUNTRIES.get(code, "未知")
+    info = geo.get(exit_ip) or {}
+    asn = info.get("as") or "—"
+    org = info.get("isp") or info.get("org") or info.get("asname") or "—"
+    city = info.get("city") or ""
+    rtt = int(r.get("rtt") or 0)
+    speed = float(r.get("speed") or 0)
+    streak = int(st.get("streak", 1))
+    ip_type = infer_ip_type(org) if org != "—" else "未知"
+    is_cf = bool(CF_IP.match(exit_ip or "")) or ("workers.dev" in (n.get("host") or ""))
+    if n["type"] == "ss":
+        enc = n.get("cipher") or "—"
+    elif n["type"] == "vmess":
+        enc = n.get("cipher") or "auto"
+    else:
+        enc = "tls1.3" if n.get("tls") else "none"
+    srcs = [{"repo": rp, "star": stars_map.get(rp, "—")} for rp in sorted(n["srcs"])]
+    cat = "free" if len(srcs) <= 1 else "public"
     risks = []
+    if streak <= 1:
+        risks.append({"lv": "md", "t": "本轮首次真连通过，还没经过多轮验证"})
+    if 0 < speed < 100:
+        risks.append({"lv": "md", "t": f"下载约 {int(speed)} KB/s，偏慢"})
     if len(srcs) == 1:
         risks.append({"lv": "hi", "t": "仅 1 个源收录，随时可能失效"})
-    if rtt > 500:
-        risks.append({"lv": "md", "t": f"延迟 {rtt}ms，实际体验偏差"})
-    if n["port"] not in (443, 8443, 2053, 2083, 2087, 2096):
-        risks.append({"lv": "lo", "t": f"非标准端口 {n['port']}，部分网络环境可能拦"})
+    if is_cf:
+        risks.append({"lv": "lo", "t": "Cloudflare 共享出口，部分网站风控较严"})
     if not risks:
-        risks.append({"lv": "lo", "t": "无明显风险标记"})
-
-    cat = "public"
-    if "airport" in n["cats"]:
-        cat = "airport"
-    elif len(srcs) <= 1:
-        cat = "free"
-
-    disp = f"[{rtt}ms] {country} {short}".strip()
+        risks.append({"lv": "lo", "t": "真连 204 通过，延迟与下载正常"})
+    yaml = "\n".join(build.clash_proxy_lines(name, n) or [])
     return {
-        "id": idx,
         "fp": n["fp"],
-        "name": disp,                     # 写进订阅的显示名（带延迟，Karing 里好认）
-        "region": build.country_name(country),
-        "city": "",
-        "flag": country,
-        "note": short,
+        "name": name,
+        "region": region,
+        "city": city,
+        "flag": code,
+        "note": clean_note(n, region, n["type"], 0),
         "proto": n["type"],
         "cat": cat,
-        "catTxt": {"airport": "机场", "public": "公益聚合", "free": "公开免费"}[cat],
+        "catTxt": {"public": "公益聚合", "free": "公开免费"}.get(cat, cat),
         "host": n["server"],
         "port": n["port"],
         "rtt": rtt,
-        "streak": st.get("streak", 0),
-        "isNew": st.get("streak", 0) <= 1,
+        "speed": round(speed, 1),
+        "streak": streak,
+        "isNew": streak <= 1,
         "tls": bool(n.get("tls")),
         "transport": n.get("net") or "tcp",
-        "enc": n.get("cipher") or n.get("scy") or ("tls1.3" if n.get("tls") else "none"),
-        "sni": n.get("sni") or "—",
+        "enc": enc,
+        "sni": n.get("sni") or n.get("host") or "—",
         "path": n.get("path") or "—",
-        "asn": "—",
-        "org": "—",
-        "ipType": "未知",
-        "isCF": False,
-        "first": st.get("first", now_str()[:16]),
-        "lastOk": now_str()[11:16],
-        "rtts": st.get("rtts", [rtt])[-5:],
-        "srcs": [{"repo": r, "star": "—"} for r in srcs],
-        "risk": risks[:3],
+        "flow": n.get("flow") or "",
+        "reality": bool(n.get("pbk")),
+        "asn": asn,
+        "org": org,
+        "ipType": ip_type,
+        "isCF": is_cf,
+        "exitIP": exit_ip or "—",
+        "exitCountry": code if code != "--" else "",
+        "first": st.get("first") or now[:16],
+        "lastOk": now[11:16],
+        "rtts": st.get("rtts") or [rtt],
+        "srcs": srcs,
+        "risk": risks[:4],
         "raw": n["raw"],
+        "yaml": yaml,
     }
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry", action="store_true", help="不测活、不写文件")
-    ap.add_argument("--limit", type=int, default=0, help="只处理前 N 个原始节点（调试用）")
+    ap.add_argument("--limit", type=int, default=0, help="只处理前 N 个去重节点（调试）")
+    ap.add_argument("--skip-real", action="store_true", help="调试：跳过 sing-box 真连，用 TCP 结果代替")
+    ap.add_argument("--out", default=str(ROOT), help="产物输出目录（默认仓库根目录）")
     args = ap.parse_args()
+    out = Path(args.out).resolve()
+    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or ""
 
     cfg, sources = load_sources()
-    print(f"== NODARIUM 采集器 == {now_str()}  源 {len(sources)} 个")
+    pcfg = cfg.get("probe", {})
+    oc = cfg.get("output", {})
+    print(f"== NODARIUM 采集器 == {now_str()}  源 {len(sources)} 个  token={'yes' if token else 'no'}")
 
-    print("[1/5] 抓取…")
-    payloads, dt = gather(sources)
-    ok_src = sum(1 for v in payloads.values() if v)
-    print(f"      完成 {ok_src}/{len(sources)} 个源，用时 {dt:.1f}s")
+    print("[1/6] 抓取…")
+    t0 = time.time()
+    payloads = {}
+    with ThreadPoolExecutor(max_workers=min(8, len(sources) or 1)) as pool:
+        futs = {pool.submit(fetch_one, s, token): s for s in sources}
+        for fut, s in futs.items():
+            text, via, errs = fut.result()
+            payloads[s["id"]] = {"text": text, "via": via, "errors": errs}
+    meta = {}
+    if token:
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            mf = {pool.submit(fetch_repo_meta, s, token): s for s in sources}
+            for fut, s in mf.items():
+                try:
+                    meta[s["repo"]] = fut.result()
+                except Exception:
+                    meta[s["repo"]] = None
+    ok_src = sum(1 for v in payloads.values() if v["text"])
+    print(f"      完成 {ok_src}/{len(sources)} 个源，用时 {time.time()-t0:.1f}s")
 
-    print("[2/5] 解析去重…")
+    print("[2/6] 解析去重…")
     nodes, stats = collect(sources, payloads)
     for s in stats:
         flag = "OK " if s["ok"] else "ERR"
-        print(f"      [{flag}] {s['id']:14s} 行 {s['lines']:5d} 解析 {s['parsed']:5d}  {s['repo']}")
+        print(f"      [{flag}] {s['id']:13s} via={str(s['via']):8s} 行 {s['lines']:6d} 解析 {s['parsed']:5d}  {s['repo']}"
+              + ("" if s["ok"] else "  " + ",".join(s["errors"])))
     print(f"      去重后 {len(nodes)} 个唯一节点")
-
     if args.limit:
         nodes = nodes[: args.limit]
+        print(f"      --limit → 只取 {len(nodes)} 个")
 
     if args.dry:
         print("[dry] 跳过测活与写盘")
         return
 
-    print("[3/5] TCP 测活…")
-    pcfg = cfg.get("probe", {})
+    print("[3/6] TCP 预筛…")
     t0 = time.time()
-    rtts = probe.probe_all(nodes, timeout=pcfg.get("timeout", 2.0),
-                           concurrency=pcfg.get("concurrency", 512))
-    alive = [(n, r) for n, r in zip(nodes, rtts) if r]
-    print(f"      存活 {len(alive)}/{len(nodes)}，用时 {time.time()-t0:.1f}s")
+    flags = probe.tcp_prefilter(nodes, float(pcfg.get("tcp_timeout", 1.5)),
+                                int(pcfg.get("tcp_concurrency", 800)))
+    cand = [n for n, ok in zip(nodes, flags) if ok]
+    print(f"      TCP 通 {len(cand)}/{len(nodes)}，用时 {time.time()-t0:.1f}s")
 
-    print("[4/5] 更新存活历史…")
-    state_path = ROOT / "data" / "state.json"
-    state = load_state(state_path)
-    ttl = timedelta(hours=pcfg.get("state_ttl_hours", 72))
-    cutoff = datetime.now(CST) - ttl
+    print("[4/6] sing-box 真连测活（204 + 256KB 下载 + 出口）…")
+    if args.skip_real:
+        results = [{"rtt": 100 + (i % 400), "speed": 999.0, "exit_ip": "", "exit_loc": n["country"]}
+                   for i, n in enumerate(cand)]
+        print("      [DEV] --skip-real：未走 sing-box，仅调试产物用")
+    else:
+        t0 = time.time()
+        results = probe.real_test(cand, pcfg)
+    min_speed = float(pcfg.get("min_speed_kbps", 30))
+    passed = []
+    slow = 0
+    for n, r in zip(cand, results):
+        if not r:
+            continue
+        if float(r.get("speed") or 0) < min_speed:
+            slow += 1
+            continue
+        passed.append((n, r))
+    print(f"      真连通过（含下载 ≥{min_speed:g}KB/s）{len(passed)} 个，能连但太慢剔除 {slow} 个")
+
+    print("[5/6] 更新存活档案 / 出口归属…")
+    data_dir_out = out / "data"
+    state_path = data_dir_out / "state.json"
+    old_state = load_json(state_path, {})
+    now = now_str()
     fresh = {}
-    for n, rtt in alive:
-        old = state.get(n["fp"], {})
-        streak = int(old.get("streak", 0)) + 1
-        hist = (old.get("rtts") or [])[-4:] + [rtt]
+    survivors = 0
+    for n, r in passed:
+        old = old_state.get(n["fp"], {})
+        if old:
+            survivors += 1
+        rtt = int(r.get("rtt") or 0)
+        spread = float(r.get("speed") or 0)
         fresh[n["fp"]] = {
-            "first": old.get("first") or now_str()[:16],
-            "streak": streak,
-            "rtts": hist[-5:],
-            "last": now_str(),
+            "first": old.get("first") or now[:16],
+            "streak": int(old.get("streak", 0)) + 1 if old else 1,
+            "rtts": ((old.get("rtts") or [])[-4:] + [rtt])[-5:],
+            "last": now,
+            "speed": round(spread, 1),
+            "exit": r.get("exit_loc") or "",
+            "exit_ip": r.get("exit_ip") or "",
         }
-    kept = 0
-    for fp, v in state.items():
-        if fp in fresh:
-            continue
-        try:
-            last = datetime.strptime(v.get("last", ""), "%Y-%m-%d %H:%M:%S").replace(tzinfo=CST)
-        except ValueError:
-            continue
-        if last >= cutoff:
-            fresh[fp] = dict(v, streak=0)   # 本轮掉线，存活链清零但不立即删
-            kept += 1
-    state_path.parent.mkdir(parents=True, exist_ok=True)
-    state_path.write_text(json.dumps(fresh, ensure_ascii=False), encoding="utf-8")
-    print(f"      历史 {len(fresh)} 条（其中本轮掉线保留 {kept} 条）")
+    dead = max(0, len(old_state) - survivors)
+    geo = {}
+    if not args.skip_real and passed:
+        t0 = time.time()
+        geo = ip_geo([r.get("exit_ip") for _, r in passed])
+        print(f"      出口归属查询 {len(geo)} 个，用时 {time.time()-t0:.1f}s")
 
-    print("[5/5] 生成产物…")
-    alive.sort(key=lambda x: (-len(x[0]["srcs"]), x[1]))
-    front = [to_frontend(n, r, fresh.get(n["fp"], {}), cfg, i + 1) for i, (n, r) in enumerate(alive)]
-
-    best_min = pcfg.get("best_min_streak", 6)
-    best = [f for f in front if f["streak"] >= best_min][: pcfg.get("best_limit", 50)]
-    if len(best) < 10:                      # 冷启动兜底：历史不足时取最快的
-        best = front[: min(50, len(front))]
-
-    # 组装订阅用的节点（name 换成带延迟的显示名）
-    for f in front:
-        f["raw"] = f["raw"]
-    sub_nodes = []
-    for f in front:
-        sub_nodes.append({
-            "name": f["name"], "type": f["proto"], "server": f["host"], "port": f["port"],
-            "secret": next((x[0]["secret"] for x in alive if x[0]["fp"] == f["fp"]), ""),
-            "cipher": f["enc"], "net": f["transport"], "path": f["path"], "sni": f["sni"],
-            "tls": f["tls"], "raw": f["raw"],
-        })
-    best_fps = {f["fp"] for f in best}
-    best_nodes = [x for x, f in zip(sub_nodes, front) if f["fp"] in best_fps]
-
-    sub = ROOT / "sub"
-    sub.mkdir(parents=True, exist_ok=True)
-    data = ROOT / "data"
-    data.mkdir(parents=True, exist_ok=True)
-
-    build.write_clash(sub / "clash.yaml", sub_nodes, pcfg.get("full_limit", 500))
-    build.write_clash(sub / "clash-best.yaml", best_nodes, pcfg.get("best_limit", 50))
-    build.write_base64(sub / "base64.txt", sub_nodes, pcfg.get("full_limit", 500))
-    build.write_base64(sub / "base64-best.txt", best_nodes, pcfg.get("best_limit", 50))
-    build.write_singbox(sub / "singbox.json", sub_nodes, pcfg.get("full_limit", 500))
-    build.write_singbox(sub / "singbox-best.json", best_nodes, pcfg.get("best_limit", 50))
-
-    meta = {
-        "updated": now_str(),
-        "stats": {"full": len(sub_nodes), "best": len(best_nodes),
-                  "avg": round(sum(x["rtt"] for x in front) / max(1, len(front))),
-                  "added": sum(1 for f in front if f["isNew"])},
-        "sources": [{"repo": s["repo"], "id": s["id"], "ok": s["ok"], "lines": s["lines"],
-                     "parsed": s["parsed"], "contrib": s["parsed"]} for s in stats],
-    }
-    # ---- 页面用数据：sources / log / srcdrop 与前端结构对齐 ----
-    page_sources = []
-    page_srcdrop = []
+    stars_map = {}
     for s in stats:
-        page_sources.append({
-            "repo": s["repo"], "star": "—",
-            "kind": "抓取正常" if s["ok"] else "抓取失败",
-            "desc": (f"本轮解析 {s['parsed']} 行" if s["ok"] else "本轮抓取失败，检查仓库路径或网络"),
-            "contrib": s["parsed"],
-        })
-        page_srcdrop.append({"repo": s["repo"], "add": s["parsed"],
-                             "drop": max(0, s["lines"] - s["parsed"])})
+        m = meta.get(s["repo"])
+        stars_map[s["repo"]] = format_stars(m["stars"]) if m else format_stars(
+            next((x.get("stars", 0) for x in sources if x["repo"] == s["repo"]), 0))
+
+    # 只保留两种订阅格式都能正确写出的节点
+    valid = []
+    for n, r in passed:
+        if not build.singbox_outbound(n, "x") or not build.clash_proxy_lines("x", n):
+            continue
+        st = fresh.get(n["fp"], {})
+        valid.append((n, r, st))
+    valid.sort(key=lambda x: (x[1].get("rtt") or 0, x[0]["fp"]))
+
+    # 稳定且唯一的名字：国旗 + 出口地区 + 协议 + fp 前缀
+    used = set()
+    front_all, pairs_all = [], []
+    for i, (n, r, st) in enumerate(valid):
+        code = (r.get("exit_loc") or n.get("country") or "--").upper()
+        if code not in parse.COUNTRIES:
+            code = n.get("country") if n.get("country") in parse.COUNTRIES else "--"
+        region = parse.COUNTRIES.get(code, "未知")
+        head = f"{parse.flag_emoji(code)} {region} {n['type']}"
+        for ln in (4, 5, 6, 8, 16):
+            name = f"{head} {n['fp'][:ln]}"
+            if name not in used:
+                break
+        used.add(name)
+        fe = to_frontend(n, r, st, name, geo, stars_map, now)
+        front_all.append(fe)
+        pairs_all.append((name, n))
+
+    full_limit = int(pcfg.get("full_limit", 250))
+    best_limit = int(pcfg.get("best_limit", 50))
+    best_min = int(pcfg.get("best_min_streak", 6))
+    full_pairs = pairs_all[:full_limit]
+    front = front_all[:full_limit]
+    for i, f in enumerate(front, 1):
+        f["id"] = i
+
+    best_pairs = [(nm, n) for (nm, n), f in zip(pairs_all, front_all)
+                  if f["streak"] >= best_min][:best_limit]
+    if len(best_pairs) < 10:
+        best_pairs = full_pairs[: min(best_limit, len(full_pairs))]
+    best_names = {nm for nm, _ in best_pairs}
+    for f in front:
+        f["isBest"] = f["name"] in best_names
+
+    avg = round(sum(f["rtt"] for f in front) / max(1, len(front)))
+    added = sum(1 for f in front if f["isNew"])
+    stats_page = {"full": len(front), "best": len(best_pairs), "avg": avg, "added": added,
+                  "dedup": len(nodes), "tcp": len(cand), "tested": len(passed) + slow,
+                  "sources_ok": ok_src, "sources_total": len(sources)}
+    print(f"      全量 {len(front)} / 精选 {len(best_pairs)} / 平均 {avg}ms / 新增 {added} / 剔除旧节点 {dead}")
+
+    print("[6/6] 生成产物…")
+    sub = out / "sub"
+    data_dir_out.mkdir(parents=True, exist_ok=True)
+    sub.mkdir(parents=True, exist_ok=True)
+    build.write_clash(sub / "clash.yaml", full_pairs)
+    build.write_clash(sub / "clash-best.yaml", best_pairs)
+    build.write_base64(sub / "base64.txt", full_pairs)
+    build.write_base64(sub / "base64-best.txt", best_pairs)
+    build.write_singbox(sub / "singbox.json", full_pairs)
+    build.write_singbox(sub / "singbox-best.json", best_pairs)
+
+    # 日志
+    log_path = data_dir_out / "log.json"
+    log_hist = load_json(log_path, [])
+    if not isinstance(log_hist, list):
+        log_hist = []
+    log_hist.insert(0, {"t": now[11:], "add": added, "drop": dead, "keep": len(front)})
+    log_hist = log_hist[:12]
+    log_path.write_text(json.dumps(log_hist, ensure_ascii=False), encoding="utf-8")
+    state_path.write_text(json.dumps(fresh, ensure_ascii=False), encoding="utf-8")
+
+    # 每源贡献（按最终全量节点统计）
+    contrib = {}
+    for f in front:
+        for s in f["srcs"]:
+            contrib[s["repo"]] = contrib.get(s["repo"], 0) + 1
+    page_sources, page_srcdrop = [], []
+    for s in stats:
+        m = meta.get(s["repo"]) or {}
+        stars = stars_map.get(s["repo"], "—")
+        c = contrib.get(s["repo"], 0)
+        if s["ok"]:
+            kind = "抓取正常"
+            desc = f"经 {s['via']} 抓取 · 解析 {s['parsed']} 行 · 全量贡献 {c} 条"
+        else:
+            kind = "抓取失败"
+            desc = "抓取失败：" + ",".join(s["errors"][:3])
+        page_sources.append({"repo": s["repo"], "star": stars, "kind": kind, "desc": desc,
+                             "contrib": c, "last": m.get("pushed", "")})
+        page_srcdrop.append({"repo": s["repo"], "add": c, "drop": max(0, s["parsed"] - c)})
     page_sources.sort(key=lambda x: -x["contrib"])
 
-    log_path = data / "log.json"
-    try:
-        log_hist = json.loads(log_path.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError):
-        log_hist = []
-    log_hist.insert(0, {"t": now_str()[11:], "add": meta["stats"]["added"],
-                        "drop": max(0, len(nodes) - len(sub_nodes)),
-                        "keep": len(sub_nodes)})
-    log_hist = log_hist[:10]
-    log_path.write_text(json.dumps(log_hist, ensure_ascii=False), encoding="utf-8")
-
-    payload = dict(meta)
-    payload.update({"sources": page_sources, "log": log_hist, "srcdrop": page_srcdrop})
-    build.write_nodes_json(data / "nodes.json", front, payload)
-    (data / "nodes.js").write_text(
+    payload = {
+        "updated": now,
+        "stats": stats_page,
+        "sources": page_sources,
+        "log": log_hist,
+        "srcdrop": page_srcdrop,
+    }
+    build.write_nodes_json(data_dir_out / "nodes.json", front, payload)
+    (data_dir_out / "nodes.js").write_text(
         "window.__NODES__ = " + json.dumps(payload | {"nodes": front}, ensure_ascii=False) + ";",
         encoding="utf-8")
 
-    # 页面：模板替换用户名
     tpl = ROOT / "web" / "index.html"
     if tpl.exists():
-        user = cfg.get("output", {}).get("user", "USERNAME")
-        base = cfg.get("output", {}).get("base_url", f"https://{user}.github.io/nodes")
+        user = oc.get("user", "USERNAME")
+        base = oc.get("base_url", f"https://{user}.github.io/nodes")
+        mirror = oc.get("mirror_base", "")
         html = tpl.read_text(encoding="utf-8")
         html = html.replace("https://USERNAME.github.io/nodes", base).replace("USERNAME", user)
-        (ROOT / "index.html").write_text(html, encoding="utf-8")
+        html = html.replace("__MIRROR_BASE__", mirror)
+        (out / "index.html").write_text(html, encoding="utf-8")
         print(f"      index.html 已生成（{user}）")
 
-    print(f"完成：全量 {len(sub_nodes)} 条 / 精选 {len(best_nodes)} 条 / 平均 {meta['stats']['avg']}ms")
+    print(f"完成：全量 {len(front)} 条 / 精选 {len(best_pairs)} 条 / 平均 {avg}ms")
 
 
 if __name__ == "__main__":

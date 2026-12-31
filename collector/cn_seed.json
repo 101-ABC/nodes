@@ -1,0 +1,193 @@
+{
+ "updated": "2026-12-31 11:55",
+ "note": "在中国移动广东网络下用 sing-box 真连 HTTPS 204 通过的种子节点；Actions 每轮只要源里还出现就保留。",
+ "nodes": [
+  {
+   "fp": "2c6c5c8a3f9789c6",
+   "raw": "vless://00000000-0000-0001-0000-000000000000@cdn.playremote.stream:443?&security=tls&fp=chrome&packet-encoding=xudp&alpn=http%2F1.1&sni=cdn.playremote.stream&type=ws&headerType=none&host=cdn.playremote.stream&path=%2Fsession-ws#%E4%BF%84%E7%BD%97%E6%96%AF+V2CROSS.COM",
+   "type": "vless",
+   "server": "cdn.playremote.stream",
+   "port": 443,
+   "sni": "cdn.playremote.stream",
+   "exit_loc": "PL",
+   "verified_at": "2026-12-31 11:55",
+   "via": "China Mobile Guangdong HTTPS 204"
+  },
+  {
+   "fp": "965e67a6f6dbda71",
+   "raw": "vless://1d53bb9d-5c26-4706-b067-a09df0d22578@172.235.50.209:443/?type=ws&encryption=none&flow=&host=itunes.apple.com&path=%2Fws&sni=itunes.apple.com&fp=chrome&security=reality&pbk=eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU&sid=0c2ca327&packetEncoding=xudp#United States/Los Angeles [GH:ripaojiedian/freenode]",
+   "type": "vless",
+   "server": "172.235.50.209",
+   "port": 443,
+   "sni": "itunes.apple.com",
+   "exit_loc": "US",
+   "verified_at": "2026-12-31 11:55",
+   "via": "China Mobile Guangdong HTTPS 204"
+  },
+  {
+   "fp": "7ca3a3264b58ceb8",
+   "raw": "vless://6df7893d-5ea1-4f88-80ef-d95c7e19f319@172.235.58.87:443/?type=ws&encryption=none&flow=&host=itunes.apple.com&path=%2Fws&sni=itunes.apple.com&fp=chrome&security=reality&pbk=sFwTyRmivLEnFqKEqqmyP_tYCvPF86g1NEjTiVZFyQg&sid=d9624900&packetEncoding=xudp#United States/Los Angeles [GH:ripaojiedian/freenode] #2",
+   "type": "vless",
+   "server": "172.235.58.87",
+   "port": 443,
+   "sni": "itunes.apple.com",
+   "exit_loc": "US",
+   "verified_at": "2026-12-31 11:55",
+   "via": "China Mobile Guangdong HTTPS 204"
+  },
+  {
+   "fp": "8bb47413fabd905a",
+   "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.109.228.99:19999?udp=1#%F0%9F%87%AB%F0%9F%87%B7FR_150%7C567KB%2Fs%7CM003-260806%20%5B0d504685bf81%5D",
+   "type": "ss",
+   "server": "38.109.228.99",
+   "port": 19999,
+   "sni": "",
+   "exit_loc": "FR",
+   "verified_at": "2026-12-31 11:55",
+   "via": "China Mobile Guangdong HTTPS 204"
+  },
+  {
+   "fp": "0933e9192ade2cd9",
+   "raw": "vless://31cd4fca-b4bd-4434-871d-7832dc7f5482@193.233.89.39:443?security=reality&type=tcp&sni=biliberda.spectrus.space&flow=xtls-rprx-vision&pbk=mb0tqhaP_7faGs4-HuGve9OSN8GJoMyeIIKKo2VNAWg&sid=0b51ddf12911312d&fp=chrome#🇷🇺254480 | ⚡️Telegram = t.me/SOSkeyNET",
+   "type": "vless",
+   "server": "193.233.89.39",
+   "port": 443,
+   "sni": "biliberda.spectrus.space",
+   "exit_loc": "RU",
+   "verified_at": "2026-12-31 11:55",
+   "via": "China Mobile Guangdong HTTPS 204"
+  },
+  {
+   "fp": "7b81595939fe2c25",
+   "raw": "vless://91f2eed2-8764-4838-b5e1-1ab74a669ea6@zibanabz.jonsonvip.ir:3939?encryption=none&security=reality&type=tcp&headerType=none&flow=xtls-rprx-vision&path=/@zibanabz&sni=ai.android&fp=chrome&pbk=dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA&sid=d9a2600fdecd7be2&spx=/16504cba99195d6#کانفیگ رایگان @zibanabz",
+   "type": "vless",
+   "server": "zibanabz.jonsonvip.ir",
+   "port": 3939,
+   "sni": "ai.android",
+   "exit_loc": "DE",
+   "verified_at": "2026-12-31 11:55",
+   "via": "China Mobile Guangdong HTTPS 204"
+  },
+  {
+   "fp": "3affd7f8734e5f40",
+   "raw": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=chrome&type=ws&host=site.check-looks.space&path=/#Channel : @Daily_Configs",
+   "type": "vless",
+   "server": "188.114.99.137",
+   "port": 2083,
+   "sni": "site.check-looks.space",
+   "exit_loc": "--",
+   "verified_at": "2026-12-31 11:55",
+   "via": "China Mobile Guangdong HTTPS 204"
+  },
+  {
+   "fp": "198d4dba09453377",
+   "raw": "vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@143.246.195.157:8448?security=reality&encryption=none&pbk=ipT42Jd5c_HMbbi-x0Qt12BGl2lGfJuZ5Im87DMfNGI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.loopia.se&sid=497b9fa9b6050f45#Tel-@ProxyMtAlpha🕋 6",
+   "type": "vless",
+   "server": "143.246.195.157",
+   "port": 8448,
+   "sni": "www.loopia.se",
+   "exit_loc": "SE",
+   "verified_at": "2026-12-31 11:55",
+   "via": "China Mobile Guangdong HTTPS 204"
+  },
+  {
+   "fp": "0230caabe233a853",
+   "raw": "vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@81.180.93.162:858?security=reality&encryption=none&pbk=pkXw-bIo_cCG58wzJX_U2IDxnLnrevJk3Zdo4ft2eTE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mobile.telekom.ro&sid=b25fad35f7a026d8#@NexGozar | 13",
+   "type": "vless",
+   "server": "81.180.93.162",
+   "port": 858,
+   "sni": "mobile.telekom.ro",
+   "exit_loc": "RO",
+   "verified_at": "2026-12-31 11:55",
+   "via": "China Mobile Guangdong HTTPS 204"
+  },
+  {
+   "fp": "23a36e033628edcf",
+   "raw": "vless://f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb@185.250.180.103:443?encryption=none&host=k0bqq.vgqb.an1.a6.edui.bbroot.com&path=/pg/li8571-f86256e9bb5299f2&security=tls&sni=k0bqq.vgqb.an1.a6.edui.bbroot.com&type=ws#@V2ray_confiig",
+   "type": "vless",
+   "server": "185.250.180.103",
+   "port": 443,
+   "sni": "k0bqq.vgqb.an1.a6.edui.bbroot.com",
+   "exit_loc": "US",
+   "verified_at": "2026-12-31 11:55",
+   "via": "China Mobile Guangdong HTTPS 204"
+  },
+  {
+   "fp": "191ad3558392120b",
+   "raw": "vless://f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb@89.127.218.61:443?encryption=none&host=k0bqq.vgqb.an1.a6.edui.bbroot.com&path=/pg/li8571-f86256e9bb5299f2&security=tls&sni=k0bqq.vgqb.an1.a6.edui.bbroot.com&type=ws#@V2ray_confiig",
+   "type": "vless",
+   "server": "89.127.218.61",
+   "port": 443,
+   "sni": "k0bqq.vgqb.an1.a6.edui.bbroot.com",
+   "exit_loc": "US",
+   "verified_at": "2026-12-31 11:55",
+   "via": "China Mobile Guangdong HTTPS 204"
+  },
+  {
+   "fp": "17a8dcc4b012d881",
+   "raw": "vless://00000000-0000-0001-0000-000000000000@95.129.236.176:443?security=tls&sni=cdn.playremote.stream&fp=chrome&type=ws&path=%2Fsession-ws&host=cdn.playremote.stream#RU 🇷🇺 | @Raydikalx | D4CD11",
+   "type": "vless",
+   "server": "95.129.236.176",
+   "port": 443,
+   "sni": "cdn.playremote.stream",
+   "exit_loc": "FI",
+   "verified_at": "2026-12-31 11:55",
+   "via": "China Mobile Guangdong HTTPS 204"
+  },
+  {
+   "fp": "3a882e5ba99e8105",
+   "raw": "vless://2688f666-17e7-4ccb-ada8-656e5aa8774d@45.9.41.8:443?flow=xtls-rprx-vision&security=reality&sni=api.qone.lat&fp=firefox&pbk=JnMNxFTDDU7JsSQe2QGG7tnHX9S-_DG3YcyE-aPMlGM#RU 🇷🇺 | @Raydikalx | F28832",
+   "type": "vless",
+   "server": "45.9.41.8",
+   "port": 443,
+   "sni": "api.qone.lat",
+   "exit_loc": "NL",
+   "verified_at": "2026-12-31 11:55",
+   "via": "China Mobile Guangdong HTTPS 204"
+  },
+  {
+   "fp": "24c8c97663297e50",
+   "raw": "vless://368f7f2a-6d52-44ad-88a4-da5a8f6c29f7@94.103.90.148:8111?security=tls&sni=cascade-va304.axolab.org&alpn=http%2F1.1&type=ws&path=%2Fpilot-ws&fp=android#RU 🇷🇺 | @Raydikalx | F722BE",
+   "type": "vless",
+   "server": "94.103.90.148",
+   "port": 8111,
+   "sni": "cascade-va304.axolab.org",
+   "exit_loc": "DE",
+   "verified_at": "2026-12-31 11:55",
+   "via": "China Mobile Guangdong HTTPS 204"
+  },
+  {
+   "fp": "c805f30ee9c2292b",
+   "raw": "vless://a4256f93-bffe-43e0-81ee-58139264e67f@91.92.49.181:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=wV34mOD0QbO8o6bDTAcql6PFUWFM9TE4n3GXf9lBHD0&security=reality&sni=pola.amanservice.online&type=tcp#PL 🇵🇱 | @Raydikalx | 958164",
+   "type": "vless",
+   "server": "91.92.49.181",
+   "port": 443,
+   "sni": "pola.amanservice.online",
+   "exit_loc": "PL",
+   "verified_at": "2026-12-31 11:55",
+   "via": "China Mobile Guangdong HTTPS 204"
+  },
+  {
+   "fp": "a8d845e2961d2dd3",
+   "raw": "vless://b538377e-c372-414d-bd02-becfed21852f@195.200.28.174:443?encryption=none&security=tls&sni=shazam.wbciran.com&fp=chrome&type=ws&host=shazam.wbciran.com&path=/u7HtaBd&insecure=0#NL 🇳🇱 | @Raydikalx | 4CFD56",
+   "type": "vless",
+   "server": "195.200.28.174",
+   "port": 443,
+   "sni": "shazam.wbciran.com",
+   "exit_loc": "US",
+   "verified_at": "2026-12-31 11:55",
+   "via": "China Mobile Guangdong HTTPS 204"
+  },
+  {
+   "fp": "b479df7971735600",
+   "raw": "vmess://eyJhZGQiOiIxNzMuMjMyLjIwMS4zNSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgMjZDNjg0IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjEyNzAsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgMjZDNjg0Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
+   "type": "vmess",
+   "server": "173.232.201.35",
+   "port": 1270,
+   "sni": "xmfhlpy.com",
+   "exit_loc": "US",
+   "verified_at": "2026-12-31 11:55",
+   "via": "China Mobile Guangdong HTTPS 204"
+  }
+ ]
+}

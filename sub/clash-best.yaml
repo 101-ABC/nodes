@@ -7,139 +7,349 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "🇩🇪 德国 ss 04f5"
-    type: ss
-    server: "51.44.165.15"
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+  - name: "🇺🇸 美国 vmess 3ad3"
+    type: vmess
+    server: "129.146.77.248"
+    port: 39495
+    uuid: "f836c736-87fc-4fde-aabc-00857ecdff3e"
+    alterId: 0
+    cipher: "auto"
     udp: true
-  - name: "🇩🇪 德国 ss 18d6"
-    type: ss
-    server: "34.245.193.127"
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "crQ/u2yhYOftKw1W41dny4lMF2Zhsb31kBK3OgaNCd8="
+    network: ws
+    ws-opts:
+      path: "/cctv13.m3u8"
+      headers:
+        Host: "none"
+  - name: "🇺🇸 美国 vless ffc0"
+    type: vless
+    server: "129.146.20.52"
+    port: 52709
+    uuid: "53f28446-c866-4e3a-ba8e-be9e888d90a8"
     udp: true
-  - name: "🇩🇪 德国 ss 29ec"
-    type: ss
-    server: "108.129.248.177"
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "7AzUzgElI3AdOBdWqALZ8iUzJHSxGHBx3lr3MH32CFk="
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "129.146.20.52"
+  - name: "🇺🇸 美国 vmess bc0e"
+    type: vmess
+    server: "129.146.77.248"
+    port: 39495
+    uuid: "f836c736-87fc-4fde-aabc-00857ecdff3e"
+    alterId: 0
+    cipher: "auto"
     udp: true
-  - name: "🇫🇷 法国 ss 8bb4"
+    network: ws
+    ws-opts:
+      path: "/cctv13.m3u8"
+      headers:
+        Host: "129.146.77.248"
+  - name: "🇺🇸 美国 ss 26f3"
     type: ss
-    server: "38.109.228.99"
+    server: "79.110.54.250"
+    port: 8080
+    cipher: "rc4-md5"
+    password: "14fFPrbezE3HDZzsMOr6"
+    udp: true
+  - name: "🇺🇸 美国 ss 55cc"
+    type: ss
+    server: "82.102.31.194"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇳🇱 荷兰 vless 755f"
-    type: vless
-    server: "187.55.160.130"
-    port: 443
-    uuid: "d86e6fda-e519-46ab-98eb-9ff9a9da5984"
+  - name: "🇺🇸 美国 ss 5f49"
+    type: ss
+    server: "45.43.192.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    tls: true
-    servername: "fpkj306lyr.cdn.cachefleet.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "pY-63RNNytmb3ZcFaa4BF_nut2eJulhO6N8qD5ND0iI"
-      short-id: "084338296e4a90a7"
-    skip-cert-verify: false
-    flow: xtls-rprx-vision
-  - name: "🇵🇱 波兰 vless 6fa1"
-    type: vless
-    server: "130.78.31.161"
-    port: 443
-    uuid: "79413245-e238-41f3-a8e3-58f14a66e47a"
+  - name: "🇺🇸 美国 ss bff9"
+    type: ss
+    server: "45.43.192.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4"
-      short-id: ""
-    skip-cert-verify: false
-    network: grpc
-    grpc-opts:
-      grpc-service-name: "grpc"
-  - name: "🇵🇱 波兰 vless e984"
-    type: vless
-    server: "178.20.46.61"
-    port: 2053
-    uuid: "ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426"
+  - name: "🇺🇸 美国 ss 2302"
+    type: ss
+    server: "91.219.212.162"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    tls: true
-    servername: "spbu.ru"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ"
-      short-id: "be6f7f3b9e3a816c"
-    skip-cert-verify: false
-    flow: xtls-rprx-vision
-  - name: "🇳🇱 荷兰 vless 0ab1"
-    type: vless
-    server: "196.240.125.202"
-    port: 8443
-    uuid: "7bfb92ce-640a-409b-b635-ac3ba2b33126"
+  - name: "🇺🇸 美国 ss 2c10"
+    type: ss
+    server: "176.126.192.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    tls: true
-    servername: "api-v2.wezen.stream"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    flow: xtls-rprx-vision
-  - name: "🇵🇱 波兰 vless 27ab"
-    type: vless
-    server: "82.22.41.62"
-    port: 443
-    uuid: "06285b43-b428-4512-9e49-715154406d4a"
+  - name: "🇺🇸 美国 ss 318d"
+    type: ss
+    server: "185.242.5.114"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    tls: true
-    servername: "usher.ttvnw.net"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM"
-      short-id: "db6c5ea1b87e1f59"
-    skip-cert-verify: false
-    flow: xtls-rprx-vision
-  - name: "🇬🇧 英国 vless 3ee8"
-    type: vless
-    server: "57.128.159.177"
-    port: 443
-    uuid: "0574bf4a-8d71-4eb0-898c-e0505d2bcd06"
+  - name: "🇺🇸 美国 ss 4097"
+    type: ss
+    server: "82.102.30.34"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    tls: true
-    servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "ZxEUAHeyhwAY6Pd_mYrDmXvLLpIWYrDreKMRoEa6A3k"
-      short-id: "91caff7495c0"
-    skip-cert-verify: false
-    flow: xtls-rprx-vision
-  - name: "🇯🇵 日本 vless b0bf"
-    type: vless
-    server: "45.76.100.165"
-    port: 443
-    uuid: "53427844-5ef5-4030-abbf-ec359c61e81d"
+  - name: "🇺🇸 美国 ss 5883"
+    type: ss
+    server: "79.110.54.178"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    tls: true
-    servername: "itunes.apple.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A"
-      short-id: "9dde1fdb"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "itunes.apple.com"
-  - name: "🇮🇹 意大利 vmess b3c1"
+  - name: "🇺🇸 美国 ss 77b6"
+    type: ss
+    server: "185.242.5.122"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss db08"
+    type: ss
+    server: "45.43.206.99"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss eed6"
+    type: ss
+    server: "45.43.206.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss f341"
+    type: ss
+    server: "158.173.4.209"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss 1373"
+    type: ss
+    server: "37.120.147.10"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss 2bf7"
+    type: ss
+    server: "91.219.212.186"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss 6045"
+    type: ss
+    server: "158.173.4.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss ce61"
+    type: ss
+    server: "79.110.53.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss e71a"
+    type: ss
+    server: "45.43.206.153"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss efa8"
+    type: ss
+    server: "176.126.194.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss 1f95"
+    type: ss
+    server: "45.43.206.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss 6451"
+    type: ss
+    server: "82.102.31.178"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss 8894"
+    type: ss
+    server: "45.43.206.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss f65a"
+    type: ss
+    server: "45.43.206.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss 23cc"
+    type: ss
+    server: "45.43.192.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss 7319"
+    type: ss
+    server: "45.43.206.90"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss 8b99"
+    type: ss
+    server: "176.126.194.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss a8d8"
+    type: ss
+    server: "45.43.206.117"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss b611"
+    type: ss
+    server: "45.43.206.126"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 vmess eb4a"
     type: vmess
-    server: "202.50.253.60"
-    port: 11371
+    server: "38.246.244.198"
+    port: 35123
+    uuid: "03bfb8fd-f09e-48a9-e52e-930577fb1853"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇺🇸 美国 ss fa2b"
+    type: ss
+    server: "79.110.53.234"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss 6309"
+    type: ss
+    server: "107.151.182.253"
+    port: 8080
+    cipher: "rc4-md5"
+    password: "14fFPrbezE3HDZzsMOr6"
+    udp: true
+  - name: "🇺🇸 美国 ss b590"
+    type: ss
+    server: "149.102.225.244"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss ca04"
+    type: ss
+    server: "45.43.206.108"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss f4c5"
+    type: ss
+    server: "45.43.192.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss 73cf"
+    type: ss
+    server: "50.3.39.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss ebd9"
+    type: ss
+    server: "107.151.182.197"
+    port: 8080
+    cipher: "rc4-md5"
+    password: "14fFPrbezE3HDZzsMOr6"
+    udp: true
+  - name: "🇺🇸 美国 ss 507c"
+    type: ss
+    server: "67.220.70.102"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss ea1f"
+    type: ss
+    server: "185.242.5.50"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss 11bd"
+    type: ss
+    server: "45.43.206.171"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss 16a0"
+    type: ss
+    server: "176.126.194.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss 1867"
+    type: ss
+    server: "108.181.9.202"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "G5p6ww4o67HB"
+    udp: true
+  - name: "🇺🇸 美国 ss 3ea3"
+    type: ss
+    server: "45.43.206.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 ss 4ea8"
+    type: ss
+    server: "82.102.31.122"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 vmess 1454"
+    type: vmess
+    server: "45.43.192.53"
+    port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -147,10 +357,17 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     skip-cert-verify: false
-  - name: "🇮🇹 意大利 vmess 7c3b"
+  - name: "🇺🇸 美国 ss aced"
+    type: ss
+    server: "79.110.53.42"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 vmess f3c6"
     type: vmess
-    server: "202.50.253.87"
-    port: 11371
+    server: "45.43.192.44"
+    port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -158,88 +375,17 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     skip-cert-verify: false
-  - name: "🇯🇵 日本 vless 018e"
-    type: vless
-    server: "139.162.91.247"
-    port: 443
-    uuid: "e7fed8d9-9f77-4057-a37c-c4e3c13f4d00"
-    udp: true
-    tls: true
-    servername: "itunes.apple.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "NmwbzVsKmWKf35Zdq82hIVfyvVgb10m9SpsELZm7v1Y"
-      short-id: "3237556a"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "itunes.apple.com"
-  - name: "🇫🇮 芬兰 vless 17a8"
-    type: vless
-    server: "95.129.236.176"
-    port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
-    udp: true
-    tls: true
-    servername: "cdn.playremote.stream"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/session-ws"
-      headers:
-        Host: "cdn.playremote.stream"
-  - name: "🇯🇵 日本 vless 2989"
-    type: vless
-    server: "139.162.116.131"
-    port: 443
-    uuid: "97fd035c-1158-47f4-bc36-3f90f4e907fd"
-    udp: true
-    tls: true
-    servername: "itunes.apple.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "ywZYALW85Ptx3MYoTUlwzJgClBnr4T-HyQfFpO-qmHU"
-      short-id: "02c57647"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "itunes.apple.com"
-  - name: "🇺🇸 美国 vmess f235"
+  - name: "🇺🇸 美国 vmess 1f85"
     type: vmess
-    server: "188.114.99.137"
-    port: 443
-    uuid: "6a89a215-22bf-4bd7-9642-b95b2e09583a"
+    server: "185.242.5.122"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
     tls: true
-    servername: "guanwang.awsno.com"
+    servername: "xmfhlpy.com"
     skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/hls/cctv5phd.m3u8"
-      headers:
-        Host: "guanwang.awsno.com"
-  - name: "🇫🇮 芬兰 vless 2c6c"
-    type: vless
-    server: "cdn.playremote.stream"
-    port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
-    udp: true
-    tls: true
-    servername: "cdn.playremote.stream"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/session-ws"
-      headers:
-        Host: "cdn.playremote.stream"
 
 proxy-groups:
   - name: "自动选择"
@@ -248,62 +394,94 @@ proxy-groups:
     interval: 300
     tolerance: 60
     proxies:
-      - "🇩🇪 德国 ss 04f5"
-      - "🇩🇪 德国 ss 18d6"
-      - "🇩🇪 德国 ss 29ec"
-      - "🇫🇷 法国 ss 8bb4"
-      - "🇳🇱 荷兰 vless 755f"
-      - "🇵🇱 波兰 vless 6fa1"
-      - "🇵🇱 波兰 vless e984"
-      - "🇳🇱 荷兰 vless 0ab1"
-      - "🇵🇱 波兰 vless 27ab"
-      - "🇬🇧 英国 vless 3ee8"
-      - "🇯🇵 日本 vless b0bf"
-      - "🇮🇹 意大利 vmess b3c1"
-      - "🇮🇹 意大利 vmess 7c3b"
-      - "🇯🇵 日本 vless 018e"
+      - "🇺🇸 美国 vmess 3ad3"
+      - "🇺🇸 美国 vless ffc0"
+      - "🇺🇸 美国 vmess bc0e"
+      - "🇺🇸 美国 ss 26f3"
+      - "🇺🇸 美国 ss 55cc"
+      - "🇺🇸 美国 ss 5f49"
+      - "🇺🇸 美国 ss bff9"
+      - "🇺🇸 美国 ss 2302"
+      - "🇺🇸 美国 ss 2c10"
+      - "🇺🇸 美国 ss 318d"
+      - "🇺🇸 美国 ss 4097"
+      - "🇺🇸 美国 ss 5883"
+      - "🇺🇸 美国 ss 77b6"
+      - "🇺🇸 美国 ss db08"
   - name: "故障转移"
     type: fallback
     url: "http://www.gstatic.com/generate_204"
     interval: 300
     proxies:
-      - "🇩🇪 德国 ss 04f5"
-      - "🇩🇪 德国 ss 18d6"
-      - "🇩🇪 德国 ss 29ec"
-      - "🇫🇷 法国 ss 8bb4"
-      - "🇳🇱 荷兰 vless 755f"
-      - "🇵🇱 波兰 vless 6fa1"
-      - "🇵🇱 波兰 vless e984"
-      - "🇳🇱 荷兰 vless 0ab1"
-      - "🇵🇱 波兰 vless 27ab"
-      - "🇬🇧 英国 vless 3ee8"
-      - "🇯🇵 日本 vless b0bf"
-      - "🇮🇹 意大利 vmess b3c1"
-      - "🇮🇹 意大利 vmess 7c3b"
-      - "🇯🇵 日本 vless 018e"
+      - "🇺🇸 美国 vmess 3ad3"
+      - "🇺🇸 美国 vless ffc0"
+      - "🇺🇸 美国 vmess bc0e"
+      - "🇺🇸 美国 ss 26f3"
+      - "🇺🇸 美国 ss 55cc"
+      - "🇺🇸 美国 ss 5f49"
+      - "🇺🇸 美国 ss bff9"
+      - "🇺🇸 美国 ss 2302"
+      - "🇺🇸 美国 ss 2c10"
+      - "🇺🇸 美国 ss 318d"
+      - "🇺🇸 美国 ss 4097"
+      - "🇺🇸 美国 ss 5883"
+      - "🇺🇸 美国 ss 77b6"
+      - "🇺🇸 美国 ss db08"
   - name: "手动选择"
     type: select
     proxies:
       - "自动选择"
       - "故障转移"
-      - "🇩🇪 德国 ss 04f5"
-      - "🇩🇪 德国 ss 18d6"
-      - "🇩🇪 德国 ss 29ec"
-      - "🇫🇷 法国 ss 8bb4"
-      - "🇳🇱 荷兰 vless 755f"
-      - "🇵🇱 波兰 vless 6fa1"
-      - "🇵🇱 波兰 vless e984"
-      - "🇳🇱 荷兰 vless 0ab1"
-      - "🇵🇱 波兰 vless 27ab"
-      - "🇬🇧 英国 vless 3ee8"
-      - "🇯🇵 日本 vless b0bf"
-      - "🇮🇹 意大利 vmess b3c1"
-      - "🇮🇹 意大利 vmess 7c3b"
-      - "🇯🇵 日本 vless 018e"
-      - "🇫🇮 芬兰 vless 17a8"
-      - "🇯🇵 日本 vless 2989"
-      - "🇺🇸 美国 vmess f235"
-      - "🇫🇮 芬兰 vless 2c6c"
+      - "🇺🇸 美国 vmess 3ad3"
+      - "🇺🇸 美国 vless ffc0"
+      - "🇺🇸 美国 vmess bc0e"
+      - "🇺🇸 美国 ss 26f3"
+      - "🇺🇸 美国 ss 55cc"
+      - "🇺🇸 美国 ss 5f49"
+      - "🇺🇸 美国 ss bff9"
+      - "🇺🇸 美国 ss 2302"
+      - "🇺🇸 美国 ss 2c10"
+      - "🇺🇸 美国 ss 318d"
+      - "🇺🇸 美国 ss 4097"
+      - "🇺🇸 美国 ss 5883"
+      - "🇺🇸 美国 ss 77b6"
+      - "🇺🇸 美国 ss db08"
+      - "🇺🇸 美国 ss eed6"
+      - "🇺🇸 美国 ss f341"
+      - "🇺🇸 美国 ss 1373"
+      - "🇺🇸 美国 ss 2bf7"
+      - "🇺🇸 美国 ss 6045"
+      - "🇺🇸 美国 ss ce61"
+      - "🇺🇸 美国 ss e71a"
+      - "🇺🇸 美国 ss efa8"
+      - "🇺🇸 美国 ss 1f95"
+      - "🇺🇸 美国 ss 6451"
+      - "🇺🇸 美国 ss 8894"
+      - "🇺🇸 美国 ss f65a"
+      - "🇺🇸 美国 ss 23cc"
+      - "🇺🇸 美国 ss 7319"
+      - "🇺🇸 美国 ss 8b99"
+      - "🇺🇸 美国 ss a8d8"
+      - "🇺🇸 美国 ss b611"
+      - "🇺🇸 美国 vmess eb4a"
+      - "🇺🇸 美国 ss fa2b"
+      - "🇺🇸 美国 ss 6309"
+      - "🇺🇸 美国 ss b590"
+      - "🇺🇸 美国 ss ca04"
+      - "🇺🇸 美国 ss f4c5"
+      - "🇺🇸 美国 ss 73cf"
+      - "🇺🇸 美国 ss ebd9"
+      - "🇺🇸 美国 ss 507c"
+      - "🇺🇸 美国 ss ea1f"
+      - "🇺🇸 美国 ss 11bd"
+      - "🇺🇸 美国 ss 16a0"
+      - "🇺🇸 美国 ss 1867"
+      - "🇺🇸 美国 ss 3ea3"
+      - "🇺🇸 美国 ss 4ea8"
+      - "🇺🇸 美国 vmess 1454"
+      - "🇺🇸 美国 ss aced"
+      - "🇺🇸 美国 vmess f3c6"
+      - "🇺🇸 美国 vmess 1f85"
 
 rules:
   - GEOIP,CN,DIRECT

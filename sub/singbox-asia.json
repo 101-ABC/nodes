@@ -16,86 +16,59 @@
    "tag": "节点选择",
    "outbounds": [
     "自动选择",
-    "🇯🇵 日本 ss 09a5",
-    "🇯🇵 日本 ss 0bb7",
-    "🇯🇵 日本 ss cc99",
-    "🇯🇵 日本 ss 9b8d",
-    "🇯🇵 日本 ss 2d55",
-    "🇯🇵 日本 ss fe83",
-    "🇯🇵 日本 ss a165",
-    "🇯🇵 日本 ss b252",
-    "🇯🇵 日本 ss 4a48",
-    "🇯🇵 日本 ss f56a",
-    "🇯🇵 日本 ss 4936",
-    "🇯🇵 日本 ss d69f",
-    "🇯🇵 日本 ss 6b15",
-    "🇯🇵 日本 ss 9b91",
-    "🇯🇵 日本 ss 14fc",
-    "🇯🇵 日本 ss 05fc",
-    "🇯🇵 日本 vmess 5635",
-    "🇯🇵 日本 vmess 8840",
-    "🇸🇬 新加坡 ss 0a20",
-    "🇰🇷 韩国 ss a3ba",
-    "🇯🇵 日本 vless 6e11",
-    "🇸🇬 新加坡 ss f4c0",
-    "🇰🇷 韩国 ss c751",
+    "🇯🇵 日本 vless 819a",
+    "🇭🇰 香港 vless 8544",
+    "🇭🇰 香港 vless 107f",
+    "🇯🇵 日本 vless 1138",
+    "🇯🇵 日本 vless f97d",
+    "🇯🇵 日本 vless 2989",
+    "🇸🇬 新加坡 vless 6851",
+    "🇸🇬 新加坡 vless ab85",
+    "🇯🇵 日本 vless e3f8",
+    "🇯🇵 日本 vless 018e",
+    "🇸🇬 新加坡 vless d335",
+    "🇯🇵 日本 vless e2ab",
+    "🇸🇬 新加坡 vless b0ef",
+    "🇸🇬 新加坡 vless 37cf",
+    "🇹🇼 台湾 vless 612a",
+    "🇹🇼 台湾 vless 1a08",
+    "🇯🇵 日本 vmess 988e",
+    "🇯🇵 日本 ss 9f2e",
+    "🇯🇵 日本 ss 95de",
+    "🇭🇰 香港 ss 2bac",
     "🇸🇬 新加坡 ss 1801",
-    "🇯🇵 日本 vless 66ff",
+    "🇸🇬 新加坡 vmess b029",
     "🇸🇬 新加坡 ss 28a7",
-    "🇸🇬 新加坡 ss 177e",
-    "🇸🇬 新加坡 ss d9d0",
-    "🇰🇷 韩国 ss 8969",
-    "🇸🇬 新加坡 ss fa86",
-    "🇭🇰 香港 ss 26c3",
-    "🇸🇬 新加坡 ss a8ba",
-    "🇸🇬 新加坡 ss 3d66",
-    "🇸🇬 新加坡 ss 4f6d",
-    "🇯🇵 日本 vmess fde6",
     "🇸🇬 新加坡 ss acf4",
-    "🇸🇬 新加坡 ss 3986",
-    "🇸🇬 新加坡 ss b3b5",
-    "🇯🇵 日本 vless aeec",
-    "🇯🇵 日本 vmess c4ef",
-    "🇸🇬 新加坡 ss de7e",
-    "🇸🇬 新加坡 ss 93b4",
-    "🇯🇵 日本 vless d318",
-    "🇸🇬 新加坡 ss 532e",
-    "🇰🇷 韩国 ss 7ec7",
-    "🇸🇬 新加坡 ss 47d7",
-    "🇰🇷 韩国 ss 6f06",
-    "🇰🇷 韩国 ss 6a8b",
-    "🇯🇵 日本 vless a5bb",
-    "🇯🇵 日本 vmess b4f2",
-    "🇯🇵 日本 vless 5519",
+    "🇯🇵 日本 trojan 6a85",
+    "🇭🇰 香港 vmess 0615",
+    "🇸🇬 新加坡 vmess 08a5",
+    "🇸🇬 新加坡 vmess 8a4f",
     "🇻🇳 越南 vless c4fc",
-    "🇹🇼 台湾 vless 1ba9",
     "🇻🇳 越南 ss f6c2",
     "🇻🇳 越南 ss 3394",
-    "🇯🇵 日本 vless bdce",
-    "🇯🇵 日本 trojan 6a85",
+    "🇯🇵 日本 ss 841c",
+    "🇳🇿 新西兰 vmess 2964",
+    "🇸🇬 新加坡 vmess 0974",
+    "🇭🇰 香港 vless 87d8",
+    "🇻🇳 越南 vless 2241",
     "🇦🇺 澳大利亚 vless bd8c",
-    "🇰🇷 韩国 vmess 00da",
-    "🇭🇰 香港 vless 2574",
-    "🇰🇷 韩国 vmess 0b8f",
-    "🇰🇷 韩国 vless 0515",
+    "🇰🇷 韩国 vless e854",
+    "🇹🇼 台湾 vless e213",
     "🇮🇳 印度 vless 5fdb",
+    "🇸🇬 新加坡 vless 02b5",
+    "🇯🇵 日本 vless a5bb",
+    "🇸🇬 新加坡 vless 4e56",
+    "🇭🇰 香港 vless 1265",
     "🇹🇼 台湾 vless 48ee",
-    "🇹🇼 台湾 vless 4dd0",
-    "🇰🇷 韩国 vmess 3b49",
-    "🇰🇷 韩国 vmess 7f1a",
-    "🇰🇷 韩国 ss 4902",
-    "🇭🇰 香港 vless 7c7b",
-    "🇮🇳 印度 vless 1bcd",
-    "🇸🇬 新加坡 vmess b0b0",
-    "🇸🇬 新加坡 vless 14f5",
-    "🇸🇬 新加坡 vmess 4871",
-    "🇸🇬 新加坡 vmess d9b1",
-    "🇰🇷 韩国 vless 4fd8",
-    "🇭🇰 香港 vmess 4c59",
-    "🇸🇬 新加坡 vmess 12d1",
-    "🇸🇬 新加坡 vmess a07e",
-    "🇸🇬 新加坡 vless bd86",
-    "🇸🇬 新加坡 vless 37cf",
+    "🇸🇬 新加坡 vless 38f2",
+    "🇹🇼 台湾 vless 69e2",
+    "🇹🇭 泰国 vless 637a",
+    "🇸🇬 新加坡 vless 7c7f",
+    "🇮🇩 印尼 vless 23d7",
+    "🇮🇳 印度 vless 4d52",
+    "🇯🇵 日本 trojan 6784",
+    "🇻🇳 越南 vless 0a21",
     "direct"
    ]
   },
@@ -103,223 +76,532 @@
    "type": "urltest",
    "tag": "自动选择",
    "outbounds": [
-    "🇯🇵 日本 ss 09a5",
-    "🇯🇵 日本 ss 0bb7",
-    "🇯🇵 日本 ss cc99",
-    "🇯🇵 日本 ss 9b8d",
-    "🇯🇵 日本 ss 2d55",
-    "🇯🇵 日本 ss fe83",
-    "🇯🇵 日本 ss a165",
-    "🇯🇵 日本 ss b252",
-    "🇯🇵 日本 ss 4a48",
-    "🇯🇵 日本 ss f56a",
-    "🇯🇵 日本 ss 4936",
-    "🇯🇵 日本 ss d69f",
-    "🇯🇵 日本 ss 6b15",
-    "🇯🇵 日本 ss 9b91",
-    "🇯🇵 日本 ss 14fc",
-    "🇯🇵 日本 ss 05fc",
-    "🇯🇵 日本 vmess 5635",
-    "🇯🇵 日本 vmess 8840",
-    "🇸🇬 新加坡 ss 0a20",
-    "🇰🇷 韩国 ss a3ba",
-    "🇯🇵 日本 vless 6e11",
-    "🇸🇬 新加坡 ss f4c0",
-    "🇰🇷 韩国 ss c751",
+    "🇯🇵 日本 vless 819a",
+    "🇭🇰 香港 vless 8544",
+    "🇭🇰 香港 vless 107f",
+    "🇯🇵 日本 vless 1138",
+    "🇯🇵 日本 vless f97d",
+    "🇯🇵 日本 vless 2989",
+    "🇸🇬 新加坡 vless 6851",
+    "🇸🇬 新加坡 vless ab85",
+    "🇯🇵 日本 vless e3f8",
+    "🇯🇵 日本 vless 018e",
+    "🇸🇬 新加坡 vless d335",
+    "🇯🇵 日本 vless e2ab",
+    "🇸🇬 新加坡 vless b0ef",
+    "🇸🇬 新加坡 vless 37cf",
+    "🇹🇼 台湾 vless 612a",
+    "🇹🇼 台湾 vless 1a08",
+    "🇯🇵 日本 vmess 988e",
+    "🇯🇵 日本 ss 9f2e",
+    "🇯🇵 日本 ss 95de",
+    "🇭🇰 香港 ss 2bac",
     "🇸🇬 新加坡 ss 1801",
-    "🇯🇵 日本 vless 66ff",
+    "🇸🇬 新加坡 vmess b029",
     "🇸🇬 新加坡 ss 28a7",
-    "🇸🇬 新加坡 ss 177e",
-    "🇸🇬 新加坡 ss d9d0",
-    "🇰🇷 韩国 ss 8969",
-    "🇸🇬 新加坡 ss fa86",
-    "🇭🇰 香港 ss 26c3",
-    "🇸🇬 新加坡 ss a8ba",
-    "🇸🇬 新加坡 ss 3d66",
-    "🇸🇬 新加坡 ss 4f6d",
-    "🇯🇵 日本 vmess fde6",
     "🇸🇬 新加坡 ss acf4",
-    "🇸🇬 新加坡 ss 3986",
-    "🇸🇬 新加坡 ss b3b5",
-    "🇯🇵 日本 vless aeec",
-    "🇯🇵 日本 vmess c4ef",
-    "🇸🇬 新加坡 ss de7e",
-    "🇸🇬 新加坡 ss 93b4",
-    "🇯🇵 日本 vless d318",
-    "🇸🇬 新加坡 ss 532e",
-    "🇰🇷 韩国 ss 7ec7",
-    "🇸🇬 新加坡 ss 47d7",
-    "🇰🇷 韩国 ss 6f06",
-    "🇰🇷 韩国 ss 6a8b",
-    "🇯🇵 日本 vless a5bb",
-    "🇯🇵 日本 vmess b4f2",
-    "🇯🇵 日本 vless 5519",
+    "🇯🇵 日本 trojan 6a85",
+    "🇭🇰 香港 vmess 0615",
+    "🇸🇬 新加坡 vmess 08a5",
+    "🇸🇬 新加坡 vmess 8a4f",
     "🇻🇳 越南 vless c4fc",
-    "🇹🇼 台湾 vless 1ba9",
     "🇻🇳 越南 ss f6c2",
     "🇻🇳 越南 ss 3394",
-    "🇯🇵 日本 vless bdce",
-    "🇯🇵 日本 trojan 6a85",
+    "🇯🇵 日本 ss 841c",
+    "🇳🇿 新西兰 vmess 2964",
+    "🇸🇬 新加坡 vmess 0974",
+    "🇭🇰 香港 vless 87d8",
+    "🇻🇳 越南 vless 2241",
     "🇦🇺 澳大利亚 vless bd8c",
-    "🇰🇷 韩国 vmess 00da",
-    "🇭🇰 香港 vless 2574",
-    "🇰🇷 韩国 vmess 0b8f",
-    "🇰🇷 韩国 vless 0515",
+    "🇰🇷 韩国 vless e854",
+    "🇹🇼 台湾 vless e213",
     "🇮🇳 印度 vless 5fdb",
+    "🇸🇬 新加坡 vless 02b5",
+    "🇯🇵 日本 vless a5bb",
+    "🇸🇬 新加坡 vless 4e56",
+    "🇭🇰 香港 vless 1265",
     "🇹🇼 台湾 vless 48ee",
-    "🇹🇼 台湾 vless 4dd0",
-    "🇰🇷 韩国 vmess 3b49",
-    "🇰🇷 韩国 vmess 7f1a",
-    "🇰🇷 韩国 ss 4902",
-    "🇭🇰 香港 vless 7c7b",
-    "🇮🇳 印度 vless 1bcd",
-    "🇸🇬 新加坡 vmess b0b0",
-    "🇸🇬 新加坡 vless 14f5",
-    "🇸🇬 新加坡 vmess 4871",
-    "🇸🇬 新加坡 vmess d9b1",
-    "🇰🇷 韩国 vless 4fd8",
-    "🇭🇰 香港 vmess 4c59",
-    "🇸🇬 新加坡 vmess 12d1",
-    "🇸🇬 新加坡 vmess a07e",
-    "🇸🇬 新加坡 vless bd86",
-    "🇸🇬 新加坡 vless 37cf"
+    "🇸🇬 新加坡 vless 38f2",
+    "🇹🇼 台湾 vless 69e2",
+    "🇹🇭 泰国 vless 637a",
+    "🇸🇬 新加坡 vless 7c7f",
+    "🇮🇩 印尼 vless 23d7",
+    "🇮🇳 印度 vless 4d52",
+    "🇯🇵 日本 trojan 6784",
+    "🇻🇳 越南 vless 0a21"
    ],
    "url": "http://www.gstatic.com/generate_204",
    "interval": "5m",
    "tolerance": 60
   },
   {
-   "type": "shadowsocks",
-   "tag": "🇯🇵 日本 ss 09a5",
-   "server": "47.74.27.11",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
+   "type": "vless",
+   "tag": "🇯🇵 日本 vless 819a",
+   "server": "8.211.150.75",
+   "server_port": 56697,
+   "uuid": "1c6a4944-f1a2-4a16-93c8-1a92f9d18d44",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "aws.amazon.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "jsr16BEVIstMHJsqLmXCXQt7dyf8o30Q9UaV2WbH3m8",
+     "short_id": ""
+    }
+   }
   },
   {
-   "type": "shadowsocks",
-   "tag": "🇯🇵 日本 ss 0bb7",
-   "server": "8.216.3.160",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
+   "type": "vless",
+   "tag": "🇭🇰 香港 vless 8544",
+   "server": "151.247.44.16",
+   "server_port": 52014,
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "cloudflare.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+     "short_id": "d4b7e8c1a9f2b3e5"
+    }
+   }
   },
   {
-   "type": "shadowsocks",
-   "tag": "🇯🇵 日本 ss cc99",
-   "server": "8.211.132.94",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
+   "type": "vless",
+   "tag": "🇭🇰 香港 vless 107f",
+   "server": "151.247.44.7",
+   "server_port": 52014,
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "cloudflare.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+     "short_id": "d4b7e8c1a9f2b3e5"
+    }
+   }
   },
   {
-   "type": "shadowsocks",
-   "tag": "🇯🇵 日本 ss 9b8d",
-   "server": "8.216.16.98",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
+   "type": "vless",
+   "tag": "🇯🇵 日本 vless 1138",
+   "server": "139.162.91.182",
+   "server_port": 443,
+   "uuid": "b4ec7f6b-b41e-4018-9f76-19204e138db9",
+   "tls": {
+    "enabled": true,
+    "server_name": "itunes.apple.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU",
+     "short_id": "db1a5f5e"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/ws",
+    "headers": {
+     "Host": "itunes.apple.com"
+    }
+   }
   },
   {
-   "type": "shadowsocks",
-   "tag": "🇯🇵 日本 ss 2d55",
-   "server": "8.211.174.191",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
+   "type": "vless",
+   "tag": "🇯🇵 日本 vless f97d",
+   "server": "139.162.90.40",
+   "server_port": 443,
+   "uuid": "11e7d5a9-f018-45e7-8596-40310de58605",
+   "tls": {
+    "enabled": true,
+    "server_name": "itunes.apple.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "n9FxdAN2dj1T8ClBd79XEraxi_i9_KJuP-c89IAfujY",
+     "short_id": "d41fc650"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/ws",
+    "headers": {
+     "Host": "itunes.apple.com"
+    }
+   }
   },
   {
-   "type": "shadowsocks",
-   "tag": "🇯🇵 日本 ss fe83",
-   "server": "8.216.1.127",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
+   "type": "vless",
+   "tag": "🇯🇵 日本 vless 2989",
+   "server": "139.162.116.131",
+   "server_port": 443,
+   "uuid": "97fd035c-1158-47f4-bc36-3f90f4e907fd",
+   "tls": {
+    "enabled": true,
+    "server_name": "itunes.apple.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "ywZYALW85Ptx3MYoTUlwzJgClBnr4T-HyQfFpO-qmHU",
+     "short_id": "02c57647"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/ws",
+    "headers": {
+     "Host": "itunes.apple.com"
+    }
+   }
   },
   {
-   "type": "shadowsocks",
-   "tag": "🇯🇵 日本 ss a165",
-   "server": "47.91.2.13",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
+   "type": "vless",
+   "tag": "🇸🇬 新加坡 vless 6851",
+   "server": "164.37.216.16",
+   "server_port": 52014,
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "cloudflare.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+     "short_id": "d4b7e8c1a9f2b3e5"
+    }
+   }
   },
   {
-   "type": "shadowsocks",
-   "tag": "🇯🇵 日本 ss b252",
-   "server": "47.74.40.77",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
+   "type": "vless",
+   "tag": "🇸🇬 新加坡 vless ab85",
+   "server": "87.229.48.16",
+   "server_port": 52014,
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "cloudflare.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+     "short_id": "d4b7e8c1a9f2b3e5"
+    }
+   }
   },
   {
-   "type": "shadowsocks",
-   "tag": "🇯🇵 日本 ss 4a48",
-   "server": "8.216.18.170",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
+   "type": "vless",
+   "tag": "🇯🇵 日本 vless e3f8",
+   "server": "96.62.214.20",
+   "server_port": 443,
+   "uuid": "de992a29-f171-457c-9ef3-ee6c74c55097",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "www.ubuntu.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "D2W-BzoDiBX29dF2xRIVPxke9RfMG2JH5RA1Q99MpiA",
+     "short_id": "4c9c63a5f4c30175"
+    }
+   }
   },
   {
-   "type": "shadowsocks",
-   "tag": "🇯🇵 日本 ss f56a",
-   "server": "47.91.31.150",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
+   "type": "vless",
+   "tag": "🇯🇵 日本 vless 018e",
+   "server": "139.162.91.247",
+   "server_port": 443,
+   "uuid": "e7fed8d9-9f77-4057-a37c-c4e3c13f4d00",
+   "tls": {
+    "enabled": true,
+    "server_name": "itunes.apple.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "NmwbzVsKmWKf35Zdq82hIVfyvVgb10m9SpsELZm7v1Y",
+     "short_id": "3237556a"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/ws",
+    "headers": {
+     "Host": "itunes.apple.com"
+    }
+   }
   },
   {
-   "type": "shadowsocks",
-   "tag": "🇯🇵 日本 ss 4936",
-   "server": "136.176.200.9",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+   "type": "vless",
+   "tag": "🇸🇬 新加坡 vless d335",
+   "server": "38.127.216.82",
+   "server_port": 443,
+   "uuid": "89900e62-0bb3-410e-991f-73001837294c",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "www.ubuntu.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "1lHyOfeMQnJ6e6tq75lwxCeLH6TGvjWoMP4R8zlCcBI",
+     "short_id": "13f0524036c12fc7"
+    }
+   }
   },
   {
-   "type": "shadowsocks",
-   "tag": "🇯🇵 日本 ss d69f",
-   "server": "8.211.131.30",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
+   "type": "vless",
+   "tag": "🇯🇵 日本 vless e2ab",
+   "server": "45.76.207.73",
+   "server_port": 443,
+   "uuid": "3783733f-8317-4d34-bee1-c600ce1033e5",
+   "tls": {
+    "enabled": true,
+    "server_name": "itunes.apple.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "T2AKMLLTuRYbJaUIpWOY3DXxUAZlHFttUtmtce_jdz4",
+     "short_id": "debe61d6"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/ws",
+    "headers": {
+     "Host": "itunes.apple.com"
+    }
+   }
   },
   {
-   "type": "shadowsocks",
-   "tag": "🇯🇵 日本 ss 6b15",
-   "server": "8.216.7.48",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
+   "type": "vless",
+   "tag": "🇸🇬 新加坡 vless b0ef",
+   "server": "206.206.78.36",
+   "server_port": 443,
+   "uuid": "e3f0c894-0f76-4683-a751-6a93da8fd14d",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "www.cloudflare.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "UOLfRKeEoVxkp-APTF2OlvFkKSoiR2mWzUuhSWxcVmQ",
+     "short_id": "133a3f10a1581047"
+    }
+   }
   },
   {
-   "type": "shadowsocks",
-   "tag": "🇯🇵 日本 ss 9b91",
-   "server": "136.176.200.18",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+   "type": "vless",
+   "tag": "🇸🇬 新加坡 vless 37cf",
+   "server": "91.124.168.7",
+   "server_port": 52014,
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "cloudflare.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+     "short_id": "d4b7e8c1a9f2b3e5"
+    }
+   }
   },
   {
-   "type": "shadowsocks",
-   "tag": "🇯🇵 日本 ss 14fc",
-   "server": "8.216.9.15",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
+   "type": "vless",
+   "tag": "🇹🇼 台湾 vless 612a",
+   "server": "154.9.247.40",
+   "server_port": 443,
+   "uuid": "3963f2bd-4aea-4461-b8e5-d485c76de9ce",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "www.cloudflare.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I",
+     "short_id": "67e88077ab331caa"
+    }
+   }
   },
   {
-   "type": "shadowsocks",
-   "tag": "🇯🇵 日本 ss 05fc",
-   "server": "8.216.15.55",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
+   "type": "vless",
+   "tag": "🇹🇼 台湾 vless 1a08",
+   "server": "130.94.36.68",
+   "server_port": 443,
+   "uuid": "1e95ba10-cae4-4ecc-b8c9-f170fb71e401",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "www.ubuntu.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs",
+     "short_id": "5d8f27f6f68c50ed"
+    }
+   }
   },
   {
    "type": "vmess",
-   "tag": "🇯🇵 日本 vmess 5635",
-   "server": "136.176.200.15",
+   "tag": "🇯🇵 日本 vmess 988e",
+   "server": "116.206.92.180",
+   "server_port": 443,
+   "uuid": "a7e26545-0fb8-4d50-94bc-3740d57a33e8",
+   "security": "auto",
+   "alter_id": 0
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "🇯🇵 日本 ss 9f2e",
+   "server": "8.216.6.223",
+   "server_port": 5555,
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "🇯🇵 日本 ss 95de",
+   "server": "8.216.10.204",
+   "server_port": 5555,
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "🇭🇰 香港 ss 2bac",
+   "server": "138.199.62.226",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "🇸🇬 新加坡 ss 1801",
+   "server": "91.124.168.9",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "vmess",
+   "tag": "🇸🇬 新加坡 vmess b029",
+   "server": "195.133.135.238",
+   "server_port": 10086,
+   "uuid": "b831381d-6324-4d53-ad4f-8cda48b30811",
+   "security": "auto",
+   "alter_id": 0
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "🇸🇬 新加坡 ss 28a7",
+   "server": "15.235.212.184",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "🇸🇬 新加坡 ss acf4",
+   "server": "128.1.186.132",
+   "server_port": 8080,
+   "method": "rc4-md5",
+   "password": "14fFPrbezE3HDZzsMOr6"
+  },
+  {
+   "type": "trojan",
+   "tag": "🇯🇵 日本 trojan 6a85",
+   "server": "178.157.60.192",
+   "server_port": 8446,
+   "password": "XRFfRVHwDS9knO5G",
+   "tls": {
+    "enabled": true,
+    "server_name": "www.microsoft.com",
+    "insecure": true,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   }
+  },
+  {
+   "type": "vmess",
+   "tag": "🇭🇰 香港 vmess 0615",
+   "server": "151.247.44.6",
    "server_port": 11371,
    "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
    "security": "auto",
@@ -336,8 +618,26 @@
   },
   {
    "type": "vmess",
-   "tag": "🇯🇵 日本 vmess 8840",
-   "server": "136.176.200.8",
+   "tag": "🇸🇬 新加坡 vmess 08a5",
+   "server": "87.229.48.15",
+   "server_port": 11371,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "security": "auto",
+   "alter_id": 0,
+   "tls": {
+    "enabled": true,
+    "server_name": "xmfhlpy.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   }
+  },
+  {
+   "type": "vmess",
+   "tag": "🇸🇬 新加坡 vmess 8a4f",
+   "server": "87.229.48.17",
    "server_port": 1270,
    "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
    "security": "auto",
@@ -353,396 +653,11 @@
    }
   },
   {
-   "type": "shadowsocks",
-   "tag": "🇸🇬 新加坡 ss 0a20",
-   "server": "155.117.141.9",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "🇰🇷 韩国 ss a3ba",
-   "server": "141.164.34.105",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "vless",
-   "tag": "🇯🇵 日本 vless 6e11",
-   "server": "140.245.91.236",
-   "server_port": 52923,
-   "uuid": "f6c628d0-209d-48cd-bf99-627e96138b8e",
-   "transport": {
-    "type": "ws",
-    "path": "/",
-    "headers": {
-     "Host": "140.245.91.236"
-    }
-   }
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "🇸🇬 新加坡 ss f4c0",
-   "server": "155.117.141.18",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "🇰🇷 韩国 ss c751",
-   "server": "158.247.239.153",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "🇸🇬 新加坡 ss 1801",
-   "server": "91.124.168.9",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "vless",
-   "tag": "🇯🇵 日本 vless 66ff",
-   "server": "158.101.151.157",
-   "server_port": 443,
-   "uuid": "66171cbe-0b4b-4b24-99f6-d5a822f4dc9a",
-   "flow": "xtls-rprx-vision",
-   "tls": {
-    "enabled": true,
-    "server_name": "www.microsoft.com",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8",
-     "short_id": "684c7531e599dec0"
-    }
-   }
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "🇸🇬 新加坡 ss 28a7",
-   "server": "15.235.212.184",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "🇸🇬 新加坡 ss 177e",
-   "server": "95.134.118.18",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "🇸🇬 新加坡 ss d9d0",
-   "server": "147.136.86.18",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "🇰🇷 韩国 ss 8969",
-   "server": "158.247.233.85",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "🇸🇬 新加坡 ss fa86",
-   "server": "164.37.216.9",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "🇭🇰 香港 ss 26c3",
-   "server": "38.207.142.92",
-   "server_port": 3443,
-   "method": "chacha20-ietf-poly1305",
-   "password": "woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "🇸🇬 新加坡 ss a8ba",
-   "server": "68.183.227.236",
-   "server_port": 8080,
-   "method": "rc4-md5",
-   "password": "14fFPrbezE3HDZzsMOr6"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "🇸🇬 新加坡 ss 3d66",
-   "server": "68.183.227.4",
-   "server_port": 8080,
-   "method": "rc4-md5",
-   "password": "14fFPrbezE3HDZzsMOr6"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "🇸🇬 新加坡 ss 4f6d",
-   "server": "68.183.227.180",
-   "server_port": 8080,
-   "method": "rc4-md5",
-   "password": "14fFPrbezE3HDZzsMOr6"
-  },
-  {
-   "type": "vmess",
-   "tag": "🇯🇵 日本 vmess fde6",
-   "server": "161.33.20.255",
-   "server_port": 8880,
-   "uuid": "e0856508-d693-450a-a099-455091dc4f25",
-   "security": "auto",
-   "alter_id": 0,
-   "transport": {
-    "type": "ws",
-    "path": "/e0856508-d693-450a-a099-455091dc4f25-vm",
-    "headers": {
-     "Host": "161.33.20.255"
-    }
-   }
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "🇸🇬 新加坡 ss acf4",
-   "server": "128.1.186.132",
-   "server_port": 8080,
-   "method": "rc4-md5",
-   "password": "14fFPrbezE3HDZzsMOr6"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "🇸🇬 新加坡 ss 3986",
-   "server": "91.124.168.18",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "🇸🇬 新加坡 ss b3b5",
-   "server": "164.37.216.18",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "vless",
-   "tag": "🇯🇵 日本 vless aeec",
-   "server": "38.207.136.179",
-   "server_port": 443,
-   "uuid": "aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6",
-   "flow": "xtls-rprx-vision",
-   "tls": {
-    "enabled": true,
-    "server_name": "www.apple.com",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co",
-     "short_id": "e60808a5876b245d"
-    }
-   }
-  },
-  {
-   "type": "vmess",
-   "tag": "🇯🇵 日本 vmess c4ef",
-   "server": "168.138.43.75",
-   "server_port": 80,
-   "uuid": "11c3627f-31e8-4695-dfbd-34076e2f1f5d",
-   "security": "auto",
-   "alter_id": 0,
-   "transport": {
-    "type": "ws",
-    "path": "/cctv13.m3u8",
-    "headers": {
-     "Host": "None"
-    }
-   }
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "🇸🇬 新加坡 ss de7e",
-   "server": "155.117.215.18",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "🇸🇬 新加坡 ss 93b4",
-   "server": "87.229.48.9",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "vless",
-   "tag": "🇯🇵 日本 vless d318",
-   "server": "103.137.215.121",
-   "server_port": 443,
-   "uuid": "7d68db13-75fc-4b2f-a2c6-e4923dc3d308",
-   "flow": "xtls-rprx-vision",
-   "tls": {
-    "enabled": true,
-    "server_name": "www.apple.com",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA",
-     "short_id": "9de0781494911ff3"
-    }
-   }
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "🇸🇬 新加坡 ss 532e",
-   "server": "82.110.49.18",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "🇰🇷 韩国 ss 7ec7",
-   "server": "141.164.54.56",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "🇸🇬 新加坡 ss 47d7",
-   "server": "155.117.215.9",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "🇰🇷 韩国 ss 6f06",
-   "server": "141.164.37.134",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "🇰🇷 韩国 ss 6a8b",
-   "server": "158.247.197.93",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "vless",
-   "tag": "🇯🇵 日本 vless a5bb",
-   "server": "46.250.250.149",
-   "server_port": 2053,
-   "uuid": "1b7ff521-a2a5-479e-8cab-7f46c9dc1c6a",
-   "tls": {
-    "enabled": true,
-    "server_name": "www.cloudflare.com",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE",
-     "short_id": "1ae3e2a180b2e0f8"
-    }
-   }
-  },
-  {
-   "type": "vmess",
-   "tag": "🇯🇵 日本 vmess b4f2",
-   "server": "126.25.69.241",
-   "server_port": 2082,
-   "uuid": "3b819471-cb38-41a8-ad11-81325bc16ee3",
-   "security": "auto",
-   "alter_id": 0,
-   "transport": {
-    "type": "ws",
-    "path": "/3b819471-cb38-41a8-ad11-81325bc16ee3-vm",
-    "headers": {
-     "Host": "www.bing.com"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "🇯🇵 日本 vless 5519",
-   "server": "31.76.91.98",
-   "server_port": 443,
-   "uuid": "7072eeba-94fd-4fb3-92f2-a4506dd84cd8",
-   "flow": "xtls-rprx-vision",
-   "tls": {
-    "enabled": true,
-    "server_name": "fuji.etherhub.cc",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg",
-     "short_id": "bd6f67b6b2152b45"
-    }
-   }
-  },
-  {
    "type": "vless",
    "tag": "🇻🇳 越南 vless c4fc",
    "server": "150.95.109.109",
    "server_port": 2086,
    "uuid": "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
-  },
-  {
-   "type": "vless",
-   "tag": "🇹🇼 台湾 vless 1ba9",
-   "server": "35.236.181.93",
-   "server_port": 443,
-   "uuid": "e3c64d9b-ae65-4c95-b262-0821b77d0b69",
-   "flow": "xtls-rprx-vision",
-   "tls": {
-    "enabled": true,
-    "server_name": "www.apple.com",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "uIIATCsIbBkFm2RPUL6ZS4dGnebgpuZT__F-ZFY2j3U",
-     "short_id": "af7c64"
-    }
-   }
   },
   {
    "type": "shadowsocks",
@@ -761,11 +676,55 @@
    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
+   "type": "shadowsocks",
+   "tag": "🇯🇵 日本 ss 841c",
+   "server": "64.176.58.253",
+   "server_port": 8444,
+   "method": "2022-blake3-aes-128-gcm",
+   "password": "VIJ+wuvgdM65pBsmgo4DzA=="
+  },
+  {
+   "type": "vmess",
+   "tag": "🇳🇿 新西兰 vmess 2964",
+   "server": "62.93.164.113",
+   "server_port": 1270,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "security": "auto",
+   "alter_id": 0,
+   "tls": {
+    "enabled": true,
+    "server_name": "xmfhlpy.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   }
+  },
+  {
+   "type": "vmess",
+   "tag": "🇸🇬 新加坡 vmess 0974",
+   "server": "91.124.168.6",
+   "server_port": 11371,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "security": "auto",
+   "alter_id": 0,
+   "tls": {
+    "enabled": true,
+    "server_name": "xmfhlpy.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   }
+  },
+  {
    "type": "vless",
-   "tag": "🇯🇵 日本 vless bdce",
-   "server": "116.206.93.33",
-   "server_port": 443,
-   "uuid": "6860a77e-bade-46f9-a014-07a9d5403e1f",
+   "tag": "🇭🇰 香港 vless 87d8",
+   "server": "8.217.1.203",
+   "server_port": 8443,
+   "uuid": "8b17beac-b143-447d-aa68-14cbb121a602",
    "flow": "xtls-rprx-vision",
    "tls": {
     "enabled": true,
@@ -777,24 +736,30 @@
     },
     "reality": {
      "enabled": true,
-     "public_key": "QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI",
-     "short_id": "9b395e284c122848"
+     "public_key": "74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38",
+     "short_id": "0bf55f64"
     }
    }
   },
   {
-   "type": "trojan",
-   "tag": "🇯🇵 日本 trojan 6a85",
-   "server": "178.157.60.192",
-   "server_port": 8446,
-   "password": "XRFfRVHwDS9knO5G",
+   "type": "vless",
+   "tag": "🇻🇳 越南 vless 2241",
+   "server": "171.244.3.2",
+   "server_port": 52014,
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "flow": "xtls-rprx-vision",
    "tls": {
     "enabled": true,
-    "server_name": "www.microsoft.com",
-    "insecure": true,
+    "server_name": "cloudflare.com",
+    "insecure": false,
     "utls": {
      "enabled": true,
      "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+     "short_id": "d4b7e8c1a9f2b3e5"
     }
    }
   },
@@ -821,20 +786,11 @@
    }
   },
   {
-   "type": "vmess",
-   "tag": "🇰🇷 韩国 vmess 00da",
-   "server": "129.154.61.196",
-   "server_port": 800,
-   "uuid": "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0",
-   "security": "auto",
-   "alter_id": 0
-  },
-  {
    "type": "vless",
-   "tag": "🇭🇰 香港 vless 2574",
-   "server": "8.217.1.203",
-   "server_port": 8443,
-   "uuid": "8b17beac-b143-447d-aa68-14cbb121a602",
+   "tag": "🇰🇷 韩国 vless e854",
+   "server": "203.227.191.97",
+   "server_port": 443,
+   "uuid": "a816c16c-e49c-4504-b57c-8b984ba79c65",
    "flow": "xtls-rprx-vision",
    "tls": {
     "enabled": true,
@@ -846,37 +802,21 @@
     },
     "reality": {
      "enabled": true,
-     "public_key": "74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38",
-     "short_id": "0bf55f64"
-    }
-   }
-  },
-  {
-   "type": "vmess",
-   "tag": "🇰🇷 韩国 vmess 0b8f",
-   "server": "132.145.80.230",
-   "server_port": 80,
-   "uuid": "5155860e-d07d-46c3-9128-3afbd84626c7",
-   "security": "auto",
-   "alter_id": 0,
-   "transport": {
-    "type": "ws",
-    "path": "/cctv13.m3u8",
-    "headers": {
-     "Host": "kr02.a0a.xyz"
+     "public_key": "Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w",
+     "short_id": "48a23b8e56c6a285"
     }
    }
   },
   {
    "type": "vless",
-   "tag": "🇰🇷 韩国 vless 0515",
-   "server": "158.247.218.240",
-   "server_port": 52014,
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "tag": "🇹🇼 台湾 vless e213",
+   "server": "ercefigyhlynzpzaax.ffssslsonline.buzz",
+   "server_port": 443,
+   "uuid": "6fd67056-b936-4e7c-bf43-fc4b69c965d8",
    "flow": "xtls-rprx-vision",
    "tls": {
     "enabled": true,
-    "server_name": "cloudflare.com",
+    "server_name": "fastcdn.hoyoverse.com",
     "insecure": false,
     "utls": {
      "enabled": true,
@@ -884,8 +824,8 @@
     },
     "reality": {
      "enabled": true,
-     "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-     "short_id": "d4b7e8c1a9f2b3e5"
+     "public_key": "zgkTzXOw0NXuaQVKrsWDyMf63cnJ8vuXSctDRDWIYxg",
+     "short_id": "586d97f1697041"
     }
    }
   },
@@ -907,6 +847,93 @@
      "enabled": true,
      "public_key": "5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI",
      "short_id": "83877c9bc8b1934e"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "🇸🇬 新加坡 vless 02b5",
+   "server": "5.34.177.164",
+   "server_port": 443,
+   "uuid": "ca678d26-5435-4d13-b378-06c4c3b070ff",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "gateway.icloud.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA",
+     "short_id": "b2efed6d157e7bb0"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "🇯🇵 日本 vless a5bb",
+   "server": "46.250.250.149",
+   "server_port": 2053,
+   "uuid": "1b7ff521-a2a5-479e-8cab-7f46c9dc1c6a",
+   "tls": {
+    "enabled": true,
+    "server_name": "www.cloudflare.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE",
+     "short_id": "1ae3e2a180b2e0f8"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "🇸🇬 新加坡 vless 4e56",
+   "server": "149.88.107.40",
+   "server_port": 8443,
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "adfstat.yandex.ru",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+     "short_id": "d4b7e8c1a9f2b3e5"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "🇭🇰 香港 vless 1265",
+   "server": "85.155.149.171",
+   "server_port": 443,
+   "uuid": "9285b55d-ad50-4908-a1ad-9be28427c462",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "www.ubuntu.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "TA40HnnTC91oXccGREVMJzWD_eOUbD2ZNeCowk6oOh0",
+     "short_id": "131762b75bb6de0e"
     }
    }
   },
@@ -934,91 +961,10 @@
   },
   {
    "type": "vless",
-   "tag": "🇹🇼 台湾 vless 4dd0",
-   "server": "151.242.189.2",
-   "server_port": 8443,
-   "uuid": "e99235e6-0ee7-4594-a773-f81babf69c23",
-   "flow": "xtls-rprx-vision",
-   "tls": {
-    "enabled": true,
-    "server_name": "vps.gwaa.cc",
-    "insecure": true,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   }
-  },
-  {
-   "type": "vmess",
-   "tag": "🇰🇷 韩国 vmess 3b49",
-   "server": "140.238.2.81",
-   "server_port": 39892,
-   "uuid": "2f05e358-0758-45ef-98c0-23e975ad2c46",
-   "security": "auto",
-   "alter_id": 0,
-   "transport": {
-    "type": "ws",
-    "path": "/2f05e358-0758-45ef-98c0-23e975ad2c46-vm",
-    "headers": {
-     "Host": "140.238.2.81"
-    }
-   }
-  },
-  {
-   "type": "vmess",
-   "tag": "🇰🇷 韩国 vmess 7f1a",
-   "server": "64.176.226.66",
-   "server_port": 1270,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "security": "auto",
-   "alter_id": 0,
-   "tls": {
-    "enabled": true,
-    "server_name": "xmfhlpy.com",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   }
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "🇰🇷 韩国 ss 4902",
-   "server": "107.174.178.50",
-   "server_port": 10093,
-   "method": "aes-128-gcm",
-   "password": "zbks5bFgbYeSpZyEQ6QY0Xiw"
-  },
-  {
-   "type": "vless",
-   "tag": "🇭🇰 香港 vless 7c7b",
-   "server": "42.200.230.114",
+   "tag": "🇸🇬 新加坡 vless 38f2",
+   "server": "46.250.231.137",
    "server_port": 443,
-   "uuid": "6fd67056-b936-4e7c-bf43-fc4b69c965d8",
-   "flow": "xtls-rprx-vision",
-   "tls": {
-    "enabled": true,
-    "server_name": "fastcdn.hoyoverse.com",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "9yekigKaUTSYpxtiZ0LFCP7Axfy9s-TCHhX4wY0lZGA",
-     "short_id": "f3d8f175622f37"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "🇮🇳 印度 vless 1bcd",
-   "server": "217.217.250.170",
-   "server_port": 443,
-   "uuid": "0fcaa241-ef61-41a2-89b8-55e8e668ead8",
+   "uuid": "34e9c1d1-46ff-4561-bb56-4eafa8d3f195",
    "flow": "xtls-rprx-vision",
    "tls": {
     "enabled": true,
@@ -1030,39 +976,43 @@
     },
     "reality": {
      "enabled": true,
-     "public_key": "wzyuVMzVnJzVqc-3JTjMNq_Rzpr4HnOTQmPofxuM_Ro",
-     "short_id": "79ce32eef8138ae8"
-    }
-   }
-  },
-  {
-   "type": "vmess",
-   "tag": "🇸🇬 新加坡 vmess b0b0",
-   "server": "82.110.49.15",
-   "server_port": 11371,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "security": "auto",
-   "alter_id": 0,
-   "tls": {
-    "enabled": true,
-    "server_name": "xmfhlpy.com",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
+     "public_key": "nR5wnQRneBv-NV-NlHhbpbHFdn6JMMQvRXHJLoHk0DE",
+     "short_id": "d073dd2e8fded097"
     }
    }
   },
   {
    "type": "vless",
-   "tag": "🇸🇬 新加坡 vless 14f5",
-   "server": "82.110.49.7",
-   "server_port": 52014,
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "tag": "🇹🇼 台湾 vless 69e2",
+   "server": "35.229.169.241",
+   "server_port": 443,
+   "uuid": "027a77be-3507-48c5-bf61-ff4c38cdb5e0",
    "flow": "xtls-rprx-vision",
    "tls": {
     "enabled": true,
-    "server_name": "cloudflare.com",
+    "server_name": "www.intel.com",
+    "insecure": true,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "x0wk_mbiSjWea0E9WVxjIsr7N6EJeC08GQx7mL29JEE",
+     "short_id": "4f7bc5f8990f34c1"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "🇹🇭 泰国 vless 637a",
+   "server": "103.27.202.82",
+   "server_port": 443,
+   "uuid": "b44f9be6-c8e0-4cc9-8d5e-b63976d16e22",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "www.ubuntu.com",
     "insecure": false,
     "utls": {
      "enabled": true,
@@ -1070,123 +1020,21 @@
     },
     "reality": {
      "enabled": true,
-     "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-     "short_id": "d4b7e8c1a9f2b3e5"
-    }
-   }
-  },
-  {
-   "type": "vmess",
-   "tag": "🇸🇬 新加坡 vmess 4871",
-   "server": "82.110.49.17",
-   "server_port": 1270,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "security": "auto",
-   "alter_id": 0,
-   "tls": {
-    "enabled": true,
-    "server_name": "xmfhlpy.com",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   }
-  },
-  {
-   "type": "vmess",
-   "tag": "🇸🇬 新加坡 vmess d9b1",
-   "server": "155.117.215.15",
-   "server_port": 11371,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "security": "auto",
-   "alter_id": 0,
-   "tls": {
-    "enabled": true,
-    "server_name": "xmfhlpy.com",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
+     "public_key": "TIr-8ozyw0MyUFRLDa24E7suZGRpATO3wLyHcH-avEw",
+     "short_id": "4cb9141a44121f49"
     }
    }
   },
   {
    "type": "vless",
-   "tag": "🇰🇷 韩国 vless 4fd8",
-   "server": "152.69.226.63",
-   "server_port": 25555,
-   "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
-   "transport": {
-    "type": "ws",
-    "path": "/",
-    "headers": {
-     "Host": "152.69.226.63"
-    }
-   }
-  },
-  {
-   "type": "vmess",
-   "tag": "🇭🇰 香港 vmess 4c59",
-   "server": "103.225.22.54",
-   "server_port": 56780,
-   "uuid": "17e42a50-debe-461d-91ea-0fca3b99fb9f",
-   "security": "auto",
-   "alter_id": 0,
-   "transport": {
-    "type": "ws",
-    "path": "/17e42a50-debe-461d-91ea-0fca3b99fb9f-vm",
-    "headers": {
-     "Host": "www.bing.com"
-    }
-   }
-  },
-  {
-   "type": "vmess",
-   "tag": "🇸🇬 新加坡 vmess 12d1",
-   "server": "91.124.168.15",
-   "server_port": 11371,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "security": "auto",
-   "alter_id": 0,
-   "tls": {
-    "enabled": true,
-    "server_name": "xmfhlpy.com",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   }
-  },
-  {
-   "type": "vmess",
-   "tag": "🇸🇬 新加坡 vmess a07e",
-   "server": "91.124.168.17",
-   "server_port": 1270,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "security": "auto",
-   "alter_id": 0,
-   "tls": {
-    "enabled": true,
-    "server_name": "xmfhlpy.com",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "🇸🇬 新加坡 vless bd86",
-   "server": "155.117.215.16",
-   "server_port": 52014,
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "tag": "🇸🇬 新加坡 vless 7c7f",
+   "server": "140.245.113.33",
+   "server_port": 443,
+   "uuid": "f4ca59b2-767d-3425-8dfc-95a96a0e6802",
    "flow": "xtls-rprx-vision",
    "tls": {
     "enabled": true,
-    "server_name": "cloudflare.com",
+    "server_name": "learn.microsoft.com",
     "insecure": false,
     "utls": {
      "enabled": true,
@@ -1194,21 +1042,21 @@
     },
     "reality": {
      "enabled": true,
-     "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-     "short_id": "d4b7e8c1a9f2b3e5"
+     "public_key": "tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY",
+     "short_id": "c940a3b6d60b8611"
     }
    }
   },
   {
    "type": "vless",
-   "tag": "🇸🇬 新加坡 vless 37cf",
-   "server": "91.124.168.7",
-   "server_port": 52014,
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "tag": "🇮🇩 印尼 vless 23d7",
+   "server": "103.77.106.197",
+   "server_port": 443,
+   "uuid": "ca89d559-5459-4bce-8ace-dd46bc72c7e7",
    "flow": "xtls-rprx-vision",
    "tls": {
     "enabled": true,
-    "server_name": "cloudflare.com",
+    "server_name": "www.ubuntu.com",
     "insecure": false,
     "utls": {
      "enabled": true,
@@ -1216,8 +1064,67 @@
     },
     "reality": {
      "enabled": true,
-     "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-     "short_id": "d4b7e8c1a9f2b3e5"
+     "public_key": "mm8q031wZVhxgpgIGS7L59xgaTo6iaqWvUv6MbAx3RE",
+     "short_id": "d89f9c220834f97d"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "🇮🇳 印度 vless 4d52",
+   "server": "103.227.210.196",
+   "server_port": 443,
+   "uuid": "57baed4d-3d0b-450a-b146-593b7de22b72",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "www.ubuntu.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "sceGdYet7DJfauprVc8r8Rhj-9HLyajPEKi-OW6UmAs",
+     "short_id": "8a3e55808583dedd"
+    }
+   }
+  },
+  {
+   "type": "trojan",
+   "tag": "🇯🇵 日本 trojan 6784",
+   "server": "193.123.160.109",
+   "server_port": 8443,
+   "password": "F3NzMNuYnG7akU2mSlBY",
+   "tls": {
+    "enabled": true,
+    "server_name": "193.123.160.109",
+    "insecure": true,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "🇻🇳 越南 vless 0a21",
+   "server": "103.163.24.22",
+   "server_port": 56026,
+   "uuid": "a1f0cbb8-c74a-4c27-b881-7b14d96aece1",
+   "tls": {
+    "enabled": true,
+    "server_name": "www.cloudflare.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls",
+     "short_id": "99676967e6867063"
     }
    }
   },

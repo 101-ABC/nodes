@@ -7,24 +7,6 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "🇺🇸 美国 vmess b479"
-    type: vmess
-    server: "173.232.201.35"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-  - name: "🇫🇷 法国 ss 8bb4"
-    type: ss
-    server: "38.109.228.99"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
   - name: "🇺🇸 美国 vless 7ca3"
     type: vless
     server: "172.235.58.87"
@@ -43,20 +25,6 @@ proxies:
       path: "/ws"
       headers:
         Host: "itunes.apple.com"
-  - name: "🇵🇱 波兰 vless c805"
-    type: vless
-    server: "91.92.49.181"
-    port: 443
-    uuid: "a4256f93-bffe-43e0-81ee-58139264e67f"
-    udp: true
-    tls: true
-    servername: "pola.amanservice.online"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "wV34mOD0QbO8o6bDTAcql6PFUWFM9TE4n3GXf9lBHD0"
-      short-id: ""
-    skip-cert-verify: false
-    flow: xtls-rprx-vision
   - name: "🇺🇸 美国 vless 965e"
     type: vless
     server: "172.235.50.209"
@@ -75,6 +43,38 @@ proxies:
       path: "/ws"
       headers:
         Host: "itunes.apple.com"
+  - name: "🇺🇸 美国 vmess b479"
+    type: vmess
+    server: "173.232.201.35"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇫🇷 法国 ss 8bb4"
+    type: ss
+    server: "38.109.228.99"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇵🇱 波兰 vless c805"
+    type: vless
+    server: "91.92.49.181"
+    port: 443
+    uuid: "a4256f93-bffe-43e0-81ee-58139264e67f"
+    udp: true
+    tls: true
+    servername: "pola.amanservice.online"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "wV34mOD0QbO8o6bDTAcql6PFUWFM9TE4n3GXf9lBHD0"
+      short-id: ""
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
   - name: "🇷🇴 罗马尼亚 vless 0230"
     type: vless
     server: "81.180.93.162"
@@ -258,11 +258,11 @@ proxy-groups:
     interval: 300
     tolerance: 60
     proxies:
+      - "🇺🇸 美国 vless 7ca3"
+      - "🇺🇸 美国 vless 965e"
       - "🇺🇸 美国 vmess b479"
       - "🇫🇷 法国 ss 8bb4"
-      - "🇺🇸 美国 vless 7ca3"
       - "🇵🇱 波兰 vless c805"
-      - "🇺🇸 美国 vless 965e"
       - "🇷🇴 罗马尼亚 vless 0230"
       - "🇷🇺 俄罗斯 vless 0933"
       - "🇩🇪 德国 vless 24c8"
@@ -280,11 +280,11 @@ proxy-groups:
     url: "http://www.gstatic.com/generate_204"
     interval: 300
     proxies:
+      - "🇺🇸 美国 vless 7ca3"
+      - "🇺🇸 美国 vless 965e"
       - "🇺🇸 美国 vmess b479"
       - "🇫🇷 法国 ss 8bb4"
-      - "🇺🇸 美国 vless 7ca3"
       - "🇵🇱 波兰 vless c805"
-      - "🇺🇸 美国 vless 965e"
       - "🇷🇴 罗马尼亚 vless 0230"
       - "🇷🇺 俄罗斯 vless 0933"
       - "🇩🇪 德国 vless 24c8"
@@ -302,11 +302,11 @@ proxy-groups:
     proxies:
       - "自动选择"
       - "故障转移"
+      - "🇺🇸 美国 vless 7ca3"
+      - "🇺🇸 美国 vless 965e"
       - "🇺🇸 美国 vmess b479"
       - "🇫🇷 法国 ss 8bb4"
-      - "🇺🇸 美国 vless 7ca3"
       - "🇵🇱 波兰 vless c805"
-      - "🇺🇸 美国 vless 965e"
       - "🇷🇴 罗马尼亚 vless 0230"
       - "🇷🇺 俄罗斯 vless 0933"
       - "🇩🇪 德国 vless 24c8"

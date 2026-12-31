@@ -16,11 +16,11 @@
    "tag": "节点选择",
    "outbounds": [
     "自动选择",
+    "🇺🇸 美国 vless 7ca3",
+    "🇺🇸 美国 vless 965e",
     "🇺🇸 美国 vmess b479",
     "🇫🇷 法国 ss 8bb4",
-    "🇺🇸 美国 vless 7ca3",
     "🇵🇱 波兰 vless c805",
-    "🇺🇸 美国 vless 965e",
     "🇷🇴 罗马尼亚 vless 0230",
     "🇷🇺 俄罗斯 vless 0933",
     "🇩🇪 德国 vless 24c8",
@@ -40,11 +40,11 @@
    "type": "urltest",
    "tag": "自动选择",
    "outbounds": [
+    "🇺🇸 美国 vless 7ca3",
+    "🇺🇸 美国 vless 965e",
     "🇺🇸 美国 vmess b479",
     "🇫🇷 法国 ss 8bb4",
-    "🇺🇸 美国 vless 7ca3",
     "🇵🇱 波兰 vless c805",
-    "🇺🇸 美国 vless 965e",
     "🇷🇴 罗马尼亚 vless 0230",
     "🇷🇺 俄罗斯 vless 0933",
     "🇩🇪 德国 vless 24c8",
@@ -61,32 +61,6 @@
    "url": "http://www.gstatic.com/generate_204",
    "interval": "5m",
    "tolerance": 60
-  },
-  {
-   "type": "vmess",
-   "tag": "🇺🇸 美国 vmess b479",
-   "server": "173.232.201.35",
-   "server_port": 1270,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "security": "auto",
-   "alter_id": 0,
-   "tls": {
-    "enabled": true,
-    "server_name": "xmfhlpy.com",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   }
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "🇫🇷 法国 ss 8bb4",
-   "server": "38.109.228.99",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
    "type": "vless",
@@ -118,28 +92,6 @@
   },
   {
    "type": "vless",
-   "tag": "🇵🇱 波兰 vless c805",
-   "server": "91.92.49.181",
-   "server_port": 443,
-   "uuid": "a4256f93-bffe-43e0-81ee-58139264e67f",
-   "flow": "xtls-rprx-vision",
-   "tls": {
-    "enabled": true,
-    "server_name": "pola.amanservice.online",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "wV34mOD0QbO8o6bDTAcql6PFUWFM9TE4n3GXf9lBHD0",
-     "short_id": ""
-    }
-   }
-  },
-  {
-   "type": "vless",
    "tag": "🇺🇸 美国 vless 965e",
    "server": "172.235.50.209",
    "server_port": 443,
@@ -163,6 +115,54 @@
     "path": "/ws",
     "headers": {
      "Host": "itunes.apple.com"
+    }
+   }
+  },
+  {
+   "type": "vmess",
+   "tag": "🇺🇸 美国 vmess b479",
+   "server": "173.232.201.35",
+   "server_port": 1270,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "security": "auto",
+   "alter_id": 0,
+   "tls": {
+    "enabled": true,
+    "server_name": "xmfhlpy.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   }
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "🇫🇷 法国 ss 8bb4",
+   "server": "38.109.228.99",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "vless",
+   "tag": "🇵🇱 波兰 vless c805",
+   "server": "91.92.49.181",
+   "server_port": 443,
+   "uuid": "a4256f93-bffe-43e0-81ee-58139264e67f",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "pola.amanservice.online",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "wV34mOD0QbO8o6bDTAcql6PFUWFM9TE4n3GXf9lBHD0",
+     "short_id": ""
     }
    }
   },

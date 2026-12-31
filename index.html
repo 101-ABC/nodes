@@ -523,6 +523,7 @@ tbody tr:hover .chev{color:var(--gold2);transform:translateX(3px)}
             <button class="fmt" data-fmt="base64">Base64 通用</button>
             <button class="fmt" data-fmt="singbox">sing-box</button>
             <button class="fmt" id="importbtn" style="border-color:var(--gold);color:var(--gold2)">一键导入到客户端</button>
+            <button class="fmt" id="karingbtn" style="border-color:#7fb7ff;color:#a8cdf0">Karing 一键导入</button>
           </div>
           <div class="urlbox">
             <code id="suburl">https://101-abc.github.io/nodes/sub/clash.yaml</code>
@@ -534,12 +535,13 @@ tbody tr:hover .chev{color:var(--gold2);transform:translateX(3px)}
           </div>
           <div class="submeta" id="submeta">加载中…</div>
           <div class="hint">
-            <b>订阅地址：</b>手机和电脑填同一个就行，客户端会自动拉取最新一轮的真连结果，不用在本机测速。<br>
+            <b>手机 Karing 先看这里：</b>如果你之前导入过旧订阅，先在配置上点更新；还显示红三角就删掉旧配置，复制下面 Clash / Mihomo 地址重新添加一次（客户端会缓存旧节点）。列表里带「国内实测」标记的是已在中国移动网络复验通过的节点，优先选它们。<br>
+            <b>订阅地址：</b>手机和电脑填同一个就行，客户端会自动拉取最新一轮的真连结果，不用在本机测速；「自动选择」分组已包含全部节点，Karing 里点一次延时检测就会自动挑出当前网络能连的。<br>
             <b>分地区：</b>上方可切换 亚洲优先 / 北美 / 欧洲，手机想优先走亚洲就选「亚洲优先」那份，格式不变。<br>
-            <b>Clash Verge Rev / Mihomo Party / Stash：</b>选 Clash / Mihomo 那份；<b>Karing：</b>配置 → 添加订阅 → 粘贴地址 → 自动更新 360 分钟。<br>
+            <b>Clash Verge Rev / Mihomo Party / Stash：</b>选 Clash / Mihomo 那份；<b>Karing：</b>配置 → 添加订阅链接 → 粘贴地址 → 自动更新 360 分钟。<br>
             <b>v2rayNG / 小火箭 Shadowrocket / v2rayN：</b>选 Base64 通用那份。<br>
             <b>sing-box 官方客户端 / NekoBox：</b>选 sing-box 那份。<br>
-            <b>一键导入：</b>需本机已装对应客户端（Clash 系走 clash://，sing-box 走 sing-box://，Base64 走 v2rayng://），没反应就复制地址手动添加。<br>
+            <b>一键导入：</b>需本机已装对应客户端（Clash 系走 clash://，Karing 走 karing://，sing-box 走 sing-box://，Base64 走 v2rayng://），没反应就复制地址手动添加。<br>
             <b>镜像地址：</b>主地址 github.io 打不开或被墙时用镜像（jsDelivr CDN，内容一样，缓存约几分钟到几小时）。
           </div>
           <div class="compat">
@@ -555,8 +557,9 @@ tbody tr:hover .chev{color:var(--gold2);transform:translateX(3px)}
       </div>
 
       <div class="note">
-        <b>精选 vs 全量：</b>全量 = 本轮经 sing-box 真连 204 通过、且 256KB 下载 ≥ 30KB/s 的节点，按地区配额（亚洲 110 / 北美 60 / 欧洲 40 / 其他 40）和综合分（延迟 + 近 5 轮波动 + 速度）挑最多 250 条；同一域名/出口 IP/ASN 和协议占比都有上限，避免被单一机房刷屏。精选 = 其中连续真活 ≥ 6 轮（约 18 小时）的节点，最多 50 条，按地区比例补齐。<br>
-        <b>延迟口径：</b>延迟是 GitHub Actions 美国机房到节点的真连耗时，不是你的手机/本机真实延迟；不同地区节点在页面上延迟有差异主要来自测点位置，入手后以本地体验为准。
+        <b>全量怎么选：</b>先保留「国内实测」种子（在中国移动广东网络用 sing-box 走 HTTPS 204 真连通过的节点，共 17 条，只要源里还在就一直保留）；再从本轮 sing-box 真连 + 256KB 下载达标的节点里，优先选非 Cloudflare 共享 IP、非 workers.dev 的 vless+tls（reality / vision / ws）和直连 ss 等国内命中率高的类型，最多共 250 条；同一域名/出口 IP/ASN 和协议占比仍有上限。精选 = 其中连续真活 ≥ 6 轮或国内实测通过的节点，最多 50 条。<br>
+        <b>为什么之前全是红三角：</b>以前只按 GitHub 美国机房测出来的低延迟排序，选出来的大多是 Cloudflare 共享 IP / workers.dev 和境外能连、中国移动直连被墙的节点；美国机房测着 50ms 很快，手机在中国移动网络下却全部超时。现在已按中国移动实测结果重排，并把「自动选择」分组从只含前 14 条改成包含全部节点。<br>
+        <b>延迟口径：</b>页面延迟仍是 GitHub Actions 美国机房到节点的真连耗时，不是手机/本机延迟；「国内实测」只代表 2026-12-31 这次中国移动广东网络抽检通过，免费节点随时可能失效，以 Karing 现场延时检测为准。
       </div>
     </section>
 
@@ -581,6 +584,7 @@ tbody tr:hover .chev{color:var(--gold2);transform:translateX(3px)}
 
       <div class="xchips" id="xchips">
         <button class="chip" data-x="notcf">只看非 Cloudflare</button>
+        <button class="chip" data-x="cn">只看国内实测</button>
         <button class="chip" data-x="best">只看精选</button>
         <button class="chip" data-x="speed">只看有下载速度</button>
       </div>
@@ -1218,6 +1222,11 @@ $("#importbtn").onclick=e=>{
   const a=document.createElement("a"); a.href=importDeepLink(curFmt,u); a.style.display="none"; document.body.appendChild(a); a.click(); document.body.removeChild(a);
   const o=e.target.textContent; e.target.textContent="已唤起客户端"; setTimeout(()=>e.target.textContent=o,1600);
 };
+$("#karingbtn").onclick=e=>{
+  const u=subUrl(curTier,"clash");
+  const a=document.createElement("a"); a.href="karing://install-config?url="+encodeURIComponent(u)+"&name="+encodeURIComponent("NODARIUM"); a.style.display="none"; document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  const o=e.target.textContent; e.target.textContent="已唤起 Karing"; setTimeout(()=>e.target.textContent=o,1600);
+};
 $("#refreshbtn").onclick=()=>location.reload();
 $("#mrefresh").onclick=()=>location.reload();
 $("#mcopy").onclick=e=>copy(subUrl(curTier,curFmt),e.target);
@@ -1226,7 +1235,7 @@ $("#mcopy").onclick=e=>copy(subUrl(curTier,curFmt),e.target);
 $("#ts").textContent=String(MOCK.updated||"—").includes("+08")?MOCK.updated:(MOCK.updated+" +08:00");
 $("#online").textContent=fmt(MOCK.stats.full)+" 条真活";
 $("#s1").textContent=fmt(MOCK.stats.full);
-$("#s1d").textContent="真连通过 "+fmt(MOCK.stats.passed||0)+" 条 · 入榜上限 250";
+$("#s1d").textContent="真连通过 "+fmt(MOCK.stats.passed||0)+" 条 · 国内实测 "+fmt(MOCK.stats.cnSeeds||0)+" 条";
 $("#s2").innerHTML=MOCK.stats.best+"<small>条</small>";
 $("#s3").innerHTML=MOCK.stats.avg+"<small>ms</small>";
 $("#s4").textContent=fmt(MOCK.stats.added);
@@ -1261,7 +1270,7 @@ paintSub();
   $("#regionbars").innerHTML = regs.length ? regs.slice(0,14).map(r=>`<div class="rbar" title="${r.flag} ${r.region} · ${r.count} 条"><span class="nm">${r.flag} ${r.region}</span><span class="track"><span class="fill" style="width:${Math.max(3,r.count/maxR*100).toFixed(1)}%"></span></span><span class="ct">${r.count}</span></div>`).join("") : `<div style="font-size:11px;color:#5b6472">暂无数据</div>`;
   const pm = Object.keys(st.protocols||{}).length ? st.protocols : MOCK.nodes.reduce((a,n)=>{a[n.proto]=(a[n.proto]||0)+1;return a;},{});
   $("#protobars").innerHTML = `<span style="font-size:9.5px;letter-spacing:.18em;color:var(--bone3)">协议构成</span>` + Object.entries(pm).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<span class="pchip">${k} ${v}</span>`).join("");
-  $("#funnelnote").textContent=`测活流程：${fmt(f.dedup)} 条去重候选 → TCP 预筛剩 ${fmt(f.tcp)} 条 → 真正走 sing-box 204 + 256KB 下载测了 ${fmt(f.tested)} 条 → 真连达标 ${fmt(f.passed)} 条 → 按地区配额与综合分入选 ${fmt(f.full)} 条。`;
+  $("#funnelnote").textContent=`测活流程：${fmt(f.dedup)} 条去重候选 → TCP 预筛剩 ${fmt(f.tcp)} 条 → 真正走 sing-box 204 + 256KB 下载测了 ${fmt(f.tested)} 条 → 真连达标 ${fmt(f.passed)} 条 → 先保留国内实测种子，再按国内友好程度、地区配额与综合分入选 ${fmt(f.full)} 条（其中带「国内实测」标记 ${fmt(st.cnSeeds||0)} 条）。`;
 })();
 (function(){
   const iv=((MOCK.stats&&MOCK.stats.intervalHours)||3)*3600000;
@@ -1301,13 +1310,13 @@ function filteredList(){
     const okC=catSel==="all"||n.cat===catSel;
     const okP=protoSel==="all"||n.proto===protoSel;
     const okR=!regSel.size||regSel.has(n.flag);
-    const okX=(!extra.notcf||!n.isCF)&&(!extra.best||n.isBest||n.streak>=6)&&(!extra.speed||(n.speed||0)>=30);
+    const okX=(!extra.notcf||!n.isCF)&&(!extra.cn||n.cn===1)&&(!extra.best||n.isBest||n.streak>=6)&&(!extra.speed||(n.speed||0)>=30);
     const hay=(n.region+n.note+n.host+n.proto+n.catTxt+n.asn+" "+(n.port||"")+" "+(n.flag||"")).toLowerCase();
     return okT&&okC&&okP&&okR&&okX&&(!kw||hay.includes(kw));
   });
   list.sort((a,b)=>{
     if(sortKey==="rtt") return ((a.rtt||0)-(b.rtt||0))*sortDir;
-    if(sortKey==="score") return (((a.score!=null?a.score:a.rtt)||0)-((b.score!=null?b.score:b.rtt)||0))*sortDir;
+    if(sortKey==="score") return (((b.cn===1?1:0)-(a.cn===1?1:0)) || (((a.score!=null?a.score:a.rtt)||0)-((b.score!=null?b.score:b.rtt)||0)))*sortDir;
     const get=n=>sortKey==="speed"?(n.speed||0):sortKey==="streak"?(n.streak||0):nodeSrcCount(n);
     return (get(b)-get(a))*sortDir;
   });
@@ -1321,7 +1330,7 @@ function renderRows(){
     const best=n.isBest||n.streak>=6;
     return `<tr data-id="${n.id}">
     <td class="c-reg" data-l="地区"><div class="region"><span class="flag">${n.flag}</span>
-      <span class="nm">${n.region}${n.isNew?'<span class="newtag">NEW</span>':""}${best?'<span class="newtag" style="background:var(--ok);color:#06110f">精选</span>':""}<em>${n.note}</em></span></div></td>
+      <span class="nm">${n.region}${n.cn===1?'<span class="newtag" style="background:#d8b35a;color:#1a1305">国内实测</span>':""}${n.isNew?'<span class="newtag">NEW</span>':""}${best?'<span class="newtag" style="background:var(--ok);color:#06110f">精选</span>':""}<em>${n.note}</em></span></div></td>
     <td class="c-addr" data-l="地址"><span class="addr">${n.host}:${n.port}</span></td>
     <td class="c-rtt" data-l="延迟"><div class="rtt"><span class="bar"><i class="${rttClass(n.rtt)}" style="width:${rttPct(n.rtt)}"></i></span>
       <span class="rttval">${n.rtt}ms</span></div>${n.jitter?`<span style="font-size:9.5px;color:#6b7585;font-family:ui-monospace,monospace">±${n.jitter}ms</span>`:""}</td>

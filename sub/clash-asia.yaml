@@ -7,193 +7,47 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "🇸🇬 新加坡 vless 6e89"
-    type: vless
-    server: "104.17.3.81"
-    port: 443
-    uuid: "fc60147e-76b8-4bc5-b691-90b2da79e3d2"
-    udp: true
-    tls: true
-    servername: "nautica-cff.kloningstrife002.workers.dev"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/47.74.254.191-8900"
-      headers:
-        Host: "nautica-cff.kloningstrife002.workers.dev"
-  - name: "🇸🇬 新加坡 vless 1119"
-    type: vless
-    server: "188.114.97.6"
-    port: 443
-    uuid: "fc60147e-76b8-4bc5-b691-90b2da79e3d2"
-    udp: true
-    tls: true
-    servername: "nautica-cff.kloningstrife002.workers.dev"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/138.2.74.219-28616"
-      headers:
-        Host: "nautica-cff.kloningstrife002.workers.dev"
-  - name: "🇦🇺 澳大利亚 vmess a4f7"
-    type: vmess
-    server: "84.17.41.2"
-    port: 18000
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇲🇾 马来西亚 vless 2fa4"
-    type: vless
-    server: "172.64.145.202"
-    port: 2083
-    uuid: "d342d11e-d424-4583-b36e-524ab1f0afa4"
-    udp: true
-    tls: true
-    servername: "newwk1.f1w.de5.net"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "newwk1.f1w.de5.net"
-  - name: "🇸🇬 新加坡 vless de54"
-    type: vless
-    server: "104.21.70.21"
-    port: 8080
-    uuid: "fc60147e-76b8-4bc5-b691-90b2da79e3d2"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/138.2.74.219-28616"
-      headers:
-        Host: "nautica-cff.kloningstrife002.workers.dev"
-  - name: "🇯🇵 日本 vless c31d"
-    type: vless
-    server: "199.237.101.119"
-    port: 10038
-    uuid: "bc427bea-8cf1-4831-9879-79055c9cd743"
-    udp: true
-    tls: true
-    servername: "9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/@Marisa_kristi"
-      headers:
-        Host: "9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev"
-  - name: "🇯🇵 日本 vless c51f"
-    type: vless
-    server: "188.114.98.0"
-    port: 443
-    uuid: "b135a1e0-ebdb-4d46-b3fa-bd1e78580244"
-    udp: true
-    tls: true
-    servername: "wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/@Marisa_kristi"
-      headers:
-        Host: "wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev"
-  - name: "🇸🇬 新加坡 vless b5c8"
-    type: vless
-    server: "s.blibli.com"
-    port: 443
-    uuid: "8eafb2c5-acdc-4593-909d-877033aa7fb6"
-    udp: true
-    tls: true
-    servername: "cf.mksvpn.qzz.io"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/138.2.74.219-28616"
-      headers:
-        Host: "cf.mksvpn.qzz.io"
-  - name: "🇸🇬 新加坡 vless 51f2"
-    type: vless
-    server: "help1.digikala-aparat-zula.com"
-    port: 443
-    uuid: "20e565e1-3858-40bf-94e8-4ec9624fc985"
-    udp: true
-    tls: true
-    servername: "wallweb8.pages.dev"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "wallweb8.pages.dev"
-  - name: "🇯🇵 日本 vless d8f7"
-    type: vless
-    server: "162.159.228.255"
-    port: 443
-    uuid: "b135a1e0-ebdb-4d46-b3fa-bd1e78580244"
-    udp: true
-    tls: true
-    servername: "wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/@Marisa_kristifp=chrome"
-      headers:
-        Host: "wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev"
-  - name: "🇯🇵 日本 ss 8cdc"
+  - name: "🇯🇵 日本 ss 1d1c"
     type: ss
-    server: "163.8.44.18"
-    port: 19999
+    server: "47.91.18.202"
+    port: 5555
     cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    password: "123456"
     udp: true
-  - name: "🇯🇵 日本 ss 9127"
+  - name: "🇯🇵 日本 ss 79fc"
     type: ss
-    server: "82.47.148.18"
-    port: 19999
+    server: "8.209.222.150"
+    port: 5555
     cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    password: "123456"
     udp: true
-  - name: "🇯🇵 日本 ss 213a"
+  - name: "🇯🇵 日本 ss 5bdc"
     type: ss
-    server: "163.8.44.9"
-    port: 19999
+    server: "47.74.9.21"
+    port: 5555
     cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    password: "123456"
     udp: true
-  - name: "🇯🇵 日本 ss 0bdc"
+  - name: "🇯🇵 日本 ss 104b"
     type: ss
-    server: "82.47.148.9"
-    port: 19999
+    server: "8.216.8.185"
+    port: 5555
     cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    password: "123456"
     udp: true
-  - name: "🇯🇵 日本 ss 5372"
+  - name: "🇯🇵 日本 ss cee3"
     type: ss
-    server: "82.47.148.27"
-    port: 19999
+    server: "47.91.29.60"
+    port: 5555
     cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    password: "123456"
     udp: true
-  - name: "🇯🇵 日本 ss b5c0"
+  - name: "🇯🇵 日本 ss 1173"
     type: ss
-    server: "149.88.103.207"
-    port: 19999
+    server: "47.74.49.154"
+    port: 5555
     cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇯🇵 日本 ss 9b91"
-    type: ss
-    server: "136.176.200.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    password: "123456"
     udp: true
   - name: "🇯🇵 日本 ss 4936"
     type: ss
@@ -202,100 +56,9 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇯🇵 日本 ss 8661"
-    type: ss
-    server: "8.216.5.89"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵 日本 ss cd9d"
-    type: ss
-    server: "8.216.18.173"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵 日本 ss 37c8"
-    type: ss
-    server: "8.209.199.75"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵 日本 ss ad52"
-    type: ss
-    server: "8.216.4.146"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵 日本 ss fa16"
-    type: ss
-    server: "8.216.8.176"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵 日本 ss 95de"
-    type: ss
-    server: "8.216.10.204"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵 日本 ss fadb"
-    type: ss
-    server: "47.91.15.111"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵 日本 ss 7f4d"
-    type: ss
-    server: "8.209.221.183"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵 日本 ss fe83"
-    type: ss
-    server: "8.216.1.127"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵 日本 ss a3c1"
-    type: ss
-    server: "8.209.197.190"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵 日本 ss 8ac8"
-    type: ss
-    server: "8.216.17.189"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
   - name: "🇯🇵 日本 ss 0671"
     type: ss
     server: "8.209.196.11"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵 日本 ss 9031"
-    type: ss
-    server: "8.211.154.126"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵 日本 ss c5bd"
-    type: ss
-    server: "8.216.9.41"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
@@ -307,16 +70,9 @@ proxies:
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
-  - name: "🇯🇵 日本 ss e34c"
+  - name: "🇯🇵 日本 ss cd9d"
     type: ss
-    server: "47.74.0.207"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵 日本 ss 0c0a"
-    type: ss
-    server: "8.216.4.158"
+    server: "8.216.18.173"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
@@ -328,44 +84,23 @@ proxies:
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
-  - name: "🇯🇵 日本 ss 06e9"
+  - name: "🇯🇵 日本 ss 9b91"
     type: ss
-    server: "47.74.24.29"
+    server: "136.176.200.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇯🇵 日本 ss 7f4d"
+    type: ss
+    server: "8.209.221.183"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
-  - name: "🇯🇵 日本 ss fb45"
+  - name: "🇯🇵 日本 ss fa16"
     type: ss
-    server: "47.74.41.139"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵 日本 ss 388a"
-    type: ss
-    server: "8.216.0.168"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵 日本 ss d69f"
-    type: ss
-    server: "8.211.131.30"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵 日本 ss 740d"
-    type: ss
-    server: "8.209.249.205"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵 日本 ss 5621"
-    type: ss
-    server: "8.216.18.139"
+    server: "8.216.8.176"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
@@ -377,27 +112,6 @@ proxies:
     cipher: "2022-blake3-aes-128-gcm"
     password: "VIJ+wuvgdM65pBsmgo4DzA=="
     udp: true
-  - name: "🇯🇵 日本 ss daf9"
-    type: ss
-    server: "8.216.8.0"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇦🇺 澳大利亚 ss e506"
-    type: ss
-    server: "158.173.18.209"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇦🇺 澳大利亚 ss 71f6"
-    type: ss
-    server: "158.173.18.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
   - name: "🇭🇰 香港 ss 26c3"
     type: ss
     server: "38.207.142.92"
@@ -405,141 +119,9 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM"
     udp: true
-  - name: "🇭🇰 香港 ss 8fc9"
+  - name: "🇰🇷 韩国 ss c751"
     type: ss
-    server: "87.83.171.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇭🇰 香港 ss efe4"
-    type: ss
-    server: "151.247.44.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇭🇰 香港 ss f305"
-    type: ss
-    server: "151.247.44.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇭🇰 香港 ss 2bac"
-    type: ss
-    server: "138.199.62.226"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇰🇷 韩国 vmess 410d"
-    type: vmess
-    server: "217.142.138.61"
-    port: 80
-    uuid: "ac1b933d-afff-4487-93ef-f57130a55dff"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: h2
-    h2-opts:
-      path: "/"
-      host:
-        - "217.142.138.61"
-  - name: "🇯🇵 日本 vless a640"
-    type: vless
-    server: "82.47.148.7"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    servername: "cloudflare.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-    skip-cert-verify: false
-    flow: xtls-rprx-vision
-  - name: "🇯🇵 日本 vmess d6c8"
-    type: vmess
-    server: "82.47.148.24"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-  - name: "🇯🇵 日本 vmess 9e67"
-    type: vmess
-    server: "82.47.148.17"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-  - name: "🇯🇵 日本 vmess 8e80"
-    type: vmess
-    server: "163.8.44.17"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-  - name: "🇯🇵 日本 vmess 8106"
-    type: vmess
-    server: "82.47.148.26"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-  - name: "🇯🇵 日本 vmess f6c2"
-    type: vmess
-    server: "163.8.44.8"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-  - name: "🇯🇵 日本 vmess 7f87"
-    type: vmess
-    server: "82.47.148.6"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-  - name: "🇯🇵 日本 vmess a364"
-    type: vmess
-    server: "82.47.148.33"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-  - name: "🇰🇷 韩国 ss a3ba"
-    type: ss
-    server: "141.164.34.105"
+    server: "158.247.239.153"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -551,7 +133,50 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇯🇵 日本 vless aeec"
+  - name: "🇰🇷 韩国 ss 6f06"
+    type: ss
+    server: "141.164.37.134"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇯🇵 日本 vmess c30e"
+    type: vmess
+    server: "136.176.200.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇯🇵 日本 vmess 204d"
+    type: vmess
+    server: "136.176.200.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇰🇷 韩国 ss 7ec7"
+    type: ss
+    server: "141.164.54.56"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇸🇬 新加坡 ss f4c0"
+    type: ss
+    server: "155.117.141.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇯🇵 日本 vless 4584"
     type: vless
     server: "38.207.136.179"
     port: 443
@@ -565,7 +190,7 @@ proxies:
       short-id: "e60808a5876b245d"
     skip-cert-verify: false
     flow: xtls-rprx-vision
-  - name: "🇯🇵 日本 vless 6e11"
+  - name: "🇯🇵 日本 vless ec95"
     type: vless
     server: "140.245.91.236"
     port: 52923
@@ -576,7 +201,7 @@ proxies:
       path: "/"
       headers:
         Host: "140.245.91.236"
-  - name: "🇯🇵 日本 vless 66ff"
+  - name: "🇯🇵 日本 vless 2655"
     type: vless
     server: "158.101.151.157"
     port: 443
@@ -590,75 +215,7 @@ proxies:
       short-id: "684c7531e599dec0"
     skip-cert-verify: false
     flow: xtls-rprx-vision
-  - name: "🇯🇵 日本 vmess e8fc"
-    type: vmess
-    server: "136.176.200.17"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-  - name: "🇯🇵 日本 vmess 5635"
-    type: vmess
-    server: "136.176.200.15"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-  - name: "🇰🇷 韩国 ss c751"
-    type: ss
-    server: "158.247.239.153"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇰🇷 韩国 ss 6f06"
-    type: ss
-    server: "141.164.37.134"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇰🇷 韩国 ss 7ec7"
-    type: ss
-    server: "141.164.54.56"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇯🇵 日本 vless bdce"
-    type: vless
-    server: "116.206.93.33"
-    port: 443
-    uuid: "6860a77e-bade-46f9-a014-07a9d5403e1f"
-    udp: true
-    tls: true
-    servername: "www.apple.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI"
-      short-id: "9b395e284c122848"
-    skip-cert-verify: false
-    flow: xtls-rprx-vision
-  - name: "🇯🇵 日本 vmess 716f"
-    type: vmess
-    server: "136.176.200.6"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-  - name: "🇯🇵 日本 vmess 8840"
+  - name: "🇯🇵 日本 vmess 8af7"
     type: vmess
     server: "136.176.200.8"
     port: 1270
@@ -669,20 +226,7 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     skip-cert-verify: false
-  - name: "🇯🇵 日本 vmess 1285"
-    type: vmess
-    server: "161.33.20.255"
-    port: 8880
-    uuid: "e0856508-d693-450a-a099-455091dc4f25"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/e0856508-d693-450a-a099-455091dc4f25-vm"
-      headers:
-        Host: "161.33.20.255"
-  - name: "🇯🇵 日本 vless 7a2b"
+  - name: "🇯🇵 日本 vless c85f"
     type: vless
     server: "103.137.215.121"
     port: 443
@@ -696,103 +240,13 @@ proxies:
       short-id: "9de0781494911ff3"
     skip-cert-verify: false
     flow: xtls-rprx-vision
-  - name: "🇰🇷 韩国 ss 6a8b"
+  - name: "🇸🇬 新加坡 ss de7e"
     type: ss
-    server: "158.247.197.93"
+    server: "155.117.215.18"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇸🇬 新加坡 ss 3986"
-    type: ss
-    server: "91.124.168.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇸🇬 新加坡 ss 28a7"
-    type: ss
-    server: "15.235.212.184"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇸🇬 新加坡 ss 1801"
-    type: ss
-    server: "91.124.168.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇸🇬 新加坡 ss a8ba"
-    type: ss
-    server: "68.183.227.236"
-    port: 8080
-    cipher: "rc4-md5"
-    password: "14fFPrbezE3HDZzsMOr6"
-    udp: true
-  - name: "🇸🇬 新加坡 ss 3d66"
-    type: ss
-    server: "68.183.227.4"
-    port: 8080
-    cipher: "rc4-md5"
-    password: "14fFPrbezE3HDZzsMOr6"
-    udp: true
-  - name: "🇸🇬 新加坡 ss d9d0"
-    type: ss
-    server: "147.136.86.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇯🇵 日本 vmess 2e1f"
-    type: vmess
-    server: "168.138.43.75"
-    port: 80
-    uuid: "11c3627f-31e8-4695-dfbd-34076e2f1f5d"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/cctv13.m3u8"
-      headers:
-        Host: "168.138.43.75"
-  - name: "🇸🇬 新加坡 ss 4f6d"
-    type: ss
-    server: "68.183.227.180"
-    port: 8080
-    cipher: "rc4-md5"
-    password: "14fFPrbezE3HDZzsMOr6"
-    udp: true
-  - name: "🇸🇬 新加坡 ss 250d"
-    type: ss
-    server: "128.1.186.73"
-    port: 8080
-    cipher: "rc4-md5"
-    password: "14fFPrbezE3HDZzsMOr6"
-    udp: true
-  - name: "🇯🇵 日本 vless 134a"
-    type: vless
-    server: "129.225.187.42"
-    port: 20000
-    uuid: "094fc5a0-dfbd-4327-917e-3d0b50efb662"
-    udp: true
-    tls: true
-    servername: "www.intel.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "IzT_axTKdLtbaqO-iOImSqw2y0TWb_fC-WaDCyzSVG8"
-      short-id: "37a9409c"
-    skip-cert-verify: false
-  - name: "🇯🇵 日本 trojan 6a85"
-    type: trojan
-    server: "178.157.60.192"
-    port: 8446
-    password: "XRFfRVHwDS9knO5G"
-    udp: true
-    sni: "www.microsoft.com"
-    skip-cert-verify: false
   - name: "🇸🇬 新加坡 ss b3b5"
     type: ss
     server: "164.37.216.18"
@@ -800,9 +254,23 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇸🇬 新加坡 ss 532e"
+  - name: "🇸🇬 新加坡 ss 93cb"
     type: ss
-    server: "82.110.49.18"
+    server: "147.136.86.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇸🇬 新加坡 ss 47d7"
+    type: ss
+    server: "155.117.215.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇸🇬 新加坡 ss 1801"
+    type: ss
+    server: "91.124.168.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -828,9 +296,44 @@ proxies:
     cipher: "rc4-md5"
     password: "14fFPrbezE3HDZzsMOr6"
     udp: true
-  - name: "🇸🇬 新加坡 ss 47d7"
+  - name: "🇸🇬 新加坡 ss a8ba"
     type: ss
-    server: "155.117.215.9"
+    server: "68.183.227.236"
+    port: 8080
+    cipher: "rc4-md5"
+    password: "14fFPrbezE3HDZzsMOr6"
+    udp: true
+  - name: "🇸🇬 新加坡 ss 93b4"
+    type: ss
+    server: "87.229.48.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇸🇬 新加坡 ss 4f6d"
+    type: ss
+    server: "68.183.227.180"
+    port: 8080
+    cipher: "rc4-md5"
+    password: "14fFPrbezE3HDZzsMOr6"
+    udp: true
+  - name: "🇸🇬 新加坡 ss 3d66"
+    type: ss
+    server: "68.183.227.4"
+    port: 8080
+    cipher: "rc4-md5"
+    password: "14fFPrbezE3HDZzsMOr6"
+    udp: true
+  - name: "🇸🇬 新加坡 ss c0d7"
+    type: ss
+    server: "129.150.59.74"
+    port: 14384
+    cipher: "2022-blake3-aes-256-gcm"
+    password: "sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA="
+    udp: true
+  - name: "🇸🇬 新加坡 ss 3986"
+    type: ss
+    server: "91.124.168.18"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -842,63 +345,9 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇸🇬 新加坡 ss 93cb"
-    type: ss
-    server: "147.136.86.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
   - name: "🇸🇬 新加坡 ss 177e"
     type: ss
     server: "95.134.118.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇸🇬 新加坡 ss f4c0"
-    type: ss
-    server: "155.117.141.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇸🇬 新加坡 ss 93b4"
-    type: ss
-    server: "87.229.48.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇯🇵 日本 vless 911d"
-    type: vless
-    server: "82.41.50.104"
-    port: 20057
-    uuid: "c597ad5d-e376-4681-9d5e-8210cdd0f59e"
-    udp: true
-    tls: true
-    servername: "aws.amazon.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4"
-      short-id: "46e3b75cd192562a"
-    skip-cert-verify: false
-  - name: "🇯🇵 日本 vless a5bb"
-    type: vless
-    server: "46.250.250.149"
-    port: 2053
-    uuid: "1b7ff521-a2a5-479e-8cab-7f46c9dc1c6a"
-    udp: true
-    tls: true
-    servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE"
-      short-id: "1ae3e2a180b2e0f8"
-    skip-cert-verify: false
-  - name: "🇸🇬 新加坡 ss a66b"
-    type: ss
-    server: "217.119.143.20"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -911,7 +360,55 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇯🇵 日本 vmess b4f2"
+  - name: "🇸🇬 新加坡 ss d9d0"
+    type: ss
+    server: "147.136.86.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇸🇬 新加坡 ss a66b"
+    type: ss
+    server: "217.119.143.20"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇯🇵 日本 vmess 045a"
+    type: vmess
+    server: "161.33.20.255"
+    port: 8880
+    uuid: "e0856508-d693-450a-a099-455091dc4f25"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "e0856508-d693-450a-a099-455091dc4f25-vm"
+      headers:
+        Host: "161.33.20.255"
+  - name: "🇸🇬 新加坡 ss 532e"
+    type: ss
+    server: "82.110.49.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇸🇬 新加坡 ss 28a7"
+    type: ss
+    server: "15.235.212.184"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇰🇷 韩国 ss a3ba"
+    type: ss
+    server: "141.164.34.105"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇯🇵 日本 vmess afc5"
     type: vmess
     server: "126.25.69.241"
     port: 2082
@@ -923,27 +420,68 @@ proxies:
     ws-opts:
       path: "/3b819471-cb38-41a8-ad11-81325bc16ee3-vm"
       headers:
-        Host: "www.bing.com"
-  - name: "🇸🇬 新加坡 ss de7e"
+        Host: "126.25.69.241"
+  - name: "🇯🇵 日本 vless bdce"
+    type: vless
+    server: "116.206.93.33"
+    port: 443
+    uuid: "6860a77e-bade-46f9-a014-07a9d5403e1f"
+    udp: true
+    tls: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI"
+      short-id: "9b395e284c122848"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇯🇵 日本 vless 134a"
+    type: vless
+    server: "129.225.187.42"
+    port: 20000
+    uuid: "094fc5a0-dfbd-4327-917e-3d0b50efb662"
+    udp: true
+    tls: true
+    servername: "www.intel.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "IzT_axTKdLtbaqO-iOImSqw2y0TWb_fC-WaDCyzSVG8"
+      short-id: "37a9409c"
+    skip-cert-verify: false
+  - name: "🇯🇵 日本 vmess e8fc"
+    type: vmess
+    server: "136.176.200.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇸🇬 新加坡 vmess b029"
+    type: vmess
+    server: "195.133.135.238"
+    port: 10086
+    uuid: "b831381d-6324-4d53-ad4f-8cda48b30811"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇯🇵 日本 trojan 6a85"
+    type: trojan
+    server: "178.157.60.192"
+    port: 8446
+    password: "XRFfRVHwDS9knO5G"
+    udp: true
+    sni: "www.microsoft.com"
+    skip-cert-verify: false
+  - name: "🇰🇷 韩国 ss 6a8b"
     type: ss
-    server: "155.117.215.18"
+    server: "158.247.197.93"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇯🇵 日本 vmess 9970"
-    type: vmess
-    server: "172.111.146.64"
-    port: 80
-    uuid: "05b8c783-7f59-47f9-9923-06a465679f6a"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/vmess/"
-      headers:
-        Host: "172.111.146.64"
   - name: "🇯🇵 日本 vless 5519"
     type: vless
     server: "31.76.91.98"
@@ -958,26 +496,73 @@ proxies:
       short-id: "bd6f67b6b2152b45"
     skip-cert-verify: false
     flow: xtls-rprx-vision
-  - name: "🇸🇬 新加坡 vmess b029"
-    type: vmess
-    server: "195.133.135.238"
-    port: 10086
-    uuid: "b831381d-6324-4d53-ad4f-8cda48b30811"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇯🇵 日本 vless 14f9"
+  - name: "🇻🇳 越南 vless c4fc"
     type: vless
-    server: "fuji.etherhub.cc"
-    port: 443
-    uuid: "7072eeba-94fd-4fb3-92f2-a4506dd84cd8"
+    server: "150.95.109.109"
+    port: 2086
+    uuid: "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
+    udp: true
+  - name: "🇯🇵 日本 vless fdab"
+    type: vless
+    server: "177.3.88.104"
+    port: 46977
+    uuid: "5ace207a-c6e5-4d76-9341-c0726e628fe1"
     udp: true
     tls: true
-    servername: "fuji.etherhub.cc"
+    servername: "www.amazon.com"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg"
-      short-id: "bd6f67b6b2152b45"
+      public-key: "RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0"
+      short-id: ""
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇻🇳 越南 ss f6c2"
+    type: ss
+    server: "171.244.3.5"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇹🇼 台湾 vless e6a8"
+    type: vless
+    server: "35.236.181.93"
+    port: 443
+    uuid: "e3c64d9b-ae65-4c95-b262-0821b77d0b69"
+    udp: true
+    tls: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "uIIATCsIbBkFm2RPUL6ZS4dGnebgpuZT__F-ZFY2j3U"
+      short-id: "af7c64"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇹🇼 台湾 vless 48ee"
+    type: vless
+    server: "1.165.0.22"
+    port: 443
+    uuid: "6fd67056-b936-4e7c-bf43-fc4b69c965d8"
+    udp: true
+    tls: true
+    servername: "fastcdn.hoyoverse.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "zgkTzXOw0NXuaQVKrsWDyMf63cnJ8vuXSctDRDWIYxg"
+      short-id: "586d97f1697041"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇭🇰 香港 vless 7c7b"
+    type: vless
+    server: "42.200.230.114"
+    port: 443
+    uuid: "6fd67056-b936-4e7c-bf43-fc4b69c965d8"
+    udp: true
+    tls: true
+    servername: "fastcdn.hoyoverse.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9yekigKaUTSYpxtiZ0LFCP7Axfy9s-TCHhX4wY0lZGA"
+      short-id: "f3d8f175622f37"
     skip-cert-verify: false
     flow: xtls-rprx-vision
   - name: "🇹🇼 台湾 vless 4dd0"
@@ -991,21 +576,195 @@ proxies:
     client-fingerprint: "chrome"
     skip-cert-verify: false
     flow: xtls-rprx-vision
-  - name: "🇯🇵 日本 vless 56cd"
-    type: vless
-    server: "23.144.124.76"
-    port: 443
-    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+  - name: "🇭🇰 香港 vmess ed38"
+    type: vmess
+    server: "47.86.198.75"
+    port: 80
+    uuid: "f0d3987f-84f5-417d-95ad-2a2f3df2a00c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/spn.html"
+      headers:
+        Host: "realname.chinatelecomhk.com"
+  - name: "🇰🇷 韩国 vmess 4e9c"
+    type: vmess
+    server: "158.247.218.240"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     udp: true
     tls: true
-    servername: "jp3.yohototo.top"
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇰🇷 韩国 vmess 7f1a"
+    type: vmess
+    server: "64.176.226.66"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+  - name: "🇯🇵 日本 vless 2989"
+    type: vless
+    server: "139.162.116.131"
+    port: 443
+    uuid: "97fd035c-1158-47f4-bc36-3f90f4e907fd"
+    udp: true
+    tls: true
+    servername: "itunes.apple.com"
     client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "ywZYALW85Ptx3MYoTUlwzJgClBnr4T-HyQfFpO-qmHU"
+      short-id: "02c57647"
     skip-cert-verify: false
     network: ws
     ws-opts:
-      path: "/tyxyws"
+      path: "/ws"
       headers:
-        Host: "jp3.yohototo.top"
+        Host: "itunes.apple.com"
+  - name: "🇰🇷 韩国 vmess 3b49"
+    type: vmess
+    server: "140.238.2.81"
+    port: 39892
+    uuid: "2f05e358-0758-45ef-98c0-23e975ad2c46"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/2f05e358-0758-45ef-98c0-23e975ad2c46-vm"
+      headers:
+        Host: "140.238.2.81"
+  - name: "🇻🇳 越南 ss 9bf0"
+    type: ss
+    server: "123.31.38.177"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇯🇵 日本 vless 1138"
+    type: vless
+    server: "139.162.91.182"
+    port: 443
+    uuid: "b4ec7f6b-b41e-4018-9f76-19204e138db9"
+    udp: true
+    tls: true
+    servername: "itunes.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU"
+      short-id: "db1a5f5e"
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "🇦🇺 澳大利亚 vless bd8c"
+    type: vless
+    server: "51.161.204.242"
+    port: 443
+    uuid: "3c778768-d511-4221-8be3-3eba45640e9e"
+    udp: true
+    tls: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "l0I4SmPtUDyjp1PAeSxBJ5qr9vubCOl9w3b-eDI4x24"
+      short-id: "d432fe14bbdc17f6"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇯🇵 日本 vless 018e"
+    type: vless
+    server: "139.162.91.247"
+    port: 443
+    uuid: "e7fed8d9-9f77-4057-a37c-c4e3c13f4d00"
+    udp: true
+    tls: true
+    servername: "itunes.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "NmwbzVsKmWKf35Zdq82hIVfyvVgb10m9SpsELZm7v1Y"
+      short-id: "3237556a"
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "🇯🇵 日本 vless f97d"
+    type: vless
+    server: "139.162.90.40"
+    port: 443
+    uuid: "11e7d5a9-f018-45e7-8596-40310de58605"
+    udp: true
+    tls: true
+    servername: "itunes.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "n9FxdAN2dj1T8ClBd79XEraxi_i9_KJuP-c89IAfujY"
+      short-id: "d41fc650"
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "🇹🇼 台湾 vless 1a08"
+    type: vless
+    server: "130.94.36.68"
+    port: 443
+    uuid: "1e95ba10-cae4-4ecc-b8c9-f170fb71e401"
+    udp: true
+    tls: true
+    servername: "www.ubuntu.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs"
+      short-id: "5d8f27f6f68c50ed"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇭🇰 香港 vmess 4c59"
+    type: vmess
+    server: "103.225.22.54"
+    port: 56780
+    uuid: "17e42a50-debe-461d-91ea-0fca3b99fb9f"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/17e42a50-debe-461d-91ea-0fca3b99fb9f-vm"
+      headers:
+        Host: "www.bing.com"
+  - name: "🇰🇷 韩国 vless e854"
+    type: vless
+    server: "203.227.191.97"
+    port: 443
+    uuid: "a816c16c-e49c-4504-b57c-8b984ba79c65"
+    udp: true
+    tls: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w"
+      short-id: "48a23b8e56c6a285"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇻🇳 越南 ss 3394"
+    type: ss
+    server: "171.244.3.121"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
 
 proxy-groups:
   - name: "自动选择"
@@ -1014,154 +773,256 @@ proxy-groups:
     interval: 300
     tolerance: 60
     proxies:
-      - "🇸🇬 新加坡 vless 6e89"
-      - "🇸🇬 新加坡 vless 1119"
-      - "🇦🇺 澳大利亚 vmess a4f7"
-      - "🇲🇾 马来西亚 vless 2fa4"
-      - "🇸🇬 新加坡 vless de54"
-      - "🇯🇵 日本 vless c31d"
-      - "🇯🇵 日本 vless c51f"
-      - "🇸🇬 新加坡 vless b5c8"
-      - "🇸🇬 新加坡 vless 51f2"
-      - "🇯🇵 日本 vless d8f7"
-      - "🇯🇵 日本 ss 8cdc"
-      - "🇯🇵 日本 ss 9127"
-      - "🇯🇵 日本 ss 213a"
-      - "🇯🇵 日本 ss 0bdc"
+      - "🇯🇵 日本 ss 1d1c"
+      - "🇯🇵 日本 ss 79fc"
+      - "🇯🇵 日本 ss 5bdc"
+      - "🇯🇵 日本 ss 104b"
+      - "🇯🇵 日本 ss cee3"
+      - "🇯🇵 日本 ss 1173"
+      - "🇯🇵 日本 ss 4936"
+      - "🇯🇵 日本 ss 0671"
+      - "🇯🇵 日本 ss bc3d"
+      - "🇯🇵 日本 ss cd9d"
+      - "🇯🇵 日本 ss 05fc"
+      - "🇯🇵 日本 ss 9b91"
+      - "🇯🇵 日本 ss 7f4d"
+      - "🇯🇵 日本 ss fa16"
+      - "🇯🇵 日本 ss 841c"
+      - "🇭🇰 香港 ss 26c3"
+      - "🇰🇷 韩国 ss c751"
+      - "🇰🇷 韩国 ss 8969"
+      - "🇰🇷 韩国 ss 6f06"
+      - "🇯🇵 日本 vmess c30e"
+      - "🇯🇵 日本 vmess 204d"
+      - "🇰🇷 韩国 ss 7ec7"
+      - "🇸🇬 新加坡 ss f4c0"
+      - "🇯🇵 日本 vless 4584"
+      - "🇯🇵 日本 vless ec95"
+      - "🇯🇵 日本 vless 2655"
+      - "🇯🇵 日本 vmess 8af7"
+      - "🇯🇵 日本 vless c85f"
+      - "🇸🇬 新加坡 ss de7e"
+      - "🇸🇬 新加坡 ss b3b5"
+      - "🇸🇬 新加坡 ss 93cb"
+      - "🇸🇬 新加坡 ss 47d7"
+      - "🇸🇬 新加坡 ss 1801"
+      - "🇸🇬 新加坡 ss 4f96"
+      - "🇸🇬 新加坡 ss fa86"
+      - "🇸🇬 新加坡 ss acf4"
+      - "🇸🇬 新加坡 ss a8ba"
+      - "🇸🇬 新加坡 ss 93b4"
+      - "🇸🇬 新加坡 ss 4f6d"
+      - "🇸🇬 新加坡 ss 3d66"
+      - "🇸🇬 新加坡 ss c0d7"
+      - "🇸🇬 新加坡 ss 3986"
+      - "🇸🇬 新加坡 ss 0a20"
+      - "🇸🇬 新加坡 ss 177e"
+      - "🇰🇷 韩国 vmess 37a0"
+      - "🇸🇬 新加坡 ss d9d0"
+      - "🇸🇬 新加坡 ss a66b"
+      - "🇯🇵 日本 vmess 045a"
+      - "🇸🇬 新加坡 ss 532e"
+      - "🇸🇬 新加坡 ss 28a7"
+      - "🇰🇷 韩国 ss a3ba"
+      - "🇯🇵 日本 vmess afc5"
+      - "🇯🇵 日本 vless bdce"
+      - "🇯🇵 日本 vless 134a"
+      - "🇯🇵 日本 vmess e8fc"
+      - "🇸🇬 新加坡 vmess b029"
+      - "🇯🇵 日本 trojan 6a85"
+      - "🇰🇷 韩国 ss 6a8b"
+      - "🇯🇵 日本 vless 5519"
+      - "🇻🇳 越南 vless c4fc"
+      - "🇯🇵 日本 vless fdab"
+      - "🇻🇳 越南 ss f6c2"
+      - "🇹🇼 台湾 vless e6a8"
+      - "🇹🇼 台湾 vless 48ee"
+      - "🇭🇰 香港 vless 7c7b"
+      - "🇹🇼 台湾 vless 4dd0"
+      - "🇭🇰 香港 vmess ed38"
+      - "🇰🇷 韩国 vmess 4e9c"
+      - "🇰🇷 韩国 vmess 7f1a"
+      - "🇯🇵 日本 vless 2989"
+      - "🇰🇷 韩国 vmess 3b49"
+      - "🇻🇳 越南 ss 9bf0"
+      - "🇯🇵 日本 vless 1138"
+      - "🇦🇺 澳大利亚 vless bd8c"
+      - "🇯🇵 日本 vless 018e"
+      - "🇯🇵 日本 vless f97d"
+      - "🇹🇼 台湾 vless 1a08"
+      - "🇭🇰 香港 vmess 4c59"
+      - "🇰🇷 韩国 vless e854"
+      - "🇻🇳 越南 ss 3394"
   - name: "故障转移"
     type: fallback
     url: "http://www.gstatic.com/generate_204"
     interval: 300
     proxies:
-      - "🇸🇬 新加坡 vless 6e89"
-      - "🇸🇬 新加坡 vless 1119"
-      - "🇦🇺 澳大利亚 vmess a4f7"
-      - "🇲🇾 马来西亚 vless 2fa4"
-      - "🇸🇬 新加坡 vless de54"
-      - "🇯🇵 日本 vless c31d"
-      - "🇯🇵 日本 vless c51f"
-      - "🇸🇬 新加坡 vless b5c8"
-      - "🇸🇬 新加坡 vless 51f2"
-      - "🇯🇵 日本 vless d8f7"
-      - "🇯🇵 日本 ss 8cdc"
-      - "🇯🇵 日本 ss 9127"
-      - "🇯🇵 日本 ss 213a"
-      - "🇯🇵 日本 ss 0bdc"
+      - "🇯🇵 日本 ss 1d1c"
+      - "🇯🇵 日本 ss 79fc"
+      - "🇯🇵 日本 ss 5bdc"
+      - "🇯🇵 日本 ss 104b"
+      - "🇯🇵 日本 ss cee3"
+      - "🇯🇵 日本 ss 1173"
+      - "🇯🇵 日本 ss 4936"
+      - "🇯🇵 日本 ss 0671"
+      - "🇯🇵 日本 ss bc3d"
+      - "🇯🇵 日本 ss cd9d"
+      - "🇯🇵 日本 ss 05fc"
+      - "🇯🇵 日本 ss 9b91"
+      - "🇯🇵 日本 ss 7f4d"
+      - "🇯🇵 日本 ss fa16"
+      - "🇯🇵 日本 ss 841c"
+      - "🇭🇰 香港 ss 26c3"
+      - "🇰🇷 韩国 ss c751"
+      - "🇰🇷 韩国 ss 8969"
+      - "🇰🇷 韩国 ss 6f06"
+      - "🇯🇵 日本 vmess c30e"
+      - "🇯🇵 日本 vmess 204d"
+      - "🇰🇷 韩国 ss 7ec7"
+      - "🇸🇬 新加坡 ss f4c0"
+      - "🇯🇵 日本 vless 4584"
+      - "🇯🇵 日本 vless ec95"
+      - "🇯🇵 日本 vless 2655"
+      - "🇯🇵 日本 vmess 8af7"
+      - "🇯🇵 日本 vless c85f"
+      - "🇸🇬 新加坡 ss de7e"
+      - "🇸🇬 新加坡 ss b3b5"
+      - "🇸🇬 新加坡 ss 93cb"
+      - "🇸🇬 新加坡 ss 47d7"
+      - "🇸🇬 新加坡 ss 1801"
+      - "🇸🇬 新加坡 ss 4f96"
+      - "🇸🇬 新加坡 ss fa86"
+      - "🇸🇬 新加坡 ss acf4"
+      - "🇸🇬 新加坡 ss a8ba"
+      - "🇸🇬 新加坡 ss 93b4"
+      - "🇸🇬 新加坡 ss 4f6d"
+      - "🇸🇬 新加坡 ss 3d66"
+      - "🇸🇬 新加坡 ss c0d7"
+      - "🇸🇬 新加坡 ss 3986"
+      - "🇸🇬 新加坡 ss 0a20"
+      - "🇸🇬 新加坡 ss 177e"
+      - "🇰🇷 韩国 vmess 37a0"
+      - "🇸🇬 新加坡 ss d9d0"
+      - "🇸🇬 新加坡 ss a66b"
+      - "🇯🇵 日本 vmess 045a"
+      - "🇸🇬 新加坡 ss 532e"
+      - "🇸🇬 新加坡 ss 28a7"
+      - "🇰🇷 韩国 ss a3ba"
+      - "🇯🇵 日本 vmess afc5"
+      - "🇯🇵 日本 vless bdce"
+      - "🇯🇵 日本 vless 134a"
+      - "🇯🇵 日本 vmess e8fc"
+      - "🇸🇬 新加坡 vmess b029"
+      - "🇯🇵 日本 trojan 6a85"
+      - "🇰🇷 韩国 ss 6a8b"
+      - "🇯🇵 日本 vless 5519"
+      - "🇻🇳 越南 vless c4fc"
+      - "🇯🇵 日本 vless fdab"
+      - "🇻🇳 越南 ss f6c2"
+      - "🇹🇼 台湾 vless e6a8"
+      - "🇹🇼 台湾 vless 48ee"
+      - "🇭🇰 香港 vless 7c7b"
+      - "🇹🇼 台湾 vless 4dd0"
+      - "🇭🇰 香港 vmess ed38"
+      - "🇰🇷 韩国 vmess 4e9c"
+      - "🇰🇷 韩国 vmess 7f1a"
+      - "🇯🇵 日本 vless 2989"
+      - "🇰🇷 韩国 vmess 3b49"
+      - "🇻🇳 越南 ss 9bf0"
+      - "🇯🇵 日本 vless 1138"
+      - "🇦🇺 澳大利亚 vless bd8c"
+      - "🇯🇵 日本 vless 018e"
+      - "🇯🇵 日本 vless f97d"
+      - "🇹🇼 台湾 vless 1a08"
+      - "🇭🇰 香港 vmess 4c59"
+      - "🇰🇷 韩国 vless e854"
+      - "🇻🇳 越南 ss 3394"
   - name: "手动选择"
     type: select
     proxies:
       - "自动选择"
       - "故障转移"
-      - "🇸🇬 新加坡 vless 6e89"
-      - "🇸🇬 新加坡 vless 1119"
-      - "🇦🇺 澳大利亚 vmess a4f7"
-      - "🇲🇾 马来西亚 vless 2fa4"
-      - "🇸🇬 新加坡 vless de54"
-      - "🇯🇵 日本 vless c31d"
-      - "🇯🇵 日本 vless c51f"
-      - "🇸🇬 新加坡 vless b5c8"
-      - "🇸🇬 新加坡 vless 51f2"
-      - "🇯🇵 日本 vless d8f7"
-      - "🇯🇵 日本 ss 8cdc"
-      - "🇯🇵 日本 ss 9127"
-      - "🇯🇵 日本 ss 213a"
-      - "🇯🇵 日本 ss 0bdc"
-      - "🇯🇵 日本 ss 5372"
-      - "🇯🇵 日本 ss b5c0"
-      - "🇯🇵 日本 ss 9b91"
+      - "🇯🇵 日本 ss 1d1c"
+      - "🇯🇵 日本 ss 79fc"
+      - "🇯🇵 日本 ss 5bdc"
+      - "🇯🇵 日本 ss 104b"
+      - "🇯🇵 日本 ss cee3"
+      - "🇯🇵 日本 ss 1173"
       - "🇯🇵 日本 ss 4936"
-      - "🇯🇵 日本 ss 8661"
-      - "🇯🇵 日本 ss cd9d"
-      - "🇯🇵 日本 ss 37c8"
-      - "🇯🇵 日本 ss ad52"
-      - "🇯🇵 日本 ss fa16"
-      - "🇯🇵 日本 ss 95de"
-      - "🇯🇵 日本 ss fadb"
-      - "🇯🇵 日本 ss 7f4d"
-      - "🇯🇵 日本 ss fe83"
-      - "🇯🇵 日本 ss a3c1"
-      - "🇯🇵 日本 ss 8ac8"
       - "🇯🇵 日本 ss 0671"
-      - "🇯🇵 日本 ss 9031"
-      - "🇯🇵 日本 ss c5bd"
       - "🇯🇵 日本 ss bc3d"
-      - "🇯🇵 日本 ss e34c"
-      - "🇯🇵 日本 ss 0c0a"
+      - "🇯🇵 日本 ss cd9d"
       - "🇯🇵 日本 ss 05fc"
-      - "🇯🇵 日本 ss 06e9"
-      - "🇯🇵 日本 ss fb45"
-      - "🇯🇵 日本 ss 388a"
-      - "🇯🇵 日本 ss d69f"
-      - "🇯🇵 日本 ss 740d"
-      - "🇯🇵 日本 ss 5621"
+      - "🇯🇵 日本 ss 9b91"
+      - "🇯🇵 日本 ss 7f4d"
+      - "🇯🇵 日本 ss fa16"
       - "🇯🇵 日本 ss 841c"
-      - "🇯🇵 日本 ss daf9"
-      - "🇦🇺 澳大利亚 ss e506"
-      - "🇦🇺 澳大利亚 ss 71f6"
       - "🇭🇰 香港 ss 26c3"
-      - "🇭🇰 香港 ss 8fc9"
-      - "🇭🇰 香港 ss efe4"
-      - "🇭🇰 香港 ss f305"
-      - "🇭🇰 香港 ss 2bac"
-      - "🇰🇷 韩国 vmess 410d"
-      - "🇯🇵 日本 vless a640"
-      - "🇯🇵 日本 vmess d6c8"
-      - "🇯🇵 日本 vmess 9e67"
-      - "🇯🇵 日本 vmess 8e80"
-      - "🇯🇵 日本 vmess 8106"
-      - "🇯🇵 日本 vmess f6c2"
-      - "🇯🇵 日本 vmess 7f87"
-      - "🇯🇵 日本 vmess a364"
-      - "🇰🇷 韩国 ss a3ba"
-      - "🇰🇷 韩国 ss 8969"
-      - "🇯🇵 日本 vless aeec"
-      - "🇯🇵 日本 vless 6e11"
-      - "🇯🇵 日本 vless 66ff"
-      - "🇯🇵 日本 vmess e8fc"
-      - "🇯🇵 日本 vmess 5635"
       - "🇰🇷 韩国 ss c751"
+      - "🇰🇷 韩国 ss 8969"
       - "🇰🇷 韩国 ss 6f06"
+      - "🇯🇵 日本 vmess c30e"
+      - "🇯🇵 日本 vmess 204d"
       - "🇰🇷 韩国 ss 7ec7"
-      - "🇯🇵 日本 vless bdce"
-      - "🇯🇵 日本 vmess 716f"
-      - "🇯🇵 日本 vmess 8840"
-      - "🇯🇵 日本 vmess 1285"
-      - "🇯🇵 日本 vless 7a2b"
-      - "🇰🇷 韩国 ss 6a8b"
-      - "🇸🇬 新加坡 ss 3986"
-      - "🇸🇬 新加坡 ss 28a7"
-      - "🇸🇬 新加坡 ss 1801"
-      - "🇸🇬 新加坡 ss a8ba"
-      - "🇸🇬 新加坡 ss 3d66"
-      - "🇸🇬 新加坡 ss d9d0"
-      - "🇯🇵 日本 vmess 2e1f"
-      - "🇸🇬 新加坡 ss 4f6d"
-      - "🇸🇬 新加坡 ss 250d"
-      - "🇯🇵 日本 vless 134a"
-      - "🇯🇵 日本 trojan 6a85"
+      - "🇸🇬 新加坡 ss f4c0"
+      - "🇯🇵 日本 vless 4584"
+      - "🇯🇵 日本 vless ec95"
+      - "🇯🇵 日本 vless 2655"
+      - "🇯🇵 日本 vmess 8af7"
+      - "🇯🇵 日本 vless c85f"
+      - "🇸🇬 新加坡 ss de7e"
       - "🇸🇬 新加坡 ss b3b5"
-      - "🇸🇬 新加坡 ss 532e"
+      - "🇸🇬 新加坡 ss 93cb"
+      - "🇸🇬 新加坡 ss 47d7"
+      - "🇸🇬 新加坡 ss 1801"
       - "🇸🇬 新加坡 ss 4f96"
       - "🇸🇬 新加坡 ss fa86"
       - "🇸🇬 新加坡 ss acf4"
-      - "🇸🇬 新加坡 ss 47d7"
-      - "🇸🇬 新加坡 ss 0a20"
-      - "🇸🇬 新加坡 ss 93cb"
-      - "🇸🇬 新加坡 ss 177e"
-      - "🇸🇬 新加坡 ss f4c0"
+      - "🇸🇬 新加坡 ss a8ba"
       - "🇸🇬 新加坡 ss 93b4"
-      - "🇯🇵 日本 vless 911d"
-      - "🇯🇵 日本 vless a5bb"
-      - "🇸🇬 新加坡 ss a66b"
+      - "🇸🇬 新加坡 ss 4f6d"
+      - "🇸🇬 新加坡 ss 3d66"
+      - "🇸🇬 新加坡 ss c0d7"
+      - "🇸🇬 新加坡 ss 3986"
+      - "🇸🇬 新加坡 ss 0a20"
+      - "🇸🇬 新加坡 ss 177e"
       - "🇰🇷 韩国 vmess 37a0"
-      - "🇯🇵 日本 vmess b4f2"
-      - "🇸🇬 新加坡 ss de7e"
-      - "🇯🇵 日本 vmess 9970"
-      - "🇯🇵 日本 vless 5519"
+      - "🇸🇬 新加坡 ss d9d0"
+      - "🇸🇬 新加坡 ss a66b"
+      - "🇯🇵 日本 vmess 045a"
+      - "🇸🇬 新加坡 ss 532e"
+      - "🇸🇬 新加坡 ss 28a7"
+      - "🇰🇷 韩国 ss a3ba"
+      - "🇯🇵 日本 vmess afc5"
+      - "🇯🇵 日本 vless bdce"
+      - "🇯🇵 日本 vless 134a"
+      - "🇯🇵 日本 vmess e8fc"
       - "🇸🇬 新加坡 vmess b029"
-      - "🇯🇵 日本 vless 14f9"
+      - "🇯🇵 日本 trojan 6a85"
+      - "🇰🇷 韩国 ss 6a8b"
+      - "🇯🇵 日本 vless 5519"
+      - "🇻🇳 越南 vless c4fc"
+      - "🇯🇵 日本 vless fdab"
+      - "🇻🇳 越南 ss f6c2"
+      - "🇹🇼 台湾 vless e6a8"
+      - "🇹🇼 台湾 vless 48ee"
+      - "🇭🇰 香港 vless 7c7b"
       - "🇹🇼 台湾 vless 4dd0"
-      - "🇯🇵 日本 vless 56cd"
+      - "🇭🇰 香港 vmess ed38"
+      - "🇰🇷 韩国 vmess 4e9c"
+      - "🇰🇷 韩国 vmess 7f1a"
+      - "🇯🇵 日本 vless 2989"
+      - "🇰🇷 韩国 vmess 3b49"
+      - "🇻🇳 越南 ss 9bf0"
+      - "🇯🇵 日本 vless 1138"
+      - "🇦🇺 澳大利亚 vless bd8c"
+      - "🇯🇵 日本 vless 018e"
+      - "🇯🇵 日本 vless f97d"
+      - "🇹🇼 台湾 vless 1a08"
+      - "🇭🇰 香港 vmess 4c59"
+      - "🇰🇷 韩国 vless e854"
+      - "🇻🇳 越南 ss 3394"
 
 rules:
   - GEOIP,CN,DIRECT

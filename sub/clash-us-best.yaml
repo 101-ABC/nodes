@@ -7,35 +7,9 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "🇺🇸 美国 ss 4083"
-    type: ss
-    server: "23.157.40.70"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇺🇸 美国 vmess 0ebe"
+  - name: "🇺🇸 美国 vmess b479"
     type: vmess
-    server: "169.197.142.22"
-    port: 18000
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇺🇸 美国 vmess 077c"
-    type: vmess
-    server: "172.252.128.15"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-  - name: "🇺🇸 美国 vmess 3ac7"
-    type: vmess
-    server: "172.252.128.44"
+    server: "173.232.201.35"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -44,119 +18,87 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     skip-cert-verify: false
-  - name: "🇺🇸 美国 vmess aa4c"
-    type: vmess
-    server: "169.197.142.196"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-  - name: "🇺🇸 美国 vless 4690"
+  - name: "🇺🇸 美国 vless 7ca3"
     type: vless
-    server: "47.251.163.147"
+    server: "172.235.58.87"
     port: 443
-    uuid: "0aa4c943-cb18-4c8c-80be-34424b93ee29"
+    uuid: "6df7893d-5ea1-4f88-80ef-d95c7e19f319"
     udp: true
     tls: true
-    servername: "www.microsoft.com"
+    servername: "itunes.apple.com"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "MMrWC_Whh5pSNr4KM9D7X8FqLHsvdIt7qBk44mP2OVA"
-      short-id: "d981ca1f40d41290"
+      public-key: "sFwTyRmivLEnFqKEqqmyP_tYCvPF86g1NEjTiVZFyQg"
+      short-id: "d9624900"
     skip-cert-verify: false
-    flow: xtls-rprx-vision
-  - name: "🇺🇸 美国 vmess c7d9"
-    type: vmess
-    server: "172.252.128.8"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "🇺🇸 美国 vless 965e"
+    type: vless
+    server: "172.235.50.209"
+    port: 443
+    uuid: "1d53bb9d-5c26-4706-b067-a09df0d22578"
     udp: true
     tls: true
-    servername: "xmfhlpy.com"
+    servername: "itunes.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU"
+      short-id: "0c2ca327"
     skip-cert-verify: false
-  - name: "🇺🇸 美国 vmess dcc6"
-    type: vmess
-    server: "172.252.128.17"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "🇺🇸 美国 vless 191a"
+    type: vless
+    server: "89.127.218.61"
+    port: 443
+    uuid: "f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb"
     udp: true
     tls: true
-    servername: "xmfhlpy.com"
+    servername: "k0bqq.vgqb.an1.a6.edui.bbroot.com"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
-  - name: "🇺🇸 美国 vmess 38df"
-    type: vmess
-    server: "167.88.61.119"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
+    network: ws
+    ws-opts:
+      path: "/pg/li8571-f86256e9bb5299f2"
+      headers:
+        Host: "k0bqq.vgqb.an1.a6.edui.bbroot.com"
+  - name: "🇺🇸 美国 vless 23a3"
+    type: vless
+    server: "185.250.180.103"
+    port: 443
+    uuid: "f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb"
     udp: true
     tls: true
-    servername: "xmfhlpy.com"
+    servername: "k0bqq.vgqb.an1.a6.edui.bbroot.com"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
-  - name: "🇺🇸 美国 vmess 11af"
-    type: vmess
-    server: "172.252.128.42"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
+    network: ws
+    ws-opts:
+      path: "/pg/li8571-f86256e9bb5299f2"
+      headers:
+        Host: "k0bqq.vgqb.an1.a6.edui.bbroot.com"
+  - name: "🇺🇸 美国 vless a8d8"
+    type: vless
+    server: "195.200.28.174"
+    port: 443
+    uuid: "b538377e-c372-414d-bd02-becfed21852f"
     udp: true
     tls: true
-    servername: "xmfhlpy.com"
+    servername: "shazam.wbciran.com"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
-  - name: "🇺🇸 美国 vmess 0e9d"
-    type: vmess
-    server: "45.86.49.8"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-  - name: "🇺🇸 美国 vmess 2091"
-    type: vmess
-    server: "172.252.128.26"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-  - name: "🇺🇸 美国 vmess fc49"
-    type: vmess
-    server: "169.197.142.139"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-  - name: "🇺🇸 美国 vmess 587d"
-    type: vmess
-    server: "45.86.49.17"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: "/u7HtaBd"
+      headers:
+        Host: "shazam.wbciran.com"
 
 proxy-groups:
   - name: "自动选择"
@@ -165,58 +107,34 @@ proxy-groups:
     interval: 300
     tolerance: 60
     proxies:
-      - "🇺🇸 美国 ss 4083"
-      - "🇺🇸 美国 vmess 0ebe"
-      - "🇺🇸 美国 vmess 077c"
-      - "🇺🇸 美国 vmess 3ac7"
-      - "🇺🇸 美国 vmess aa4c"
-      - "🇺🇸 美国 vless 4690"
-      - "🇺🇸 美国 vmess c7d9"
-      - "🇺🇸 美国 vmess dcc6"
-      - "🇺🇸 美国 vmess 38df"
-      - "🇺🇸 美国 vmess 11af"
-      - "🇺🇸 美国 vmess 0e9d"
-      - "🇺🇸 美国 vmess 2091"
-      - "🇺🇸 美国 vmess fc49"
-      - "🇺🇸 美国 vmess 587d"
+      - "🇺🇸 美国 vmess b479"
+      - "🇺🇸 美国 vless 7ca3"
+      - "🇺🇸 美国 vless 965e"
+      - "🇺🇸 美国 vless 191a"
+      - "🇺🇸 美国 vless 23a3"
+      - "🇺🇸 美国 vless a8d8"
   - name: "故障转移"
     type: fallback
     url: "http://www.gstatic.com/generate_204"
     interval: 300
     proxies:
-      - "🇺🇸 美国 ss 4083"
-      - "🇺🇸 美国 vmess 0ebe"
-      - "🇺🇸 美国 vmess 077c"
-      - "🇺🇸 美国 vmess 3ac7"
-      - "🇺🇸 美国 vmess aa4c"
-      - "🇺🇸 美国 vless 4690"
-      - "🇺🇸 美国 vmess c7d9"
-      - "🇺🇸 美国 vmess dcc6"
-      - "🇺🇸 美国 vmess 38df"
-      - "🇺🇸 美国 vmess 11af"
-      - "🇺🇸 美国 vmess 0e9d"
-      - "🇺🇸 美国 vmess 2091"
-      - "🇺🇸 美国 vmess fc49"
-      - "🇺🇸 美国 vmess 587d"
+      - "🇺🇸 美国 vmess b479"
+      - "🇺🇸 美国 vless 7ca3"
+      - "🇺🇸 美国 vless 965e"
+      - "🇺🇸 美国 vless 191a"
+      - "🇺🇸 美国 vless 23a3"
+      - "🇺🇸 美国 vless a8d8"
   - name: "手动选择"
     type: select
     proxies:
       - "自动选择"
       - "故障转移"
-      - "🇺🇸 美国 ss 4083"
-      - "🇺🇸 美国 vmess 0ebe"
-      - "🇺🇸 美国 vmess 077c"
-      - "🇺🇸 美国 vmess 3ac7"
-      - "🇺🇸 美国 vmess aa4c"
-      - "🇺🇸 美国 vless 4690"
-      - "🇺🇸 美国 vmess c7d9"
-      - "🇺🇸 美国 vmess dcc6"
-      - "🇺🇸 美国 vmess 38df"
-      - "🇺🇸 美国 vmess 11af"
-      - "🇺🇸 美国 vmess 0e9d"
-      - "🇺🇸 美国 vmess 2091"
-      - "🇺🇸 美国 vmess fc49"
-      - "🇺🇸 美国 vmess 587d"
+      - "🇺🇸 美国 vmess b479"
+      - "🇺🇸 美国 vless 7ca3"
+      - "🇺🇸 美国 vless 965e"
+      - "🇺🇸 美国 vless 191a"
+      - "🇺🇸 美国 vless 23a3"
+      - "🇺🇸 美国 vless a8d8"
 
 rules:
   - GEOIP,CN,DIRECT

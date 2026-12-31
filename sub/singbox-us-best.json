@@ -16,20 +16,12 @@
    "tag": "节点选择",
    "outbounds": [
     "自动选择",
-    "🇺🇸 美国 ss 4083",
-    "🇺🇸 美国 vmess 0ebe",
-    "🇺🇸 美国 vmess 077c",
-    "🇺🇸 美国 vmess 3ac7",
-    "🇺🇸 美国 vmess aa4c",
-    "🇺🇸 美国 vless 4690",
-    "🇺🇸 美国 vmess c7d9",
-    "🇺🇸 美国 vmess dcc6",
-    "🇺🇸 美国 vmess 38df",
-    "🇺🇸 美国 vmess 11af",
-    "🇺🇸 美国 vmess 0e9d",
-    "🇺🇸 美国 vmess 2091",
-    "🇺🇸 美国 vmess fc49",
-    "🇺🇸 美国 vmess 587d",
+    "🇺🇸 美国 vmess b479",
+    "🇺🇸 美国 vless 7ca3",
+    "🇺🇸 美国 vless 965e",
+    "🇺🇸 美国 vless 191a",
+    "🇺🇸 美国 vless 23a3",
+    "🇺🇸 美国 vless a8d8",
     "direct"
    ]
   },
@@ -37,82 +29,21 @@
    "type": "urltest",
    "tag": "自动选择",
    "outbounds": [
-    "🇺🇸 美国 ss 4083",
-    "🇺🇸 美国 vmess 0ebe",
-    "🇺🇸 美国 vmess 077c",
-    "🇺🇸 美国 vmess 3ac7",
-    "🇺🇸 美国 vmess aa4c",
-    "🇺🇸 美国 vless 4690",
-    "🇺🇸 美国 vmess c7d9",
-    "🇺🇸 美国 vmess dcc6",
-    "🇺🇸 美国 vmess 38df",
-    "🇺🇸 美国 vmess 11af",
-    "🇺🇸 美国 vmess 0e9d",
-    "🇺🇸 美国 vmess 2091",
-    "🇺🇸 美国 vmess fc49",
-    "🇺🇸 美国 vmess 587d"
+    "🇺🇸 美国 vmess b479",
+    "🇺🇸 美国 vless 7ca3",
+    "🇺🇸 美国 vless 965e",
+    "🇺🇸 美国 vless 191a",
+    "🇺🇸 美国 vless 23a3",
+    "🇺🇸 美国 vless a8d8"
    ],
    "url": "http://www.gstatic.com/generate_204",
    "interval": "5m",
    "tolerance": 60
   },
   {
-   "type": "shadowsocks",
-   "tag": "🇺🇸 美国 ss 4083",
-   "server": "23.157.40.70",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
    "type": "vmess",
-   "tag": "🇺🇸 美国 vmess 0ebe",
-   "server": "169.197.142.22",
-   "server_port": 18000,
-   "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-   "security": "auto",
-   "alter_id": 0
-  },
-  {
-   "type": "vmess",
-   "tag": "🇺🇸 美国 vmess 077c",
-   "server": "172.252.128.15",
-   "server_port": 11371,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "security": "auto",
-   "alter_id": 0,
-   "tls": {
-    "enabled": true,
-    "server_name": "xmfhlpy.com",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   }
-  },
-  {
-   "type": "vmess",
-   "tag": "🇺🇸 美国 vmess 3ac7",
-   "server": "172.252.128.44",
-   "server_port": 1270,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "security": "auto",
-   "alter_id": 0,
-   "tls": {
-    "enabled": true,
-    "server_name": "xmfhlpy.com",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   }
-  },
-  {
-   "type": "vmess",
-   "tag": "🇺🇸 美国 vmess aa4c",
-   "server": "169.197.142.196",
+   "tag": "🇺🇸 美国 vmess b479",
+   "server": "173.232.201.35",
    "server_port": 1270,
    "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
    "security": "auto",
@@ -129,14 +60,13 @@
   },
   {
    "type": "vless",
-   "tag": "🇺🇸 美国 vless 4690",
-   "server": "47.251.163.147",
+   "tag": "🇺🇸 美国 vless 7ca3",
+   "server": "172.235.58.87",
    "server_port": 443,
-   "uuid": "0aa4c943-cb18-4c8c-80be-34424b93ee29",
-   "flow": "xtls-rprx-vision",
+   "uuid": "6df7893d-5ea1-4f88-80ef-d95c7e19f319",
    "tls": {
     "enabled": true,
-    "server_name": "www.microsoft.com",
+    "server_name": "itunes.apple.com",
     "insecure": false,
     "utls": {
      "enabled": true,
@@ -144,152 +74,112 @@
     },
     "reality": {
      "enabled": true,
-     "public_key": "MMrWC_Whh5pSNr4KM9D7X8FqLHsvdIt7qBk44mP2OVA",
-     "short_id": "d981ca1f40d41290"
+     "public_key": "sFwTyRmivLEnFqKEqqmyP_tYCvPF86g1NEjTiVZFyQg",
+     "short_id": "d9624900"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/ws",
+    "headers": {
+     "Host": "itunes.apple.com"
     }
    }
   },
   {
-   "type": "vmess",
-   "tag": "🇺🇸 美国 vmess c7d9",
-   "server": "172.252.128.8",
-   "server_port": 1270,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "security": "auto",
-   "alter_id": 0,
+   "type": "vless",
+   "tag": "🇺🇸 美国 vless 965e",
+   "server": "172.235.50.209",
+   "server_port": 443,
+   "uuid": "1d53bb9d-5c26-4706-b067-a09df0d22578",
    "tls": {
     "enabled": true,
-    "server_name": "xmfhlpy.com",
+    "server_name": "itunes.apple.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU",
+     "short_id": "0c2ca327"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/ws",
+    "headers": {
+     "Host": "itunes.apple.com"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "🇺🇸 美国 vless 191a",
+   "server": "89.127.218.61",
+   "server_port": 443,
+   "uuid": "f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb",
+   "tls": {
+    "enabled": true,
+    "server_name": "k0bqq.vgqb.an1.a6.edui.bbroot.com",
     "insecure": false,
     "utls": {
      "enabled": true,
      "fingerprint": "chrome"
     }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/pg/li8571-f86256e9bb5299f2",
+    "headers": {
+     "Host": "k0bqq.vgqb.an1.a6.edui.bbroot.com"
+    }
    }
   },
   {
-   "type": "vmess",
-   "tag": "🇺🇸 美国 vmess dcc6",
-   "server": "172.252.128.17",
-   "server_port": 1270,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "security": "auto",
-   "alter_id": 0,
+   "type": "vless",
+   "tag": "🇺🇸 美国 vless 23a3",
+   "server": "185.250.180.103",
+   "server_port": 443,
+   "uuid": "f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb",
    "tls": {
     "enabled": true,
-    "server_name": "xmfhlpy.com",
+    "server_name": "k0bqq.vgqb.an1.a6.edui.bbroot.com",
     "insecure": false,
     "utls": {
      "enabled": true,
      "fingerprint": "chrome"
     }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/pg/li8571-f86256e9bb5299f2",
+    "headers": {
+     "Host": "k0bqq.vgqb.an1.a6.edui.bbroot.com"
+    }
    }
   },
   {
-   "type": "vmess",
-   "tag": "🇺🇸 美国 vmess 38df",
-   "server": "167.88.61.119",
-   "server_port": 1270,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "security": "auto",
-   "alter_id": 0,
+   "type": "vless",
+   "tag": "🇺🇸 美国 vless a8d8",
+   "server": "195.200.28.174",
+   "server_port": 443,
+   "uuid": "b538377e-c372-414d-bd02-becfed21852f",
    "tls": {
     "enabled": true,
-    "server_name": "xmfhlpy.com",
+    "server_name": "shazam.wbciran.com",
     "insecure": false,
     "utls": {
      "enabled": true,
      "fingerprint": "chrome"
     }
-   }
-  },
-  {
-   "type": "vmess",
-   "tag": "🇺🇸 美国 vmess 11af",
-   "server": "172.252.128.42",
-   "server_port": 11371,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "security": "auto",
-   "alter_id": 0,
-   "tls": {
-    "enabled": true,
-    "server_name": "xmfhlpy.com",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   }
-  },
-  {
-   "type": "vmess",
-   "tag": "🇺🇸 美国 vmess 0e9d",
-   "server": "45.86.49.8",
-   "server_port": 1270,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "security": "auto",
-   "alter_id": 0,
-   "tls": {
-    "enabled": true,
-    "server_name": "xmfhlpy.com",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   }
-  },
-  {
-   "type": "vmess",
-   "tag": "🇺🇸 美国 vmess 2091",
-   "server": "172.252.128.26",
-   "server_port": 1270,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "security": "auto",
-   "alter_id": 0,
-   "tls": {
-    "enabled": true,
-    "server_name": "xmfhlpy.com",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   }
-  },
-  {
-   "type": "vmess",
-   "tag": "🇺🇸 美国 vmess fc49",
-   "server": "169.197.142.139",
-   "server_port": 1270,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "security": "auto",
-   "alter_id": 0,
-   "tls": {
-    "enabled": true,
-    "server_name": "xmfhlpy.com",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   }
-  },
-  {
-   "type": "vmess",
-   "tag": "🇺🇸 美国 vmess 587d",
-   "server": "45.86.49.17",
-   "server_port": 1270,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "security": "auto",
-   "alter_id": 0,
-   "tls": {
-    "enabled": true,
-    "server_name": "xmfhlpy.com",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/u7HtaBd",
+    "headers": {
+     "Host": "shazam.wbciran.com"
     }
    }
   },

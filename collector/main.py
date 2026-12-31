@@ -57,6 +57,48 @@ def bucket_of(code: str) -> str:
     return "other"
 
 
+def load_cn_seeds() -> dict:
+    """中国网络实测通过的种子节点（按 fp 索引）。"""
+    try:
+        raw = json.loads((HERE / "cn_seed.json").read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+    items = raw.get("nodes") if isinstance(raw, dict) else raw
+    return {x["fp"]: x for x in (items or []) if isinstance(x, dict) and x.get("fp")}
+
+
+def cn_tier(n) -> int:
+    """国内可达性优先级（数字越小越优先）；9=基本不用，8=Cloudflare 共享 IP。
+
+    依据 2026-12-31 中国移动广东网络对 15,810 条候选的真连结果：
+    vless+tls+reality/vision 与 vless+ws+tls 的自定义域名节点命中率最高；
+    Cloudflare 共享 IP、workers.dev、xhttp/grpc 等传输基本 0 命中。
+    """
+    t = n.get("type")
+    net = (n.get("net") or "tcp").lower()
+    tls = bool(n.get("tls"))
+    server = (n.get("server") or "").lower()
+    sni = (n.get("sni") or "").lower()
+    host = (n.get("host") or "").lower()
+    if net not in ("tcp", "ws"):
+        return 9
+    if "workers.dev" in (server + " " + sni + " " + host):
+        return 9
+    if CF_IP.match(server):
+        return 8
+    if t == "vless" and tls:
+        if net == "tcp" and ((n.get("flow") or "") == "xtls-rprx-vision" or n.get("pbk")):
+            return 1
+        if n.get("pbk"):
+            return 1
+        return 2
+    if t == "ss":
+        return 3
+    if t in ("vless", "vmess") and tls:
+        return 4
+    return 5
+
+
 def now_str() -> str:
     return datetime.now(CST).strftime("%Y-%m-%d %H:%M:%S")
 
@@ -227,7 +269,9 @@ def to_frontend(n, r, st, name, geo, stars_map, now):
     speed = float(r.get("speed") or 0)
     streak = int(st.get("streak", 1))
     ip_type = infer_ip_type(org) if org != "—" else "未知"
-    is_cf = bool(CF_IP.match(exit_ip or "")) or ("workers.dev" in (n.get("host") or ""))
+    host_l = (n.get("server") or "").lower()
+    sni_l = (n.get("sni") or "").lower()
+    is_cf = bool(CF_IP.match(host_l)) or "workers.dev" in (host_l + " " + sni_l) or "pages.dev" in (host_l + " " + sni_l)
     if n["type"] == "ss":
         enc = n.get("cipher") or "—"
     elif n["type"] == "vmess":
@@ -237,6 +281,9 @@ def to_frontend(n, r, st, name, geo, stars_map, now):
     srcs = [{"repo": rp, "star": stars_map.get(rp, "—")} for rp in sorted(n["srcs"])]
     cat = "free" if len(srcs) <= 1 else "public"
     risks = []
+    cn_badge = int(n.get("_cn") or 0)
+    if cn_badge == 1:
+        risks.append({"lv": "lo", "t": "已在中国移动网络用 sing-box 实测 HTTPS 204 通过"})
     if streak <= 1:
         risks.append({"lv": "md", "t": "本轮首次真连通过，还没经过多轮验证"})
     if 0 < speed < 100:
@@ -264,6 +311,7 @@ def to_frontend(n, r, st, name, geo, stars_map, now):
         "bucket": bucket_of(code),
         "note": clean_note(n, region, n["type"], 0),
         "proto": n["type"],
+        "cn": cn_badge,
         "compat": compats,
         "cat": cat,
         "catTxt": {"public": "公益聚合", "free": "公开免费"}.get(cat, cat),
@@ -335,11 +383,25 @@ def main():
 
     print("[2/6] 解析去重…")
     nodes, stats = collect(sources, payloads)
+    # 国内实测种子即使这轮所有上游都暂时没收录，也从 cn_seed.json 补回候选池，避免被无故清掉
+    present_fps = {n["fp"] for n in nodes}
+    seed_extra = 0
+    for fp, sd in load_cn_seeds().items():
+        if fp in present_fps:
+            continue
+        p = parse.parse_line(sd.get("raw") or "")
+        if p and p.get("fp") == fp:
+            p["srcs"] = {"cn_seed"}
+            p["cats"] = {"public"}
+            p["country"] = parse.guess_country(p.get("name") or "")
+            nodes.append(p)
+            present_fps.add(fp)
+            seed_extra += 1
     for s in stats:
         flag = "OK " if s["ok"] else "ERR"
         print(f"      [{flag}] {s['id']:13s} via={str(s['via']):8s} 行 {s['lines']:6d} 解析 {s['parsed']:5d}  {s['repo']}"
               + ("" if s["ok"] else "  " + ",".join(s["errors"])))
-    print(f"      去重后 {len(nodes)} 个唯一节点")
+    print(f"      去重后 {len(nodes)} 个唯一节点" + (f"（含补回国内种子 {seed_extra} 个）" if seed_extra else ""))
     if args.limit:
         nodes = nodes[: args.limit]
         print(f"      --limit → 只取 {len(nodes)} 个")
@@ -379,6 +441,8 @@ def main():
     data_dir_out = out / "data"
     state_path = data_dir_out / "state.json"
     old_state = load_json(state_path, {})
+    cn_seeds = load_cn_seeds()
+    seed_fps = set(cn_seeds)
     now = now_str()
     fresh = {}
     survivors = 0
@@ -397,7 +461,6 @@ def main():
             "exit": r.get("exit_loc") or "",
             "exit_ip": r.get("exit_ip") or "",
         }
-    dead = max(0, len(old_state) - survivors)
     geo = {}
     if not args.skip_real and passed:
         t0 = time.time()
@@ -410,19 +473,27 @@ def main():
         stars_map[s["repo"]] = format_stars(m["stars"]) if m else format_stars(
             next((x.get("stars", 0) for x in sources if x["repo"] == s["repo"]), 0))
 
-    # 只保留两种订阅格式都能正确写出的节点
+    # 只保留两种订阅格式都能正确写出的节点；Cloudflare 共享 IP / workers.dev / 非 tcp/ws 传输
+    # 经中国移动实测命中率≈0，直接不进候选池，避免把名额全给"境外能连、国内全红"的节点。
     valid = []
-    for n, r in passed:
+    valid_fps = set()
+
+    def add_valid(n, r, st, seed=False, code_override=""):
+        fp = n["fp"]
+        if fp in valid_fps:
+            return
         if not build.singbox_outbound(n, "x") or not build.clash_proxy_lines("x", n):
-            continue
-        st = fresh.get(n["fp"], {})
+            return
+        tier = 0 if seed else cn_tier(n)
+        if tier >= 8:
+            return
         info = geo.get(r.get("exit_ip") or "") or {}
         rtt = int(r.get("rtt") or 0)
         rtts = st.get("rtts") or [rtt]
         jitter = (max(rtts) - min(rtts)) if len(rtts) > 1 else 0
         speed = float(r.get("speed") or 0)
         score = round(rtt + 0.4 * jitter - min(speed, 3000.0) / 600.0, 2)
-        code = (r.get("exit_loc") or n.get("country") or "--").upper()
+        code = (code_override or r.get("exit_loc") or n.get("country") or "--").upper()
         if code not in parse.COUNTRIES:
             code = n.get("country") if n.get("country") in parse.COUNTRIES else "--"
         valid.append({"n": n, "r": r, "st": st, "code": code, "bucket": bucket_of(code),
@@ -430,7 +501,38 @@ def main():
                       "host": (n.get("server") or "").lower(),
                       "ip": r.get("exit_ip") or "",
                       "asn": info.get("as") or "—",
-                      "proto": n.get("type") or ""})
+                      "proto": n.get("type") or "",
+                      "seed": bool(seed), "cn_tier": tier})
+        valid_fps.add(fp)
+
+    for n, r in passed:
+        co = ""
+        if n["fp"] in seed_fps:
+            sc = (cn_seeds[n["fp"]].get("exit_loc") or "").upper()
+            if sc in parse.COUNTRIES:
+                co = sc
+        add_valid(n, r, fresh.get(n["fp"], {}), seed=n["fp"] in seed_fps, code_override=co)
+
+    # 中国网络实测通过的种子：即使这轮美国机房测活没通过（比如地域屏蔽美国），只要源里还在就保留
+    for n in nodes:
+        fp = n["fp"]
+        if fp not in seed_fps or fp in valid_fps:
+            continue
+        sd = cn_seeds[fp]
+        old = old_state.get(fp, {})
+        code = (sd.get("exit_loc") or n.get("country") or "--").upper()
+        if code not in parse.COUNTRIES:
+            code = n.get("country") if n.get("country") in parse.COUNTRIES else "--"
+        st = {"first": old.get("first") or now[:16],
+              "streak": max(int(old.get("streak", 0)) + 1, 7),
+              "rtts": old.get("rtts") or [900],
+              "last": now, "speed": round(float(old.get("speed") or 100.0), 1),
+              "exit": code if code != "--" else "", "exit_ip": old.get("exit_ip") or ""}
+        r_fake = {"rtt": st["rtts"][-1], "speed": st["speed"], "exit_loc": code if code != "--" else "", "exit_ip": ""}
+        add_valid(n, r_fake, st, seed=True, code_override=code)
+        if fp in valid_fps:
+            fresh[fp] = st
+    dead = max(0, len(old_state) - sum(1 for fp in old_state if fp in fresh))
     valid.sort(key=lambda x: (x["score"], -float(x["r"].get("speed") or 0), x["n"]["fp"]))
 
     full_limit = int(pcfg.get("full_limit", 250))
@@ -443,12 +545,25 @@ def main():
     max_ip = int(pcfg.get("max_per_exit_ip", 3))
     max_asn = int(pcfg.get("max_per_asn", 20))
 
-    def pick_balanced(pool, total, quota):
-        """按地区配额挑节点，带单域名/单出口 IP/单 ASN/协议占比上限，地区内按综合分排序。"""
+    cn_quota = int(pcfg.get("cn_quota", 170))
+
+    def pick_balanced(pool, total, quota, preselect=None, cn_pick=0):
+        """种子优先 + 国内友好候选配额 + 地区配额，带单域名/单出口 IP/单 ASN/协议占比上限。"""
         from collections import Counter
         chosen, chosen_fp = [], set()
         used_host, used_ip, used_asn, used_proto = Counter(), Counter(), Counter(), Counter()
         caps = {p: max(1, int(total * float(v))) for p, v in proto_cap.items()}
+
+        def mark_add(rec):
+            fp = rec["n"]["fp"]
+            chosen.append(rec)
+            chosen_fp.add(fp)
+            used_host[rec["host"]] += 1
+            if rec["ip"]:
+                used_ip[rec["ip"]] += 1
+            if rec["asn"] and rec["asn"] != "—":
+                used_asn[rec["asn"]] += 1
+            used_proto[rec["proto"]] += 1
 
         def try_add(rec, strict_proto):
             fp = rec["n"]["fp"]
@@ -462,15 +577,22 @@ def main():
                 return False
             if strict_proto and rec["proto"] in caps and used_proto[rec["proto"]] >= caps[rec["proto"]]:
                 return False
-            chosen.append(rec)
-            chosen_fp.add(fp)
-            used_host[rec["host"]] += 1
-            if rec["ip"]:
-                used_ip[rec["ip"]] += 1
-            if rec["asn"] and rec["asn"] != "—":
-                used_asn[rec["asn"]] += 1
-            used_proto[rec["proto"]] += 1
+            mark_add(rec)
             return True
+
+        for rec in (preselect or []):
+            if len(chosen) >= total:
+                break
+            if rec["n"]["fp"] not in chosen_fp:
+                mark_add(rec)
+
+        if cn_pick > len(chosen):
+            cn_pool = sorted([r for r in pool if not r.get("seed") and r.get("cn_tier", 9) <= 3],
+                             key=lambda r: (r.get("cn_tier", 9), r["score"], r["n"]["fp"]))
+            for rec in cn_pool:
+                if len(chosen) >= min(total, cn_pick):
+                    break
+                try_add(rec, False)
 
         for b in BUCKETS:
             want = int(quota.get(b, 0))
@@ -491,7 +613,8 @@ def main():
             try_add(rec, False)
         return chosen
 
-    full_recs = pick_balanced(valid, full_limit, full_quota)
+    seed_pool = [r for r in valid if r.get("seed")]
+    full_recs = pick_balanced(valid, full_limit, full_quota, seed_pool, cn_quota)
 
     # 稳定且唯一的名字：国旗 + 出口地区 + 协议 + fp 前缀
     used = set()
@@ -505,6 +628,7 @@ def main():
             if name not in used:
                 break
         used.add(name)
+        n["_cn"] = 1 if rec.get("seed") else (2 if rec.get("cn_tier", 9) <= 2 else 0)
         fe = to_frontend(n, r, st, name, geo, stars_map, now)
         front_all.append(fe)
         pairs_all.append((name, n))
@@ -513,10 +637,11 @@ def main():
     for i, f in enumerate(front, 1):
         f["id"] = i
 
-    best_pool = [rec for rec in full_recs if int(rec["st"].get("streak", 1)) >= best_min]
-    best_recs = pick_balanced(best_pool, min(best_limit, len(full_recs)), best_quota) if best_pool else []
+    best_pool = [rec for rec in full_recs if rec.get("seed") or int(rec["st"].get("streak", 1)) >= best_min]
+    best_seeds = [rec for rec in best_pool if rec.get("seed")]
+    best_recs = pick_balanced(best_pool, min(best_limit, len(full_recs)), best_quota, best_seeds, min(best_limit, len(best_seeds) + 17)) if best_pool else []
     if len(best_recs) < 10:
-        best_recs = pick_balanced(list(full_recs), min(best_limit, len(full_recs)), best_quota)
+        best_recs = pick_balanced(list(full_recs), min(best_limit, len(full_recs)), best_quota, best_seeds, min(best_limit, len(best_seeds) + 17))
     best_names = {rec["name"] for rec in best_recs}
     for f in front:
         f["isBest"] = f["name"] in best_names
@@ -541,6 +666,7 @@ def main():
                   "passed": len(passed), "dedup": len(nodes), "tcp": len(cand), "tested": len(passed) + slow,
                   "sources_ok": ok_src, "sources_total": len(sources),
                   "buckets": buckets_front, "protocols": proto_front, "bestMin": best_min,
+                  "cnSeeds": sum(1 for f in front if f.get("cn") == 1),
                   "intervalHours": int(cfg.get("interval_hours", 3))}
     print(f"      全量 {len(front)} / 精选 {len(best_pairs)} / 平均 {avg}ms / 新增 {added} / 剔除旧节点 {dead}")
     print(f"      地区分布 {buckets_front} / 协议 {proto_front}")

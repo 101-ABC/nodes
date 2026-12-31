@@ -2,8 +2,8 @@ name: sync-nodes
 
 on:
   schedule:
-    - cron: "0 */3 * * *"      # 每 3 小时一次（UTC）
-  workflow_dispatch: {}         # 也可在 Actions 页面手动点一次
+    - cron: "0 */3 * * *"      # 每 3 小时一次（UTC），北京时间每 3 小时的第 0 分钟
+  workflow_dispatch: {}        # 也可在 Actions 页面手动点一次
 
 permissions:
   contents: write
@@ -15,7 +15,7 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 35
 
     steps:
       - name: 检出仓库
@@ -26,8 +26,23 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: 采集（抓取 → 解析 → 测活 → 生成）
+      - name: 下载测活内核（sing-box / mihomo）
+        run: python collector/fetch_cores.py --dir "$RUNNER_TEMP/bin" --os linux
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: 采集（抓取 → 解析去重 → TCP 预筛 → 真连测活 → 生成订阅）
         run: python collector/main.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SING_BOX_BIN: ${{ runner.temp }}/bin/sing-box
+          MIHOMO_BIN: ${{ runner.temp }}/bin/mihomo
+
+      - name: 校验订阅配置
+        run: python collector/validate.py
+        env:
+          SING_BOX_BIN: ${{ runner.temp }}/bin/sing-box
+          MIHOMO_BIN: ${{ runner.temp }}/bin/mihomo
 
       - name: 提交产物
         run: |
@@ -43,4 +58,4 @@ jobs:
 
       - name: 摘要
         if: always()
-        run: python collector/report.py >> "$GITHUB_STEP_SUMMARY" || true
+        run: python collector/report.py

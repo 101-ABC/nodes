@@ -21,10 +21,10 @@
     "🇷🇴 罗马尼亚 vless 0230",
     "🇷🇺 俄罗斯 vless 0933",
     "🇩🇪 德国 vless 24c8",
+    "🇫🇮 芬兰 vless 17a8",
     "🇵🇱 波兰 vless 2c6c",
     "🇳🇱 荷兰 vless 3a88",
     "🇩🇪 德国 vless 7b81",
-    "🇫🇮 芬兰 vless 17a8",
     "🇸🇪 瑞典 vless 198d",
     "direct"
    ]
@@ -38,10 +38,10 @@
     "🇷🇴 罗马尼亚 vless 0230",
     "🇷🇺 俄罗斯 vless 0933",
     "🇩🇪 德国 vless 24c8",
+    "🇫🇮 芬兰 vless 17a8",
     "🇵🇱 波兰 vless 2c6c",
     "🇳🇱 荷兰 vless 3a88",
     "🇩🇪 德国 vless 7b81",
-    "🇫🇮 芬兰 vless 17a8",
     "🇸🇪 瑞典 vless 198d"
    ],
    "url": "http://www.gstatic.com/generate_204",
@@ -150,6 +150,29 @@
   },
   {
    "type": "vless",
+   "tag": "🇫🇮 芬兰 vless 17a8",
+   "server": "95.129.236.176",
+   "server_port": 443,
+   "uuid": "00000000-0000-0001-0000-000000000000",
+   "tls": {
+    "enabled": true,
+    "server_name": "cdn.playremote.stream",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/session-ws",
+    "headers": {
+     "Host": "cdn.playremote.stream"
+    }
+   }
+  },
+  {
+   "type": "vless",
    "tag": "🇵🇱 波兰 vless 2c6c",
    "server": "cdn.playremote.stream",
    "server_port": 443,
@@ -215,29 +238,6 @@
      "enabled": true,
      "public_key": "dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA",
      "short_id": "d9a2600fdecd7be2"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "🇫🇮 芬兰 vless 17a8",
-   "server": "95.129.236.176",
-   "server_port": 443,
-   "uuid": "00000000-0000-0001-0000-000000000000",
-   "tls": {
-    "enabled": true,
-    "server_name": "cdn.playremote.stream",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   },
-   "transport": {
-    "type": "ws",
-    "path": "/session-ws",
-    "headers": {
-     "Host": "cdn.playremote.stream"
     }
    }
   },

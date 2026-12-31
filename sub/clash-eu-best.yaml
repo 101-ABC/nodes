@@ -71,6 +71,21 @@ proxies:
       path: "/pilot-ws"
       headers:
         Host: "cascade-va304.axolab.org"
+  - name: "🇫🇮 芬兰 vless 17a8"
+    type: vless
+    server: "95.129.236.176"
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    udp: true
+    tls: true
+    servername: "cdn.playremote.stream"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: "/session-ws"
+      headers:
+        Host: "cdn.playremote.stream"
   - name: "🇵🇱 波兰 vless 2c6c"
     type: vless
     server: "cdn.playremote.stream"
@@ -114,21 +129,6 @@ proxies:
       short-id: "d9a2600fdecd7be2"
     skip-cert-verify: false
     flow: xtls-rprx-vision
-  - name: "🇫🇮 芬兰 vless 17a8"
-    type: vless
-    server: "95.129.236.176"
-    port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
-    udp: true
-    tls: true
-    servername: "cdn.playremote.stream"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/session-ws"
-      headers:
-        Host: "cdn.playremote.stream"
   - name: "🇸🇪 瑞典 vless 198d"
     type: vless
     server: "143.246.195.157"
@@ -156,10 +156,10 @@ proxy-groups:
       - "🇷🇴 罗马尼亚 vless 0230"
       - "🇷🇺 俄罗斯 vless 0933"
       - "🇩🇪 德国 vless 24c8"
+      - "🇫🇮 芬兰 vless 17a8"
       - "🇵🇱 波兰 vless 2c6c"
       - "🇳🇱 荷兰 vless 3a88"
       - "🇩🇪 德国 vless 7b81"
-      - "🇫🇮 芬兰 vless 17a8"
       - "🇸🇪 瑞典 vless 198d"
   - name: "故障转移"
     type: fallback
@@ -171,10 +171,10 @@ proxy-groups:
       - "🇷🇴 罗马尼亚 vless 0230"
       - "🇷🇺 俄罗斯 vless 0933"
       - "🇩🇪 德国 vless 24c8"
+      - "🇫🇮 芬兰 vless 17a8"
       - "🇵🇱 波兰 vless 2c6c"
       - "🇳🇱 荷兰 vless 3a88"
       - "🇩🇪 德国 vless 7b81"
-      - "🇫🇮 芬兰 vless 17a8"
       - "🇸🇪 瑞典 vless 198d"
   - name: "手动选择"
     type: select
@@ -186,10 +186,10 @@ proxy-groups:
       - "🇷🇴 罗马尼亚 vless 0230"
       - "🇷🇺 俄罗斯 vless 0933"
       - "🇩🇪 德国 vless 24c8"
+      - "🇫🇮 芬兰 vless 17a8"
       - "🇵🇱 波兰 vless 2c6c"
       - "🇳🇱 荷兰 vless 3a88"
       - "🇩🇪 德国 vless 7b81"
-      - "🇫🇮 芬兰 vless 17a8"
       - "🇸🇪 瑞典 vless 198d"
 
 rules:

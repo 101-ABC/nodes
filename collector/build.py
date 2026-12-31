@@ -128,7 +128,7 @@ def write_singbox(path: Path, items):
         path.write_text(json.dumps({"outbounds": [{"type": "direct", "tag": "direct"}]}, ensure_ascii=False, indent=1),
                         encoding="utf-8")
         return
-    auto = names[:14]
+    auto = names
     outbounds = [
         {"type": "selector", "tag": "节点选择", "outbounds": ["自动选择"] + names + ["direct"]},
         {"type": "urltest", "tag": "自动选择", "outbounds": auto,
@@ -271,7 +271,7 @@ def write_clash(path: Path, items, test_url: str = CLASH_TEST_URL):
     if not names:
         path.write_text("# 本轮没有真连通过的节点\n", encoding="utf-8")
         return
-    top = names[:14]
+    top = names
     join_top = "\n".join(f"      - {_q(x)}" for x in top)
     join_all = "\n".join(f"      - {_q(x)}" for x in names)
     head = [

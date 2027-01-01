@@ -42,20 +42,21 @@ proxies:
       short-id: "0b51ddf12911312d"
     skip-cert-verify: false
     flow: xtls-rprx-vision
-  - name: "🇷🇴 罗马尼亚 vless 0230"
+  - name: "🇫🇮 芬兰 vless 17a8"
     type: vless
-    server: "81.180.93.162"
-    port: 858
-    uuid: "fd2d497a-8aa5-4786-a0ef-5ac778d249f3"
+    server: "95.129.236.176"
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
     udp: true
     tls: true
-    servername: "mobile.telekom.ro"
+    servername: "cdn.playremote.stream"
     client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "pkXw-bIo_cCG58wzJX_U2IDxnLnrevJk3Zdo4ft2eTE"
-      short-id: "b25fad35f7a026d8"
     skip-cert-verify: false
-    flow: xtls-rprx-vision
+    network: ws
+    ws-opts:
+      path: "/session-ws"
+      headers:
+        Host: "cdn.playremote.stream"
   - name: "🇸🇪 瑞典 vless 198d"
     type: vless
     server: "143.246.195.157"
@@ -113,21 +114,6 @@ proxies:
       short-id: "d9a2600fdecd7be2"
     skip-cert-verify: false
     flow: xtls-rprx-vision
-  - name: "🇫🇮 芬兰 vless 17a8"
-    type: vless
-    server: "95.129.236.176"
-    port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
-    udp: true
-    tls: true
-    servername: "cdn.playremote.stream"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/session-ws"
-      headers:
-        Host: "cdn.playremote.stream"
   - name: "🇩🇪 德国 vless 24c8"
     type: vless
     server: "94.103.90.148"
@@ -143,21 +129,202 @@ proxies:
       path: "/pilot-ws"
       headers:
         Host: "cascade-va304.axolab.org"
-  - name: "🇩🇪 德国 vless 3aff"
+  - name: "🇷🇴 罗马尼亚 vless 0230"
     type: vless
-    server: "188.114.99.137"
-    port: 2083
-    uuid: "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f"
+    server: "81.180.93.162"
+    port: 858
+    uuid: "fd2d497a-8aa5-4786-a0ef-5ac778d249f3"
     udp: true
     tls: true
-    servername: "site.check-looks.space"
+    servername: "mobile.telekom.ro"
     client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "pkXw-bIo_cCG58wzJX_U2IDxnLnrevJk3Zdo4ft2eTE"
+      short-id: "b25fad35f7a026d8"
     skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "site.check-looks.space"
+    flow: xtls-rprx-vision
+  - name: "🇳🇱 荷兰 vless 13b0"
+    type: vless
+    server: "51.158.203.6"
+    port: 9149
+    uuid: "859b7d71-a9fc-4234-8e03-42eb876a170a"
+    udp: true
+    tls: true
+    servername: "estwl.nl"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM"
+      short-id: "8c01e365"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇩🇪 德国 vless 0b74"
+    type: vless
+    server: "158.173.197.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇩🇪 德国 vless c43d"
+    type: vless
+    server: "212.60.154.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇩🇪 德国 vless 9098"
+    type: vless
+    server: "212.60.154.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇩🇪 德国 vless ec82"
+    type: vless
+    server: "158.173.199.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇫🇷 法国 vless cde0"
+    type: vless
+    server: "62.210.91.10"
+    port: 23576
+    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
+    udp: true
+    tls: true
+    servername: "fuck.rkn"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+      short-id: "01"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇩🇪 德国 vless 344f"
+    type: vless
+    server: "158.173.198.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇳🇱 荷兰 vless e74f"
+    type: vless
+    server: "37.1.205.252"
+    port: 443
+    uuid: "7e78dd2f-80df-4454-9d3e-5818da31d9ad"
+    udp: true
+    tls: true
+    servername: "www.ubuntu.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "MgWLj5vkaCJYdmKXeI-tIO0zHNnsNkfT2vrS7yDdxms"
+      short-id: "a21bbb7f47b9b7e6"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇩🇪 德国 vless dbed"
+    type: vless
+    server: "186.241.190.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇩🇪 德国 vless 25ed"
+    type: vless
+    server: "158.173.197.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇫🇷 法国 vless 2333"
+    type: vless
+    server: "51.159.222.34"
+    port: 8620
+    uuid: "859b7d71-a9fc-4234-8e03-42eb876a170a"
+    udp: true
+    tls: true
+    servername: "nongm.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM"
+      short-id: "8c01e365"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇩🇪 德国 vless 7b8a"
+    type: vless
+    server: "186.241.190.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇩🇪 德国 vless 7a94"
+    type: vless
+    server: "195.252.179.56"
+    port: 443
+    uuid: "2af1d1f7-aabf-0004-9827-2a5d263bd59e"
+    udp: true
+    tls: true
+    servername: "key-master-saver.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY"
+      short-id: "1c3e8241a8743df9"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
 
 proxy-groups:
   - name: "自动选择"
@@ -169,14 +336,26 @@ proxy-groups:
       - "🇫🇷 法国 ss 8bb4"
       - "🇵🇱 波兰 vless c805"
       - "🇷🇺 俄罗斯 vless 0933"
-      - "🇷🇴 罗马尼亚 vless 0230"
+      - "🇫🇮 芬兰 vless 17a8"
       - "🇸🇪 瑞典 vless 198d"
       - "🇵🇱 波兰 vless 2c6c"
       - "🇳🇱 荷兰 vless 3a88"
       - "🇩🇪 德国 vless 7b81"
-      - "🇫🇮 芬兰 vless 17a8"
       - "🇩🇪 德国 vless 24c8"
-      - "🇩🇪 德国 vless 3aff"
+      - "🇷🇴 罗马尼亚 vless 0230"
+      - "🇳🇱 荷兰 vless 13b0"
+      - "🇩🇪 德国 vless 0b74"
+      - "🇩🇪 德国 vless c43d"
+      - "🇩🇪 德国 vless 9098"
+      - "🇩🇪 德国 vless ec82"
+      - "🇫🇷 法国 vless cde0"
+      - "🇩🇪 德国 vless 344f"
+      - "🇳🇱 荷兰 vless e74f"
+      - "🇩🇪 德国 vless dbed"
+      - "🇩🇪 德国 vless 25ed"
+      - "🇫🇷 法国 vless 2333"
+      - "🇩🇪 德国 vless 7b8a"
+      - "🇩🇪 德国 vless 7a94"
   - name: "故障转移"
     type: fallback
     url: "http://www.gstatic.com/generate_204"
@@ -185,14 +364,26 @@ proxy-groups:
       - "🇫🇷 法国 ss 8bb4"
       - "🇵🇱 波兰 vless c805"
       - "🇷🇺 俄罗斯 vless 0933"
-      - "🇷🇴 罗马尼亚 vless 0230"
+      - "🇫🇮 芬兰 vless 17a8"
       - "🇸🇪 瑞典 vless 198d"
       - "🇵🇱 波兰 vless 2c6c"
       - "🇳🇱 荷兰 vless 3a88"
       - "🇩🇪 德国 vless 7b81"
-      - "🇫🇮 芬兰 vless 17a8"
       - "🇩🇪 德国 vless 24c8"
-      - "🇩🇪 德国 vless 3aff"
+      - "🇷🇴 罗马尼亚 vless 0230"
+      - "🇳🇱 荷兰 vless 13b0"
+      - "🇩🇪 德国 vless 0b74"
+      - "🇩🇪 德国 vless c43d"
+      - "🇩🇪 德国 vless 9098"
+      - "🇩🇪 德国 vless ec82"
+      - "🇫🇷 法国 vless cde0"
+      - "🇩🇪 德国 vless 344f"
+      - "🇳🇱 荷兰 vless e74f"
+      - "🇩🇪 德国 vless dbed"
+      - "🇩🇪 德国 vless 25ed"
+      - "🇫🇷 法国 vless 2333"
+      - "🇩🇪 德国 vless 7b8a"
+      - "🇩🇪 德国 vless 7a94"
   - name: "手动选择"
     type: select
     proxies:
@@ -201,14 +392,26 @@ proxy-groups:
       - "🇫🇷 法国 ss 8bb4"
       - "🇵🇱 波兰 vless c805"
       - "🇷🇺 俄罗斯 vless 0933"
-      - "🇷🇴 罗马尼亚 vless 0230"
+      - "🇫🇮 芬兰 vless 17a8"
       - "🇸🇪 瑞典 vless 198d"
       - "🇵🇱 波兰 vless 2c6c"
       - "🇳🇱 荷兰 vless 3a88"
       - "🇩🇪 德国 vless 7b81"
-      - "🇫🇮 芬兰 vless 17a8"
       - "🇩🇪 德国 vless 24c8"
-      - "🇩🇪 德国 vless 3aff"
+      - "🇷🇴 罗马尼亚 vless 0230"
+      - "🇳🇱 荷兰 vless 13b0"
+      - "🇩🇪 德国 vless 0b74"
+      - "🇩🇪 德国 vless c43d"
+      - "🇩🇪 德国 vless 9098"
+      - "🇩🇪 德国 vless ec82"
+      - "🇫🇷 法国 vless cde0"
+      - "🇩🇪 德国 vless 344f"
+      - "🇳🇱 荷兰 vless e74f"
+      - "🇩🇪 德国 vless dbed"
+      - "🇩🇪 德国 vless 25ed"
+      - "🇫🇷 法国 vless 2333"
+      - "🇩🇪 德国 vless 7b8a"
+      - "🇩🇪 德国 vless 7a94"
 
 rules:
   - GEOIP,CN,DIRECT

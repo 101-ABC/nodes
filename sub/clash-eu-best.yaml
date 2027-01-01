@@ -42,20 +42,21 @@ proxies:
       short-id: "0b51ddf12911312d"
     skip-cert-verify: false
     flow: xtls-rprx-vision
-  - name: "🇷🇴 罗马尼亚 vless 0230"
+  - name: "🇫🇮 芬兰 vless 17a8"
     type: vless
-    server: "81.180.93.162"
-    port: 858
-    uuid: "fd2d497a-8aa5-4786-a0ef-5ac778d249f3"
+    server: "95.129.236.176"
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
     udp: true
     tls: true
-    servername: "mobile.telekom.ro"
+    servername: "cdn.playremote.stream"
     client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "pkXw-bIo_cCG58wzJX_U2IDxnLnrevJk3Zdo4ft2eTE"
-      short-id: "b25fad35f7a026d8"
     skip-cert-verify: false
-    flow: xtls-rprx-vision
+    network: ws
+    ws-opts:
+      path: "/session-ws"
+      headers:
+        Host: "cdn.playremote.stream"
   - name: "🇸🇪 瑞典 vless 198d"
     type: vless
     server: "143.246.195.157"
@@ -113,21 +114,6 @@ proxies:
       short-id: "d9a2600fdecd7be2"
     skip-cert-verify: false
     flow: xtls-rprx-vision
-  - name: "🇫🇮 芬兰 vless 17a8"
-    type: vless
-    server: "95.129.236.176"
-    port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
-    udp: true
-    tls: true
-    servername: "cdn.playremote.stream"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/session-ws"
-      headers:
-        Host: "cdn.playremote.stream"
   - name: "🇩🇪 德国 vless 24c8"
     type: vless
     server: "94.103.90.148"
@@ -143,21 +129,20 @@ proxies:
       path: "/pilot-ws"
       headers:
         Host: "cascade-va304.axolab.org"
-  - name: "🇩🇪 德国 vless 3aff"
+  - name: "🇷🇴 罗马尼亚 vless 0230"
     type: vless
-    server: "188.114.99.137"
-    port: 2083
-    uuid: "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f"
+    server: "81.180.93.162"
+    port: 858
+    uuid: "fd2d497a-8aa5-4786-a0ef-5ac778d249f3"
     udp: true
     tls: true
-    servername: "site.check-looks.space"
+    servername: "mobile.telekom.ro"
     client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "pkXw-bIo_cCG58wzJX_U2IDxnLnrevJk3Zdo4ft2eTE"
+      short-id: "b25fad35f7a026d8"
     skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "site.check-looks.space"
+    flow: xtls-rprx-vision
 
 proxy-groups:
   - name: "自动选择"
@@ -169,14 +154,13 @@ proxy-groups:
       - "🇫🇷 法国 ss 8bb4"
       - "🇵🇱 波兰 vless c805"
       - "🇷🇺 俄罗斯 vless 0933"
-      - "🇷🇴 罗马尼亚 vless 0230"
+      - "🇫🇮 芬兰 vless 17a8"
       - "🇸🇪 瑞典 vless 198d"
       - "🇵🇱 波兰 vless 2c6c"
       - "🇳🇱 荷兰 vless 3a88"
       - "🇩🇪 德国 vless 7b81"
-      - "🇫🇮 芬兰 vless 17a8"
       - "🇩🇪 德国 vless 24c8"
-      - "🇩🇪 德国 vless 3aff"
+      - "🇷🇴 罗马尼亚 vless 0230"
   - name: "故障转移"
     type: fallback
     url: "http://www.gstatic.com/generate_204"
@@ -185,14 +169,13 @@ proxy-groups:
       - "🇫🇷 法国 ss 8bb4"
       - "🇵🇱 波兰 vless c805"
       - "🇷🇺 俄罗斯 vless 0933"
-      - "🇷🇴 罗马尼亚 vless 0230"
+      - "🇫🇮 芬兰 vless 17a8"
       - "🇸🇪 瑞典 vless 198d"
       - "🇵🇱 波兰 vless 2c6c"
       - "🇳🇱 荷兰 vless 3a88"
       - "🇩🇪 德国 vless 7b81"
-      - "🇫🇮 芬兰 vless 17a8"
       - "🇩🇪 德国 vless 24c8"
-      - "🇩🇪 德国 vless 3aff"
+      - "🇷🇴 罗马尼亚 vless 0230"
   - name: "手动选择"
     type: select
     proxies:
@@ -201,14 +184,13 @@ proxy-groups:
       - "🇫🇷 法国 ss 8bb4"
       - "🇵🇱 波兰 vless c805"
       - "🇷🇺 俄罗斯 vless 0933"
-      - "🇷🇴 罗马尼亚 vless 0230"
+      - "🇫🇮 芬兰 vless 17a8"
       - "🇸🇪 瑞典 vless 198d"
       - "🇵🇱 波兰 vless 2c6c"
       - "🇳🇱 荷兰 vless 3a88"
       - "🇩🇪 德国 vless 7b81"
-      - "🇫🇮 芬兰 vless 17a8"
       - "🇩🇪 德国 vless 24c8"
-      - "🇩🇪 德国 vless 3aff"
+      - "🇷🇴 罗马尼亚 vless 0230"
 
 rules:
   - GEOIP,CN,DIRECT

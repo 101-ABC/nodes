@@ -7,24 +7,6 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "🇺🇸 美国 vless 7ca3"
-    type: vless
-    server: "172.235.58.87"
-    port: 443
-    uuid: "6df7893d-5ea1-4f88-80ef-d95c7e19f319"
-    udp: true
-    tls: true
-    servername: "itunes.apple.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "sFwTyRmivLEnFqKEqqmyP_tYCvPF86g1NEjTiVZFyQg"
-      short-id: "d9624900"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "itunes.apple.com"
   - name: "🇺🇸 美国 vmess b479"
     type: vmess
     server: "173.232.201.35"
@@ -48,6 +30,24 @@ proxies:
     reality-opts:
       public-key: "eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU"
       short-id: "0c2ca327"
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "🇺🇸 美国 vless 7ca3"
+    type: vless
+    server: "172.235.58.87"
+    port: 443
+    uuid: "6df7893d-5ea1-4f88-80ef-d95c7e19f319"
+    udp: true
+    tls: true
+    servername: "itunes.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "sFwTyRmivLEnFqKEqqmyP_tYCvPF86g1NEjTiVZFyQg"
+      short-id: "d9624900"
     skip-cert-verify: false
     network: ws
     ws-opts:
@@ -99,6 +99,20 @@ proxies:
       path: "/u7HtaBd"
       headers:
         Host: "shazam.wbciran.com"
+  - name: "🇨🇦 加拿大 vless f87a"
+    type: vless
+    server: "79.141.167.137"
+    port: 443
+    uuid: "f04d31ee-b6f8-41e3-9465-d91d5713f68d"
+    udp: true
+    tls: true
+    servername: "www.ubuntu.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "IB0cimaWIrzQla0Lz2jPyQQkoSx7d99kU5TxMroOqVg"
+      short-id: "52b943d92ae0740f"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
 
 proxy-groups:
   - name: "自动选择"
@@ -107,34 +121,37 @@ proxy-groups:
     interval: 300
     tolerance: 60
     proxies:
-      - "🇺🇸 美国 vless 7ca3"
       - "🇺🇸 美国 vmess b479"
       - "🇺🇸 美国 vless 965e"
+      - "🇺🇸 美国 vless 7ca3"
       - "🇺🇸 美国 vless 191a"
       - "🇺🇸 美国 vless 23a3"
       - "🇺🇸 美国 vless a8d8"
+      - "🇨🇦 加拿大 vless f87a"
   - name: "故障转移"
     type: fallback
     url: "http://www.gstatic.com/generate_204"
     interval: 300
     proxies:
-      - "🇺🇸 美国 vless 7ca3"
       - "🇺🇸 美国 vmess b479"
       - "🇺🇸 美国 vless 965e"
+      - "🇺🇸 美国 vless 7ca3"
       - "🇺🇸 美国 vless 191a"
       - "🇺🇸 美国 vless 23a3"
       - "🇺🇸 美国 vless a8d8"
+      - "🇨🇦 加拿大 vless f87a"
   - name: "手动选择"
     type: select
     proxies:
       - "自动选择"
       - "故障转移"
-      - "🇺🇸 美国 vless 7ca3"
       - "🇺🇸 美国 vmess b479"
       - "🇺🇸 美国 vless 965e"
+      - "🇺🇸 美国 vless 7ca3"
       - "🇺🇸 美国 vless 191a"
       - "🇺🇸 美国 vless 23a3"
       - "🇺🇸 美国 vless a8d8"
+      - "🇨🇦 加拿大 vless f87a"
 
 rules:
   - GEOIP,CN,DIRECT

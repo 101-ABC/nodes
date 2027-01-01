@@ -16,9 +16,9 @@
    "tag": "节点选择",
    "outbounds": [
     "自动选择",
+    "🇺🇸 美国 vmess b479",
     "🇺🇸 美国 vless 7ca3",
     "🇺🇸 美国 vless 965e",
-    "🇺🇸 美国 vmess b479",
     "🇺🇸 美国 vless 191a",
     "🇺🇸 美国 vless 23a3",
     "🇺🇸 美国 vless a8d8",
@@ -29,9 +29,9 @@
    "type": "urltest",
    "tag": "自动选择",
    "outbounds": [
+    "🇺🇸 美国 vmess b479",
     "🇺🇸 美国 vless 7ca3",
     "🇺🇸 美国 vless 965e",
-    "🇺🇸 美国 vmess b479",
     "🇺🇸 美国 vless 191a",
     "🇺🇸 美国 vless 23a3",
     "🇺🇸 美国 vless a8d8"
@@ -39,6 +39,24 @@
    "url": "http://www.gstatic.com/generate_204",
    "interval": "5m",
    "tolerance": 60
+  },
+  {
+   "type": "vmess",
+   "tag": "🇺🇸 美国 vmess b479",
+   "server": "173.232.201.35",
+   "server_port": 1270,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "security": "auto",
+   "alter_id": 0,
+   "tls": {
+    "enabled": true,
+    "server_name": "xmfhlpy.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   }
   },
   {
    "type": "vless",
@@ -93,24 +111,6 @@
     "path": "/ws",
     "headers": {
      "Host": "itunes.apple.com"
-    }
-   }
-  },
-  {
-   "type": "vmess",
-   "tag": "🇺🇸 美国 vmess b479",
-   "server": "173.232.201.35",
-   "server_port": 1270,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "security": "auto",
-   "alter_id": 0,
-   "tls": {
-    "enabled": true,
-    "server_name": "xmfhlpy.com",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
     }
    }
   },

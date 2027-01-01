@@ -7,6 +7,17 @@ log-level: warning
 ipv6: false
 
 proxies:
+  - name: "🇺🇸 美国 vmess b479"
+    type: vmess
+    server: "173.232.201.35"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
   - name: "🇺🇸 美国 vless 7ca3"
     type: vless
     server: "172.235.58.87"
@@ -43,17 +54,6 @@ proxies:
       path: "/ws"
       headers:
         Host: "itunes.apple.com"
-  - name: "🇺🇸 美国 vmess b479"
-    type: vmess
-    server: "173.232.201.35"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
   - name: "🇺🇸 美国 vless 191a"
     type: vless
     server: "89.127.218.61"
@@ -107,9 +107,9 @@ proxy-groups:
     interval: 300
     tolerance: 60
     proxies:
+      - "🇺🇸 美国 vmess b479"
       - "🇺🇸 美国 vless 7ca3"
       - "🇺🇸 美国 vless 965e"
-      - "🇺🇸 美国 vmess b479"
       - "🇺🇸 美国 vless 191a"
       - "🇺🇸 美国 vless 23a3"
       - "🇺🇸 美国 vless a8d8"
@@ -118,9 +118,9 @@ proxy-groups:
     url: "http://www.gstatic.com/generate_204"
     interval: 300
     proxies:
+      - "🇺🇸 美国 vmess b479"
       - "🇺🇸 美国 vless 7ca3"
       - "🇺🇸 美国 vless 965e"
-      - "🇺🇸 美国 vmess b479"
       - "🇺🇸 美国 vless 191a"
       - "🇺🇸 美国 vless 23a3"
       - "🇺🇸 美国 vless a8d8"
@@ -129,9 +129,9 @@ proxy-groups:
     proxies:
       - "自动选择"
       - "故障转移"
+      - "🇺🇸 美国 vmess b479"
       - "🇺🇸 美国 vless 7ca3"
       - "🇺🇸 美国 vless 965e"
-      - "🇺🇸 美国 vmess b479"
       - "🇺🇸 美国 vless 191a"
       - "🇺🇸 美国 vless 23a3"
       - "🇺🇸 美国 vless a8d8"

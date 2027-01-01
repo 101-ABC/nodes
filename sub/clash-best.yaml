@@ -7,17 +7,6 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "🇺🇸 美国 vmess b479"
-    type: vmess
-    server: "173.232.201.35"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
   - name: "🇺🇸 美国 vless 7ca3"
     type: vless
     server: "172.235.58.87"
@@ -36,6 +25,17 @@ proxies:
       path: "/ws"
       headers:
         Host: "itunes.apple.com"
+  - name: "🇺🇸 美国 vmess b479"
+    type: vmess
+    server: "173.232.201.35"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
   - name: "🇺🇸 美国 vless 965e"
     type: vless
     server: "172.235.50.209"
@@ -103,36 +103,6 @@ proxies:
       short-id: "b25fad35f7a026d8"
     skip-cert-verify: false
     flow: xtls-rprx-vision
-  - name: "🇩🇪 德国 vless 24c8"
-    type: vless
-    server: "94.103.90.148"
-    port: 8111
-    uuid: "368f7f2a-6d52-44ad-88a4-da5a8f6c29f7"
-    udp: true
-    tls: true
-    servername: "cascade-va304.axolab.org"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/pilot-ws"
-      headers:
-        Host: "cascade-va304.axolab.org"
-  - name: "🇩🇪 德国 vless 3aff"
-    type: vless
-    server: "188.114.99.137"
-    port: 2083
-    uuid: "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f"
-    udp: true
-    tls: true
-    servername: "site.check-looks.space"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "site.check-looks.space"
   - name: "🇸🇪 瑞典 vless 198d"
     type: vless
     server: "143.246.195.157"
@@ -250,6 +220,57 @@ proxies:
       path: "/session-ws"
       headers:
         Host: "cdn.playremote.stream"
+  - name: "🇩🇪 德国 vless 24c8"
+    type: vless
+    server: "94.103.90.148"
+    port: 8111
+    uuid: "368f7f2a-6d52-44ad-88a4-da5a8f6c29f7"
+    udp: true
+    tls: true
+    servername: "cascade-va304.axolab.org"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: "/pilot-ws"
+      headers:
+        Host: "cascade-va304.axolab.org"
+  - name: "🇩🇪 德国 vless 3aff"
+    type: vless
+    server: "188.114.99.137"
+    port: 2083
+    uuid: "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f"
+    udp: true
+    tls: true
+    servername: "site.check-looks.space"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "site.check-looks.space"
+  - name: "🇸🇬 新加坡 ss 1801"
+    type: ss
+    server: "91.124.168.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇸🇬 新加坡 ss 28a7"
+    type: ss
+    server: "15.235.212.184"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇸🇬 新加坡 ss acf4"
+    type: ss
+    server: "128.1.186.132"
+    port: 8080
+    cipher: "rc4-md5"
+    password: "14fFPrbezE3HDZzsMOr6"
+    udp: true
 
 proxy-groups:
   - name: "自动选择"
@@ -258,15 +279,13 @@ proxy-groups:
     interval: 300
     tolerance: 60
     proxies:
-      - "🇺🇸 美国 vmess b479"
       - "🇺🇸 美国 vless 7ca3"
+      - "🇺🇸 美国 vmess b479"
       - "🇺🇸 美国 vless 965e"
       - "🇫🇷 法国 ss 8bb4"
       - "🇵🇱 波兰 vless c805"
       - "🇷🇺 俄罗斯 vless 0933"
       - "🇷🇴 罗马尼亚 vless 0230"
-      - "🇩🇪 德国 vless 24c8"
-      - "🇩🇪 德国 vless 3aff"
       - "🇸🇪 瑞典 vless 198d"
       - "🇺🇸 美国 vless 191a"
       - "🇺🇸 美国 vless 23a3"
@@ -275,20 +294,23 @@ proxy-groups:
       - "🇩🇪 德国 vless 7b81"
       - "🇺🇸 美国 vless a8d8"
       - "🇫🇮 芬兰 vless 17a8"
+      - "🇩🇪 德国 vless 24c8"
+      - "🇩🇪 德国 vless 3aff"
+      - "🇸🇬 新加坡 ss 1801"
+      - "🇸🇬 新加坡 ss 28a7"
+      - "🇸🇬 新加坡 ss acf4"
   - name: "故障转移"
     type: fallback
     url: "http://www.gstatic.com/generate_204"
     interval: 300
     proxies:
-      - "🇺🇸 美国 vmess b479"
       - "🇺🇸 美国 vless 7ca3"
+      - "🇺🇸 美国 vmess b479"
       - "🇺🇸 美国 vless 965e"
       - "🇫🇷 法国 ss 8bb4"
       - "🇵🇱 波兰 vless c805"
       - "🇷🇺 俄罗斯 vless 0933"
       - "🇷🇴 罗马尼亚 vless 0230"
-      - "🇩🇪 德国 vless 24c8"
-      - "🇩🇪 德国 vless 3aff"
       - "🇸🇪 瑞典 vless 198d"
       - "🇺🇸 美国 vless 191a"
       - "🇺🇸 美国 vless 23a3"
@@ -297,20 +319,23 @@ proxy-groups:
       - "🇩🇪 德国 vless 7b81"
       - "🇺🇸 美国 vless a8d8"
       - "🇫🇮 芬兰 vless 17a8"
+      - "🇩🇪 德国 vless 24c8"
+      - "🇩🇪 德国 vless 3aff"
+      - "🇸🇬 新加坡 ss 1801"
+      - "🇸🇬 新加坡 ss 28a7"
+      - "🇸🇬 新加坡 ss acf4"
   - name: "手动选择"
     type: select
     proxies:
       - "自动选择"
       - "故障转移"
-      - "🇺🇸 美国 vmess b479"
       - "🇺🇸 美国 vless 7ca3"
+      - "🇺🇸 美国 vmess b479"
       - "🇺🇸 美国 vless 965e"
       - "🇫🇷 法国 ss 8bb4"
       - "🇵🇱 波兰 vless c805"
       - "🇷🇺 俄罗斯 vless 0933"
       - "🇷🇴 罗马尼亚 vless 0230"
-      - "🇩🇪 德国 vless 24c8"
-      - "🇩🇪 德国 vless 3aff"
       - "🇸🇪 瑞典 vless 198d"
       - "🇺🇸 美国 vless 191a"
       - "🇺🇸 美国 vless 23a3"
@@ -319,6 +344,11 @@ proxy-groups:
       - "🇩🇪 德国 vless 7b81"
       - "🇺🇸 美国 vless a8d8"
       - "🇫🇮 芬兰 vless 17a8"
+      - "🇩🇪 德国 vless 24c8"
+      - "🇩🇪 德国 vless 3aff"
+      - "🇸🇬 新加坡 ss 1801"
+      - "🇸🇬 新加坡 ss 28a7"
+      - "🇸🇬 新加坡 ss acf4"
 
 rules:
   - GEOIP,CN,DIRECT

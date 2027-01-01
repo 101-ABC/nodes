@@ -1,8 +1,69 @@
 {
+ "log": {
+  "level": "warn"
+ },
+ "inbounds": [
+  {
+   "type": "mixed",
+   "tag": "mixed-in",
+   "listen": "127.0.0.1",
+   "listen_port": 2080
+  }
+ ],
  "outbounds": [
+  {
+   "type": "selector",
+   "tag": "节点选择",
+   "outbounds": [
+    "自动选择",
+    "🇸🇬 新加坡 ss 1801",
+    "🇸🇬 新加坡 ss 28a7",
+    "🇸🇬 新加坡 ss acf4",
+    "direct"
+   ]
+  },
+  {
+   "type": "urltest",
+   "tag": "自动选择",
+   "outbounds": [
+    "🇸🇬 新加坡 ss 1801",
+    "🇸🇬 新加坡 ss 28a7",
+    "🇸🇬 新加坡 ss acf4"
+   ],
+   "url": "http://www.gstatic.com/generate_204",
+   "interval": "5m",
+   "tolerance": 60
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "🇸🇬 新加坡 ss 1801",
+   "server": "91.124.168.9",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "🇸🇬 新加坡 ss 28a7",
+   "server": "15.235.212.184",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "🇸🇬 新加坡 ss acf4",
+   "server": "128.1.186.132",
+   "server_port": 8080,
+   "method": "rc4-md5",
+   "password": "14fFPrbezE3HDZzsMOr6"
+  },
   {
    "type": "direct",
    "tag": "direct"
   }
- ]
+ ],
+ "route": {
+  "final": "节点选择"
+ }
 }

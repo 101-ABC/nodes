@@ -16,15 +16,13 @@
    "tag": "节点选择",
    "outbounds": [
     "自动选择",
-    "🇺🇸 美国 vmess b479",
     "🇺🇸 美国 vless 7ca3",
+    "🇺🇸 美国 vmess b479",
     "🇺🇸 美国 vless 965e",
     "🇫🇷 法国 ss 8bb4",
     "🇵🇱 波兰 vless c805",
     "🇷🇺 俄罗斯 vless 0933",
     "🇷🇴 罗马尼亚 vless 0230",
-    "🇩🇪 德国 vless 24c8",
-    "🇩🇪 德国 vless 3aff",
     "🇸🇪 瑞典 vless 198d",
     "🇺🇸 美国 vless 191a",
     "🇺🇸 美国 vless 23a3",
@@ -33,6 +31,11 @@
     "🇩🇪 德国 vless 7b81",
     "🇺🇸 美国 vless a8d8",
     "🇫🇮 芬兰 vless 17a8",
+    "🇩🇪 德国 vless 24c8",
+    "🇩🇪 德国 vless 3aff",
+    "🇸🇬 新加坡 ss 1801",
+    "🇸🇬 新加坡 ss 28a7",
+    "🇸🇬 新加坡 ss acf4",
     "direct"
    ]
   },
@@ -40,15 +43,13 @@
    "type": "urltest",
    "tag": "自动选择",
    "outbounds": [
-    "🇺🇸 美国 vmess b479",
     "🇺🇸 美国 vless 7ca3",
+    "🇺🇸 美国 vmess b479",
     "🇺🇸 美国 vless 965e",
     "🇫🇷 法国 ss 8bb4",
     "🇵🇱 波兰 vless c805",
     "🇷🇺 俄罗斯 vless 0933",
     "🇷🇴 罗马尼亚 vless 0230",
-    "🇩🇪 德国 vless 24c8",
-    "🇩🇪 德国 vless 3aff",
     "🇸🇪 瑞典 vless 198d",
     "🇺🇸 美国 vless 191a",
     "🇺🇸 美国 vless 23a3",
@@ -56,29 +57,16 @@
     "🇳🇱 荷兰 vless 3a88",
     "🇩🇪 德国 vless 7b81",
     "🇺🇸 美国 vless a8d8",
-    "🇫🇮 芬兰 vless 17a8"
+    "🇫🇮 芬兰 vless 17a8",
+    "🇩🇪 德国 vless 24c8",
+    "🇩🇪 德国 vless 3aff",
+    "🇸🇬 新加坡 ss 1801",
+    "🇸🇬 新加坡 ss 28a7",
+    "🇸🇬 新加坡 ss acf4"
    ],
    "url": "http://www.gstatic.com/generate_204",
    "interval": "5m",
    "tolerance": 60
-  },
-  {
-   "type": "vmess",
-   "tag": "🇺🇸 美国 vmess b479",
-   "server": "173.232.201.35",
-   "server_port": 1270,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "security": "auto",
-   "alter_id": 0,
-   "tls": {
-    "enabled": true,
-    "server_name": "xmfhlpy.com",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   }
   },
   {
    "type": "vless",
@@ -105,6 +93,24 @@
     "path": "/ws",
     "headers": {
      "Host": "itunes.apple.com"
+    }
+   }
+  },
+  {
+   "type": "vmess",
+   "tag": "🇺🇸 美国 vmess b479",
+   "server": "173.232.201.35",
+   "server_port": 1270,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "security": "auto",
+   "alter_id": 0,
+   "tls": {
+    "enabled": true,
+    "server_name": "xmfhlpy.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
     }
    }
   },
@@ -207,55 +213,6 @@
      "enabled": true,
      "public_key": "pkXw-bIo_cCG58wzJX_U2IDxnLnrevJk3Zdo4ft2eTE",
      "short_id": "b25fad35f7a026d8"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "🇩🇪 德国 vless 24c8",
-   "server": "94.103.90.148",
-   "server_port": 8111,
-   "uuid": "368f7f2a-6d52-44ad-88a4-da5a8f6c29f7",
-   "tls": {
-    "enabled": true,
-    "server_name": "cascade-va304.axolab.org",
-    "insecure": false,
-    "alpn": [
-     "http/1.1"
-    ],
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   },
-   "transport": {
-    "type": "ws",
-    "path": "/pilot-ws",
-    "headers": {
-     "Host": "cascade-va304.axolab.org"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "🇩🇪 德国 vless 3aff",
-   "server": "188.114.99.137",
-   "server_port": 2083,
-   "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
-   "tls": {
-    "enabled": true,
-    "server_name": "site.check-looks.space",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   },
-   "transport": {
-    "type": "ws",
-    "path": "/",
-    "headers": {
-     "Host": "site.check-looks.space"
     }
    }
   },
@@ -442,6 +399,79 @@
      "Host": "cdn.playremote.stream"
     }
    }
+  },
+  {
+   "type": "vless",
+   "tag": "🇩🇪 德国 vless 24c8",
+   "server": "94.103.90.148",
+   "server_port": 8111,
+   "uuid": "368f7f2a-6d52-44ad-88a4-da5a8f6c29f7",
+   "tls": {
+    "enabled": true,
+    "server_name": "cascade-va304.axolab.org",
+    "insecure": false,
+    "alpn": [
+     "http/1.1"
+    ],
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/pilot-ws",
+    "headers": {
+     "Host": "cascade-va304.axolab.org"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "🇩🇪 德国 vless 3aff",
+   "server": "188.114.99.137",
+   "server_port": 2083,
+   "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
+   "tls": {
+    "enabled": true,
+    "server_name": "site.check-looks.space",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/",
+    "headers": {
+     "Host": "site.check-looks.space"
+    }
+   }
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "🇸🇬 新加坡 ss 1801",
+   "server": "91.124.168.9",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "🇸🇬 新加坡 ss 28a7",
+   "server": "15.235.212.184",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "🇸🇬 新加坡 ss acf4",
+   "server": "128.1.186.132",
+   "server_port": 8080,
+   "method": "rc4-md5",
+   "password": "14fFPrbezE3HDZzsMOr6"
   },
   {
    "type": "direct",

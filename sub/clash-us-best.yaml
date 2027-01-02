@@ -18,24 +18,6 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     skip-cert-verify: false
-  - name: "🇺🇸 美国 vless 7ca3"
-    type: vless
-    server: "172.235.58.87"
-    port: 443
-    uuid: "6df7893d-5ea1-4f88-80ef-d95c7e19f319"
-    udp: true
-    tls: true
-    servername: "itunes.apple.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "sFwTyRmivLEnFqKEqqmyP_tYCvPF86g1NEjTiVZFyQg"
-      short-id: "d9624900"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "itunes.apple.com"
   - name: "🇺🇸 美国 vless 965e"
     type: vless
     server: "172.235.50.209"
@@ -48,6 +30,24 @@ proxies:
     reality-opts:
       public-key: "eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU"
       short-id: "0c2ca327"
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "🇺🇸 美国 vless 7ca3"
+    type: vless
+    server: "172.235.58.87"
+    port: 443
+    uuid: "6df7893d-5ea1-4f88-80ef-d95c7e19f319"
+    udp: true
+    tls: true
+    servername: "itunes.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "sFwTyRmivLEnFqKEqqmyP_tYCvPF86g1NEjTiVZFyQg"
+      short-id: "d9624900"
     skip-cert-verify: false
     network: ws
     ws-opts:
@@ -99,6 +99,76 @@ proxies:
       path: "/u7HtaBd"
       headers:
         Host: "shazam.wbciran.com"
+  - name: "🇺🇸 美国 vless 4da2"
+    type: vless
+    server: "40.160.12.168"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇺🇸 美国 vless 7267"
+    type: vless
+    server: "34.31.250.243"
+    port: 49202
+    uuid: "65cce62b-c419-4c6b-9471-7f909217ac49"
+    udp: true
+    tls: true
+    servername: "apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI"
+      short-id: "404101ae"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇺🇸 美国 vless e48e"
+    type: vless
+    server: "173.249.164.34"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇺🇸 美国 vless dab1"
+    type: vless
+    server: "173.249.164.52"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇺🇸 美国 vless 24e3"
+    type: vless
+    server: "173.249.164.43"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
   - name: "🇨🇦 加拿大 vless f87a"
     type: vless
     server: "79.141.167.137"
@@ -113,6 +183,132 @@ proxies:
       short-id: "52b943d92ae0740f"
     skip-cert-verify: false
     flow: xtls-rprx-vision
+  - name: "🇺🇸 美国 vless 59f7"
+    type: vless
+    server: "142.214.215.218"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇺🇸 美国 vless 4fb3"
+    type: vless
+    server: "173.249.164.25"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇺🇸 美国 vless 8626"
+    type: vless
+    server: "216.167.91.169"
+    port: 443
+    uuid: "31c94baf-cd77-41e0-b170-f1de6ae3d15c"
+    udp: true
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "BwbIjnL51uMHllelEScL3Z3ElRhF9p5y-yD61OQ-lVU"
+      short-id: "d6cd640b1c990d5a"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇺🇸 美国 vless 5390"
+    type: vless
+    server: "198.84.90.186"
+    port: 443
+    uuid: "80ee2132-34eb-4dde-a428-ffc77277bf74"
+    udp: true
+    tls: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "aZvi3-uL1HORCpAF1Pt1ff-aVOlPg-i7jLgv51fyLDc"
+      short-id: "341e3ede"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇺🇸 美国 vless 38a1"
+    type: vless
+    server: "198.44.32.35"
+    port: 443
+    uuid: "aaa52d64-5904-4321-ada0-ab988893d73e"
+    udp: true
+    tls: true
+    servername: "addons.mozilla.org"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "lDYhNjhsj4RpX0tZyhk0z10Rx30mzXrHxHTQltvOiGo"
+      short-id: "e67f279d23d9870a"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇺🇸 美国 vless 83a0"
+    type: vless
+    server: "104.223.52.48"
+    port: 443
+    uuid: "609ee193-b8ad-42d8-8bb3-e011ccbcc0e8"
+    udp: true
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "QOUPmCWkpORoQ6WGK2m5XLlRbhmKGuCNS2TIv6N-Z0E"
+      short-id: "fcc9b3b6e6b37ae2"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇺🇸 美国 vless 33ed"
+    type: vless
+    server: "193.42.38.158"
+    port: 443
+    uuid: "224e5387-a8b9-43e1-b3ae-eef73fe1945c"
+    udp: true
+    tls: true
+    servername: "www.ubuntu.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9v1RU3Tryalm3GfYhAVUZYrX1o6PPdoorUAzz0Nvigs"
+      short-id: "2bbf564be527e2ca"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇺🇸 美国 vless 187e"
+    type: vless
+    server: "23.238.36.72"
+    port: 443
+    uuid: "05618594-885a-4c9d-91f2-39e3c59a597d"
+    udp: true
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "bOtgtp93iOasGrybAzLs50xivbZWbmReT2zD7k7-G10"
+      short-id: "6b15fd7d569bef61"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🇺🇸 美国 vless 1968"
+    type: vless
+    server: "204.152.208.75"
+    port: 443
+    uuid: "39e0897b-2a25-4c76-844c-4daa8b0ad9f3"
+    udp: true
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "fg-XY1q5pghsGYiwtFb0YHAbciKUb4SztShK12iJVXU"
+      short-id: "73d5253c134b7f70"
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
 
 proxy-groups:
   - name: "自动选择"
@@ -122,36 +318,78 @@ proxy-groups:
     tolerance: 60
     proxies:
       - "🇺🇸 美国 vmess b479"
-      - "🇺🇸 美国 vless 7ca3"
       - "🇺🇸 美国 vless 965e"
+      - "🇺🇸 美国 vless 7ca3"
       - "🇺🇸 美国 vless 191a"
       - "🇺🇸 美国 vless 23a3"
       - "🇺🇸 美国 vless a8d8"
+      - "🇺🇸 美国 vless 4da2"
+      - "🇺🇸 美国 vless 7267"
+      - "🇺🇸 美国 vless e48e"
+      - "🇺🇸 美国 vless dab1"
+      - "🇺🇸 美国 vless 24e3"
       - "🇨🇦 加拿大 vless f87a"
+      - "🇺🇸 美国 vless 59f7"
+      - "🇺🇸 美国 vless 4fb3"
+      - "🇺🇸 美国 vless 8626"
+      - "🇺🇸 美国 vless 5390"
+      - "🇺🇸 美国 vless 38a1"
+      - "🇺🇸 美国 vless 83a0"
+      - "🇺🇸 美国 vless 33ed"
+      - "🇺🇸 美国 vless 187e"
+      - "🇺🇸 美国 vless 1968"
   - name: "故障转移"
     type: fallback
     url: "http://www.gstatic.com/generate_204"
     interval: 300
     proxies:
       - "🇺🇸 美国 vmess b479"
-      - "🇺🇸 美国 vless 7ca3"
       - "🇺🇸 美国 vless 965e"
+      - "🇺🇸 美国 vless 7ca3"
       - "🇺🇸 美国 vless 191a"
       - "🇺🇸 美国 vless 23a3"
       - "🇺🇸 美国 vless a8d8"
+      - "🇺🇸 美国 vless 4da2"
+      - "🇺🇸 美国 vless 7267"
+      - "🇺🇸 美国 vless e48e"
+      - "🇺🇸 美国 vless dab1"
+      - "🇺🇸 美国 vless 24e3"
       - "🇨🇦 加拿大 vless f87a"
+      - "🇺🇸 美国 vless 59f7"
+      - "🇺🇸 美国 vless 4fb3"
+      - "🇺🇸 美国 vless 8626"
+      - "🇺🇸 美国 vless 5390"
+      - "🇺🇸 美国 vless 38a1"
+      - "🇺🇸 美国 vless 83a0"
+      - "🇺🇸 美国 vless 33ed"
+      - "🇺🇸 美国 vless 187e"
+      - "🇺🇸 美国 vless 1968"
   - name: "手动选择"
     type: select
     proxies:
       - "自动选择"
       - "故障转移"
       - "🇺🇸 美国 vmess b479"
-      - "🇺🇸 美国 vless 7ca3"
       - "🇺🇸 美国 vless 965e"
+      - "🇺🇸 美国 vless 7ca3"
       - "🇺🇸 美国 vless 191a"
       - "🇺🇸 美国 vless 23a3"
       - "🇺🇸 美国 vless a8d8"
+      - "🇺🇸 美国 vless 4da2"
+      - "🇺🇸 美国 vless 7267"
+      - "🇺🇸 美国 vless e48e"
+      - "🇺🇸 美国 vless dab1"
+      - "🇺🇸 美国 vless 24e3"
       - "🇨🇦 加拿大 vless f87a"
+      - "🇺🇸 美国 vless 59f7"
+      - "🇺🇸 美国 vless 4fb3"
+      - "🇺🇸 美国 vless 8626"
+      - "🇺🇸 美国 vless 5390"
+      - "🇺🇸 美国 vless 38a1"
+      - "🇺🇸 美国 vless 83a0"
+      - "🇺🇸 美国 vless 33ed"
+      - "🇺🇸 美国 vless 187e"
+      - "🇺🇸 美国 vless 1968"
 
 rules:
   - GEOIP,CN,DIRECT

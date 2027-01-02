@@ -16,10 +16,24 @@
    "tag": "节点选择",
    "outbounds": [
     "自动选择",
+    "🇯🇵 日本 vless 5519",
+    "🇯🇵 日本 ss 9b91",
+    "🇰🇷 韩国 ss 6a8b",
+    "🇰🇷 韩国 ss a3ba",
+    "🇰🇷 韩国 ss c751",
+    "🇰🇷 韩国 ss 6f06",
+    "🇰🇷 韩国 ss 8969",
+    "🇸🇬 新加坡 ss 93b4",
+    "🇸🇬 新加坡 ss 93cb",
+    "🇸🇬 新加坡 ss 177e",
+    "🇸🇬 新加坡 ss 1801",
+    "🇸🇬 新加坡 ss b3b5",
+    "🇸🇬 新加坡 ss d9d0",
+    "🇸🇬 新加坡 ss 0a20",
+    "🇸🇬 新加坡 ss de7e",
     "🇸🇬 新加坡 ss acf4",
     "🇸🇬 新加坡 ss 28a7",
-    "🇸🇬 新加坡 ss 1801",
-    "🇯🇵 日本 vmess 988e",
+    "🇸🇬 新加坡 ss fa86",
     "direct"
    ]
   },
@@ -27,14 +41,162 @@
    "type": "urltest",
    "tag": "自动选择",
    "outbounds": [
+    "🇯🇵 日本 vless 5519",
+    "🇯🇵 日本 ss 9b91",
+    "🇰🇷 韩国 ss 6a8b",
+    "🇰🇷 韩国 ss a3ba",
+    "🇰🇷 韩国 ss c751",
+    "🇰🇷 韩国 ss 6f06",
+    "🇰🇷 韩国 ss 8969",
+    "🇸🇬 新加坡 ss 93b4",
+    "🇸🇬 新加坡 ss 93cb",
+    "🇸🇬 新加坡 ss 177e",
+    "🇸🇬 新加坡 ss 1801",
+    "🇸🇬 新加坡 ss b3b5",
+    "🇸🇬 新加坡 ss d9d0",
+    "🇸🇬 新加坡 ss 0a20",
+    "🇸🇬 新加坡 ss de7e",
     "🇸🇬 新加坡 ss acf4",
     "🇸🇬 新加坡 ss 28a7",
-    "🇸🇬 新加坡 ss 1801",
-    "🇯🇵 日本 vmess 988e"
+    "🇸🇬 新加坡 ss fa86"
    ],
    "url": "http://www.gstatic.com/generate_204",
    "interval": "5m",
    "tolerance": 60
+  },
+  {
+   "type": "vless",
+   "tag": "🇯🇵 日本 vless 5519",
+   "server": "31.76.91.98",
+   "server_port": 443,
+   "uuid": "7072eeba-94fd-4fb3-92f2-a4506dd84cd8",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "fuji.etherhub.cc",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg",
+     "short_id": "bd6f67b6b2152b45"
+    }
+   }
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "🇯🇵 日本 ss 9b91",
+   "server": "136.176.200.18",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "🇰🇷 韩国 ss 6a8b",
+   "server": "158.247.197.93",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "🇰🇷 韩国 ss a3ba",
+   "server": "141.164.34.105",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "🇰🇷 韩国 ss c751",
+   "server": "158.247.239.153",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "🇰🇷 韩国 ss 6f06",
+   "server": "141.164.37.134",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "🇰🇷 韩国 ss 8969",
+   "server": "158.247.233.85",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "🇸🇬 新加坡 ss 93b4",
+   "server": "87.229.48.9",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "🇸🇬 新加坡 ss 93cb",
+   "server": "147.136.86.9",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "🇸🇬 新加坡 ss 177e",
+   "server": "95.134.118.18",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "🇸🇬 新加坡 ss 1801",
+   "server": "91.124.168.9",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "🇸🇬 新加坡 ss b3b5",
+   "server": "164.37.216.18",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "🇸🇬 新加坡 ss d9d0",
+   "server": "147.136.86.18",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "🇸🇬 新加坡 ss 0a20",
+   "server": "155.117.141.9",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "🇸🇬 新加坡 ss de7e",
+   "server": "155.117.215.18",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
    "type": "shadowsocks",
@@ -54,20 +216,11 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "🇸🇬 新加坡 ss 1801",
-   "server": "91.124.168.9",
+   "tag": "🇸🇬 新加坡 ss fa86",
+   "server": "164.37.216.9",
    "server_port": 19999,
    "method": "aes-256-gcm",
    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "vmess",
-   "tag": "🇯🇵 日本 vmess 988e",
-   "server": "116.206.92.180",
-   "server_port": 443,
-   "uuid": "a7e26545-0fb8-4d50-94bc-3740d57a33e8",
-   "security": "auto",
-   "alter_id": 0
   },
   {
    "type": "direct",

@@ -42,6 +42,21 @@ proxies:
       short-id: "0b51ddf12911312d"
     skip-cert-verify: false
     flow: xtls-rprx-vision
+  - name: "🇩🇪 德国 vless 24c8"
+    type: vless
+    server: "94.103.90.148"
+    port: 8111
+    uuid: "368f7f2a-6d52-44ad-88a4-da5a8f6c29f7"
+    udp: true
+    tls: true
+    servername: "cascade-va304.axolab.org"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: "/pilot-ws"
+      headers:
+        Host: "cascade-va304.axolab.org"
   - name: "🇫🇮 芬兰 vless 17a8"
     type: vless
     server: "95.129.236.176"
@@ -71,21 +86,21 @@ proxies:
       short-id: "497b9fa9b6050f45"
     skip-cert-verify: false
     flow: xtls-rprx-vision
-  - name: "🇵🇱 波兰 vless 2c6c"
+  - name: "🇩🇪 德国 vless 3aff"
     type: vless
-    server: "cdn.playremote.stream"
-    port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
+    server: "188.114.99.137"
+    port: 2083
+    uuid: "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f"
     udp: true
     tls: true
-    servername: "cdn.playremote.stream"
+    servername: "site.check-looks.space"
     client-fingerprint: "chrome"
     skip-cert-verify: false
     network: ws
     ws-opts:
-      path: "/session-ws"
+      path: "/"
       headers:
-        Host: "cdn.playremote.stream"
+        Host: "site.check-looks.space"
   - name: "🇳🇱 荷兰 vless 3a88"
     type: vless
     server: "45.9.41.8"
@@ -114,21 +129,21 @@ proxies:
       short-id: "d9a2600fdecd7be2"
     skip-cert-verify: false
     flow: xtls-rprx-vision
-  - name: "🇩🇪 德国 vless 24c8"
+  - name: "🇵🇱 波兰 vless 2c6c"
     type: vless
-    server: "94.103.90.148"
-    port: 8111
-    uuid: "368f7f2a-6d52-44ad-88a4-da5a8f6c29f7"
+    server: "cdn.playremote.stream"
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
     udp: true
     tls: true
-    servername: "cascade-va304.axolab.org"
+    servername: "cdn.playremote.stream"
     client-fingerprint: "chrome"
     skip-cert-verify: false
     network: ws
     ws-opts:
-      path: "/pilot-ws"
+      path: "/session-ws"
       headers:
-        Host: "cascade-va304.axolab.org"
+        Host: "cdn.playremote.stream"
   - name: "🇷🇴 罗马尼亚 vless 0230"
     type: vless
     server: "81.180.93.162"
@@ -154,12 +169,13 @@ proxy-groups:
       - "🇫🇷 法国 ss 8bb4"
       - "🇵🇱 波兰 vless c805"
       - "🇷🇺 俄罗斯 vless 0933"
+      - "🇩🇪 德国 vless 24c8"
       - "🇫🇮 芬兰 vless 17a8"
       - "🇸🇪 瑞典 vless 198d"
-      - "🇵🇱 波兰 vless 2c6c"
+      - "🇩🇪 德国 vless 3aff"
       - "🇳🇱 荷兰 vless 3a88"
       - "🇩🇪 德国 vless 7b81"
-      - "🇩🇪 德国 vless 24c8"
+      - "🇵🇱 波兰 vless 2c6c"
       - "🇷🇴 罗马尼亚 vless 0230"
   - name: "故障转移"
     type: fallback
@@ -169,12 +185,13 @@ proxy-groups:
       - "🇫🇷 法国 ss 8bb4"
       - "🇵🇱 波兰 vless c805"
       - "🇷🇺 俄罗斯 vless 0933"
+      - "🇩🇪 德国 vless 24c8"
       - "🇫🇮 芬兰 vless 17a8"
       - "🇸🇪 瑞典 vless 198d"
-      - "🇵🇱 波兰 vless 2c6c"
+      - "🇩🇪 德国 vless 3aff"
       - "🇳🇱 荷兰 vless 3a88"
       - "🇩🇪 德国 vless 7b81"
-      - "🇩🇪 德国 vless 24c8"
+      - "🇵🇱 波兰 vless 2c6c"
       - "🇷🇴 罗马尼亚 vless 0230"
   - name: "手动选择"
     type: select
@@ -184,12 +201,13 @@ proxy-groups:
       - "🇫🇷 法国 ss 8bb4"
       - "🇵🇱 波兰 vless c805"
       - "🇷🇺 俄罗斯 vless 0933"
+      - "🇩🇪 德国 vless 24c8"
       - "🇫🇮 芬兰 vless 17a8"
       - "🇸🇪 瑞典 vless 198d"
-      - "🇵🇱 波兰 vless 2c6c"
+      - "🇩🇪 德国 vless 3aff"
       - "🇳🇱 荷兰 vless 3a88"
       - "🇩🇪 德国 vless 7b81"
-      - "🇩🇪 德国 vless 24c8"
+      - "🇵🇱 波兰 vless 2c6c"
       - "🇷🇴 罗马尼亚 vless 0230"
 
 rules:

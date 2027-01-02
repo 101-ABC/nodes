@@ -18,24 +18,6 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     skip-cert-verify: false
-  - name: "🇺🇸 美国 vless 965e"
-    type: vless
-    server: "172.235.50.209"
-    port: 443
-    uuid: "1d53bb9d-5c26-4706-b067-a09df0d22578"
-    udp: true
-    tls: true
-    servername: "itunes.apple.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU"
-      short-id: "0c2ca327"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "itunes.apple.com"
   - name: "🇺🇸 美国 vless 7ca3"
     type: vless
     server: "172.235.58.87"
@@ -48,6 +30,24 @@ proxies:
     reality-opts:
       public-key: "sFwTyRmivLEnFqKEqqmyP_tYCvPF86g1NEjTiVZFyQg"
       short-id: "d9624900"
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "🇺🇸 美国 vless 965e"
+    type: vless
+    server: "172.235.50.209"
+    port: 443
+    uuid: "1d53bb9d-5c26-4706-b067-a09df0d22578"
+    udp: true
+    tls: true
+    servername: "itunes.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU"
+      short-id: "0c2ca327"
     skip-cert-verify: false
     network: ws
     ws-opts:
@@ -122,8 +122,8 @@ proxy-groups:
     tolerance: 60
     proxies:
       - "🇺🇸 美国 vmess b479"
-      - "🇺🇸 美国 vless 965e"
       - "🇺🇸 美国 vless 7ca3"
+      - "🇺🇸 美国 vless 965e"
       - "🇺🇸 美国 vless 191a"
       - "🇺🇸 美国 vless 23a3"
       - "🇺🇸 美国 vless a8d8"
@@ -134,8 +134,8 @@ proxy-groups:
     interval: 300
     proxies:
       - "🇺🇸 美国 vmess b479"
-      - "🇺🇸 美国 vless 965e"
       - "🇺🇸 美国 vless 7ca3"
+      - "🇺🇸 美国 vless 965e"
       - "🇺🇸 美国 vless 191a"
       - "🇺🇸 美国 vless 23a3"
       - "🇺🇸 美国 vless a8d8"
@@ -146,8 +146,8 @@ proxy-groups:
       - "自动选择"
       - "故障转移"
       - "🇺🇸 美国 vmess b479"
-      - "🇺🇸 美国 vless 965e"
       - "🇺🇸 美国 vless 7ca3"
+      - "🇺🇸 美国 vless 965e"
       - "🇺🇸 美国 vless 191a"
       - "🇺🇸 美国 vless 23a3"
       - "🇺🇸 美国 vless a8d8"

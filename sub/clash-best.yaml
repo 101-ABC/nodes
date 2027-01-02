@@ -18,24 +18,6 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     skip-cert-verify: false
-  - name: "🇺🇸 美国 vless 965e"
-    type: vless
-    server: "172.235.50.209"
-    port: 443
-    uuid: "1d53bb9d-5c26-4706-b067-a09df0d22578"
-    udp: true
-    tls: true
-    servername: "itunes.apple.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU"
-      short-id: "0c2ca327"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "itunes.apple.com"
   - name: "🇺🇸 美国 vless 7ca3"
     type: vless
     server: "172.235.58.87"
@@ -48,6 +30,24 @@ proxies:
     reality-opts:
       public-key: "sFwTyRmivLEnFqKEqqmyP_tYCvPF86g1NEjTiVZFyQg"
       short-id: "d9624900"
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "🇺🇸 美国 vless 965e"
+    type: vless
+    server: "172.235.50.209"
+    port: 443
+    uuid: "1d53bb9d-5c26-4706-b067-a09df0d22578"
+    udp: true
+    tls: true
+    servername: "itunes.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU"
+      short-id: "0c2ca327"
     skip-cert-verify: false
     network: ws
     ws-opts:
@@ -89,6 +89,21 @@ proxies:
       short-id: "0b51ddf12911312d"
     skip-cert-verify: false
     flow: xtls-rprx-vision
+  - name: "🇩🇪 德国 vless 24c8"
+    type: vless
+    server: "94.103.90.148"
+    port: 8111
+    uuid: "368f7f2a-6d52-44ad-88a4-da5a8f6c29f7"
+    udp: true
+    tls: true
+    servername: "cascade-va304.axolab.org"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: "/pilot-ws"
+      headers:
+        Host: "cascade-va304.axolab.org"
   - name: "🇫🇮 芬兰 vless 17a8"
     type: vless
     server: "95.129.236.176"
@@ -118,6 +133,21 @@ proxies:
       short-id: "497b9fa9b6050f45"
     skip-cert-verify: false
     flow: xtls-rprx-vision
+  - name: "🇩🇪 德国 vless 3aff"
+    type: vless
+    server: "188.114.99.137"
+    port: 2083
+    uuid: "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f"
+    udp: true
+    tls: true
+    servername: "site.check-looks.space"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "site.check-looks.space"
   - name: "🇺🇸 美国 vless 191a"
     type: vless
     server: "89.127.218.61"
@@ -148,21 +178,6 @@ proxies:
       path: "/pg/li8571-f86256e9bb5299f2"
       headers:
         Host: "k0bqq.vgqb.an1.a6.edui.bbroot.com"
-  - name: "🇵🇱 波兰 vless 2c6c"
-    type: vless
-    server: "cdn.playremote.stream"
-    port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
-    udp: true
-    tls: true
-    servername: "cdn.playremote.stream"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/session-ws"
-      headers:
-        Host: "cdn.playremote.stream"
   - name: "🇳🇱 荷兰 vless 3a88"
     type: vless
     server: "45.9.41.8"
@@ -206,36 +221,21 @@ proxies:
       path: "/u7HtaBd"
       headers:
         Host: "shazam.wbciran.com"
-  - name: "🇩🇪 德国 vless 24c8"
+  - name: "🇵🇱 波兰 vless 2c6c"
     type: vless
-    server: "94.103.90.148"
-    port: 8111
-    uuid: "368f7f2a-6d52-44ad-88a4-da5a8f6c29f7"
+    server: "cdn.playremote.stream"
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
     udp: true
     tls: true
-    servername: "cascade-va304.axolab.org"
+    servername: "cdn.playremote.stream"
     client-fingerprint: "chrome"
     skip-cert-verify: false
     network: ws
     ws-opts:
-      path: "/pilot-ws"
+      path: "/session-ws"
       headers:
-        Host: "cascade-va304.axolab.org"
-  - name: "🏳 未知 vless 3aff"
-    type: vless
-    server: "188.114.99.137"
-    port: 2083
-    uuid: "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f"
-    udp: true
-    tls: true
-    servername: "site.check-looks.space"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "site.check-looks.space"
+        Host: "cdn.playremote.stream"
   - name: "🇷🇴 罗马尼亚 vless 0230"
     type: vless
     server: "81.180.93.162"
@@ -264,6 +264,13 @@ proxies:
       short-id: "52b943d92ae0740f"
     skip-cert-verify: false
     flow: xtls-rprx-vision
+  - name: "🇸🇬 新加坡 ss 1801"
+    type: ss
+    server: "91.124.168.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
   - name: "🇸🇬 新加坡 ss 28a7"
     type: ss
     server: "15.235.212.184"
@@ -278,20 +285,6 @@ proxies:
     cipher: "rc4-md5"
     password: "14fFPrbezE3HDZzsMOr6"
     udp: true
-  - name: "🇸🇬 新加坡 ss 1801"
-    type: ss
-    server: "91.124.168.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇻🇳 越南 ss f6c2"
-    type: ss
-    server: "171.244.3.5"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
 
 proxy-groups:
   - name: "自动选择"
@@ -301,81 +294,78 @@ proxy-groups:
     tolerance: 60
     proxies:
       - "🇺🇸 美国 vmess b479"
-      - "🇺🇸 美国 vless 965e"
       - "🇺🇸 美国 vless 7ca3"
+      - "🇺🇸 美国 vless 965e"
       - "🇫🇷 法国 ss 8bb4"
       - "🇵🇱 波兰 vless c805"
       - "🇷🇺 俄罗斯 vless 0933"
+      - "🇩🇪 德国 vless 24c8"
       - "🇫🇮 芬兰 vless 17a8"
       - "🇸🇪 瑞典 vless 198d"
+      - "🇩🇪 德国 vless 3aff"
       - "🇺🇸 美国 vless 191a"
       - "🇺🇸 美国 vless 23a3"
-      - "🇵🇱 波兰 vless 2c6c"
       - "🇳🇱 荷兰 vless 3a88"
       - "🇩🇪 德国 vless 7b81"
       - "🇺🇸 美国 vless a8d8"
-      - "🇩🇪 德国 vless 24c8"
-      - "🏳 未知 vless 3aff"
+      - "🇵🇱 波兰 vless 2c6c"
       - "🇷🇴 罗马尼亚 vless 0230"
       - "🇨🇦 加拿大 vless f87a"
+      - "🇸🇬 新加坡 ss 1801"
       - "🇸🇬 新加坡 ss 28a7"
       - "🇸🇬 新加坡 ss acf4"
-      - "🇸🇬 新加坡 ss 1801"
-      - "🇻🇳 越南 ss f6c2"
   - name: "故障转移"
     type: fallback
     url: "http://www.gstatic.com/generate_204"
     interval: 300
     proxies:
       - "🇺🇸 美国 vmess b479"
-      - "🇺🇸 美国 vless 965e"
       - "🇺🇸 美国 vless 7ca3"
+      - "🇺🇸 美国 vless 965e"
       - "🇫🇷 法国 ss 8bb4"
       - "🇵🇱 波兰 vless c805"
       - "🇷🇺 俄罗斯 vless 0933"
+      - "🇩🇪 德国 vless 24c8"
       - "🇫🇮 芬兰 vless 17a8"
       - "🇸🇪 瑞典 vless 198d"
+      - "🇩🇪 德国 vless 3aff"
       - "🇺🇸 美国 vless 191a"
       - "🇺🇸 美国 vless 23a3"
-      - "🇵🇱 波兰 vless 2c6c"
       - "🇳🇱 荷兰 vless 3a88"
       - "🇩🇪 德国 vless 7b81"
       - "🇺🇸 美国 vless a8d8"
-      - "🇩🇪 德国 vless 24c8"
-      - "🏳 未知 vless 3aff"
+      - "🇵🇱 波兰 vless 2c6c"
       - "🇷🇴 罗马尼亚 vless 0230"
       - "🇨🇦 加拿大 vless f87a"
+      - "🇸🇬 新加坡 ss 1801"
       - "🇸🇬 新加坡 ss 28a7"
       - "🇸🇬 新加坡 ss acf4"
-      - "🇸🇬 新加坡 ss 1801"
-      - "🇻🇳 越南 ss f6c2"
   - name: "手动选择"
     type: select
     proxies:
       - "自动选择"
       - "故障转移"
       - "🇺🇸 美国 vmess b479"
-      - "🇺🇸 美国 vless 965e"
       - "🇺🇸 美国 vless 7ca3"
+      - "🇺🇸 美国 vless 965e"
       - "🇫🇷 法国 ss 8bb4"
       - "🇵🇱 波兰 vless c805"
       - "🇷🇺 俄罗斯 vless 0933"
+      - "🇩🇪 德国 vless 24c8"
       - "🇫🇮 芬兰 vless 17a8"
       - "🇸🇪 瑞典 vless 198d"
+      - "🇩🇪 德国 vless 3aff"
       - "🇺🇸 美国 vless 191a"
       - "🇺🇸 美国 vless 23a3"
-      - "🇵🇱 波兰 vless 2c6c"
       - "🇳🇱 荷兰 vless 3a88"
       - "🇩🇪 德国 vless 7b81"
       - "🇺🇸 美国 vless a8d8"
-      - "🇩🇪 德国 vless 24c8"
-      - "🏳 未知 vless 3aff"
+      - "🇵🇱 波兰 vless 2c6c"
       - "🇷🇴 罗马尼亚 vless 0230"
       - "🇨🇦 加拿大 vless f87a"
+      - "🇸🇬 新加坡 ss 1801"
       - "🇸🇬 新加坡 ss 28a7"
       - "🇸🇬 新加坡 ss acf4"
-      - "🇸🇬 新加坡 ss 1801"
-      - "🇻🇳 越南 ss f6c2"
 
 rules:
   - GEOIP,CN,DIRECT

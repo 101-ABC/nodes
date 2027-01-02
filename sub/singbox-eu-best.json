@@ -19,12 +19,13 @@
     "🇫🇷 法国 ss 8bb4",
     "🇵🇱 波兰 vless c805",
     "🇷🇺 俄罗斯 vless 0933",
+    "🇩🇪 德国 vless 24c8",
     "🇫🇮 芬兰 vless 17a8",
     "🇸🇪 瑞典 vless 198d",
-    "🇵🇱 波兰 vless 2c6c",
+    "🇩🇪 德国 vless 3aff",
     "🇳🇱 荷兰 vless 3a88",
     "🇩🇪 德国 vless 7b81",
-    "🇩🇪 德国 vless 24c8",
+    "🇵🇱 波兰 vless 2c6c",
     "🇷🇴 罗马尼亚 vless 0230",
     "direct"
    ]
@@ -36,12 +37,13 @@
     "🇫🇷 法国 ss 8bb4",
     "🇵🇱 波兰 vless c805",
     "🇷🇺 俄罗斯 vless 0933",
+    "🇩🇪 德国 vless 24c8",
     "🇫🇮 芬兰 vless 17a8",
     "🇸🇪 瑞典 vless 198d",
-    "🇵🇱 波兰 vless 2c6c",
+    "🇩🇪 德国 vless 3aff",
     "🇳🇱 荷兰 vless 3a88",
     "🇩🇪 德国 vless 7b81",
-    "🇩🇪 德国 vless 24c8",
+    "🇵🇱 波兰 vless 2c6c",
     "🇷🇴 罗马尼亚 vless 0230"
    ],
    "url": "http://www.gstatic.com/generate_204",
@@ -102,6 +104,32 @@
   },
   {
    "type": "vless",
+   "tag": "🇩🇪 德国 vless 24c8",
+   "server": "94.103.90.148",
+   "server_port": 8111,
+   "uuid": "368f7f2a-6d52-44ad-88a4-da5a8f6c29f7",
+   "tls": {
+    "enabled": true,
+    "server_name": "cascade-va304.axolab.org",
+    "insecure": true,
+    "alpn": [
+     "http/1.1"
+    ],
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/pilot-ws",
+    "headers": {
+     "Host": "cascade-va304.axolab.org"
+    }
+   }
+  },
+  {
+   "type": "vless",
    "tag": "🇫🇮 芬兰 vless 17a8",
    "server": "95.129.236.176",
    "server_port": 443,
@@ -110,6 +138,9 @@
     "enabled": true,
     "server_name": "cdn.playremote.stream",
     "insecure": false,
+    "alpn": [
+     "http/1.1"
+    ],
     "utls": {
      "enabled": true,
      "fingerprint": "chrome"
@@ -147,17 +178,14 @@
   },
   {
    "type": "vless",
-   "tag": "🇵🇱 波兰 vless 2c6c",
-   "server": "cdn.playremote.stream",
-   "server_port": 443,
-   "uuid": "00000000-0000-0001-0000-000000000000",
+   "tag": "🇩🇪 德国 vless 3aff",
+   "server": "188.114.99.137",
+   "server_port": 2083,
+   "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
    "tls": {
     "enabled": true,
-    "server_name": "cdn.playremote.stream",
+    "server_name": "site.check-looks.space",
     "insecure": false,
-    "alpn": [
-     "http/1.1"
-    ],
     "utls": {
      "enabled": true,
      "fingerprint": "chrome"
@@ -165,9 +193,9 @@
    },
    "transport": {
     "type": "ws",
-    "path": "/session-ws",
+    "path": "/",
     "headers": {
-     "Host": "cdn.playremote.stream"
+     "Host": "site.check-looks.space"
     }
    }
   },
@@ -217,13 +245,13 @@
   },
   {
    "type": "vless",
-   "tag": "🇩🇪 德国 vless 24c8",
-   "server": "94.103.90.148",
-   "server_port": 8111,
-   "uuid": "368f7f2a-6d52-44ad-88a4-da5a8f6c29f7",
+   "tag": "🇵🇱 波兰 vless 2c6c",
+   "server": "cdn.playremote.stream",
+   "server_port": 443,
+   "uuid": "00000000-0000-0001-0000-000000000000",
    "tls": {
     "enabled": true,
-    "server_name": "cascade-va304.axolab.org",
+    "server_name": "cdn.playremote.stream",
     "insecure": false,
     "alpn": [
      "http/1.1"
@@ -235,9 +263,9 @@
    },
    "transport": {
     "type": "ws",
-    "path": "/pilot-ws",
+    "path": "/session-ws",
     "headers": {
-     "Host": "cascade-va304.axolab.org"
+     "Host": "cdn.playremote.stream"
     }
    }
   },

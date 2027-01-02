@@ -17,27 +17,26 @@
    "outbounds": [
     "自动选择",
     "🇺🇸 美国 vmess b479",
-    "🇺🇸 美国 vless 965e",
     "🇺🇸 美国 vless 7ca3",
+    "🇺🇸 美国 vless 965e",
     "🇫🇷 法国 ss 8bb4",
     "🇵🇱 波兰 vless c805",
     "🇷🇺 俄罗斯 vless 0933",
+    "🇩🇪 德国 vless 24c8",
     "🇫🇮 芬兰 vless 17a8",
     "🇸🇪 瑞典 vless 198d",
+    "🇩🇪 德国 vless 3aff",
     "🇺🇸 美国 vless 191a",
     "🇺🇸 美国 vless 23a3",
-    "🇵🇱 波兰 vless 2c6c",
     "🇳🇱 荷兰 vless 3a88",
     "🇩🇪 德国 vless 7b81",
     "🇺🇸 美国 vless a8d8",
-    "🇩🇪 德国 vless 24c8",
-    "🏳 未知 vless 3aff",
+    "🇵🇱 波兰 vless 2c6c",
     "🇷🇴 罗马尼亚 vless 0230",
     "🇨🇦 加拿大 vless f87a",
+    "🇸🇬 新加坡 ss 1801",
     "🇸🇬 新加坡 ss 28a7",
     "🇸🇬 新加坡 ss acf4",
-    "🇸🇬 新加坡 ss 1801",
-    "🇻🇳 越南 ss f6c2",
     "direct"
    ]
   },
@@ -46,27 +45,26 @@
    "tag": "自动选择",
    "outbounds": [
     "🇺🇸 美国 vmess b479",
-    "🇺🇸 美国 vless 965e",
     "🇺🇸 美国 vless 7ca3",
+    "🇺🇸 美国 vless 965e",
     "🇫🇷 法国 ss 8bb4",
     "🇵🇱 波兰 vless c805",
     "🇷🇺 俄罗斯 vless 0933",
+    "🇩🇪 德国 vless 24c8",
     "🇫🇮 芬兰 vless 17a8",
     "🇸🇪 瑞典 vless 198d",
+    "🇩🇪 德国 vless 3aff",
     "🇺🇸 美国 vless 191a",
     "🇺🇸 美国 vless 23a3",
-    "🇵🇱 波兰 vless 2c6c",
     "🇳🇱 荷兰 vless 3a88",
     "🇩🇪 德国 vless 7b81",
     "🇺🇸 美国 vless a8d8",
-    "🇩🇪 德国 vless 24c8",
-    "🏳 未知 vless 3aff",
+    "🇵🇱 波兰 vless 2c6c",
     "🇷🇴 罗马尼亚 vless 0230",
     "🇨🇦 加拿大 vless f87a",
-    "🇸🇬 新加坡 ss 28a7",
-    "🇸🇬 新加坡 ss acf4",
     "🇸🇬 新加坡 ss 1801",
-    "🇻🇳 越南 ss f6c2"
+    "🇸🇬 新加坡 ss 28a7",
+    "🇸🇬 新加坡 ss acf4"
    ],
    "url": "http://www.gstatic.com/generate_204",
    "interval": "5m",
@@ -92,34 +90,6 @@
   },
   {
    "type": "vless",
-   "tag": "🇺🇸 美国 vless 965e",
-   "server": "172.235.50.209",
-   "server_port": 443,
-   "uuid": "1d53bb9d-5c26-4706-b067-a09df0d22578",
-   "tls": {
-    "enabled": true,
-    "server_name": "itunes.apple.com",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU",
-     "short_id": "0c2ca327"
-    }
-   },
-   "transport": {
-    "type": "ws",
-    "path": "/ws",
-    "headers": {
-     "Host": "itunes.apple.com"
-    }
-   }
-  },
-  {
-   "type": "vless",
    "tag": "🇺🇸 美国 vless 7ca3",
    "server": "172.235.58.87",
    "server_port": 443,
@@ -136,6 +106,34 @@
      "enabled": true,
      "public_key": "sFwTyRmivLEnFqKEqqmyP_tYCvPF86g1NEjTiVZFyQg",
      "short_id": "d9624900"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/ws",
+    "headers": {
+     "Host": "itunes.apple.com"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "🇺🇸 美国 vless 965e",
+   "server": "172.235.50.209",
+   "server_port": 443,
+   "uuid": "1d53bb9d-5c26-4706-b067-a09df0d22578",
+   "tls": {
+    "enabled": true,
+    "server_name": "itunes.apple.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU",
+     "short_id": "0c2ca327"
     }
    },
    "transport": {
@@ -200,6 +198,32 @@
   },
   {
    "type": "vless",
+   "tag": "🇩🇪 德国 vless 24c8",
+   "server": "94.103.90.148",
+   "server_port": 8111,
+   "uuid": "368f7f2a-6d52-44ad-88a4-da5a8f6c29f7",
+   "tls": {
+    "enabled": true,
+    "server_name": "cascade-va304.axolab.org",
+    "insecure": true,
+    "alpn": [
+     "http/1.1"
+    ],
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/pilot-ws",
+    "headers": {
+     "Host": "cascade-va304.axolab.org"
+    }
+   }
+  },
+  {
+   "type": "vless",
    "tag": "🇫🇮 芬兰 vless 17a8",
    "server": "95.129.236.176",
    "server_port": 443,
@@ -208,6 +232,9 @@
     "enabled": true,
     "server_name": "cdn.playremote.stream",
     "insecure": false,
+    "alpn": [
+     "http/1.1"
+    ],
     "utls": {
      "enabled": true,
      "fingerprint": "chrome"
@@ -240,6 +267,29 @@
      "enabled": true,
      "public_key": "ipT42Jd5c_HMbbi-x0Qt12BGl2lGfJuZ5Im87DMfNGI",
      "short_id": "497b9fa9b6050f45"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "🇩🇪 德国 vless 3aff",
+   "server": "188.114.99.137",
+   "server_port": 2083,
+   "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
+   "tls": {
+    "enabled": true,
+    "server_name": "site.check-looks.space",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/",
+    "headers": {
+     "Host": "site.check-looks.space"
     }
    }
   },
@@ -286,32 +336,6 @@
     "path": "/pg/li8571-f86256e9bb5299f2",
     "headers": {
      "Host": "k0bqq.vgqb.an1.a6.edui.bbroot.com"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "🇵🇱 波兰 vless 2c6c",
-   "server": "cdn.playremote.stream",
-   "server_port": 443,
-   "uuid": "00000000-0000-0001-0000-000000000000",
-   "tls": {
-    "enabled": true,
-    "server_name": "cdn.playremote.stream",
-    "insecure": false,
-    "alpn": [
-     "http/1.1"
-    ],
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   },
-   "transport": {
-    "type": "ws",
-    "path": "/session-ws",
-    "headers": {
-     "Host": "cdn.playremote.stream"
     }
    }
   },
@@ -384,13 +408,13 @@
   },
   {
    "type": "vless",
-   "tag": "🇩🇪 德国 vless 24c8",
-   "server": "94.103.90.148",
-   "server_port": 8111,
-   "uuid": "368f7f2a-6d52-44ad-88a4-da5a8f6c29f7",
+   "tag": "🇵🇱 波兰 vless 2c6c",
+   "server": "cdn.playremote.stream",
+   "server_port": 443,
+   "uuid": "00000000-0000-0001-0000-000000000000",
    "tls": {
     "enabled": true,
-    "server_name": "cascade-va304.axolab.org",
+    "server_name": "cdn.playremote.stream",
     "insecure": false,
     "alpn": [
      "http/1.1"
@@ -402,32 +426,9 @@
    },
    "transport": {
     "type": "ws",
-    "path": "/pilot-ws",
+    "path": "/session-ws",
     "headers": {
-     "Host": "cascade-va304.axolab.org"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "🏳 未知 vless 3aff",
-   "server": "188.114.99.137",
-   "server_port": 2083,
-   "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
-   "tls": {
-    "enabled": true,
-    "server_name": "site.check-looks.space",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   },
-   "transport": {
-    "type": "ws",
-    "path": "/",
-    "headers": {
-     "Host": "site.check-looks.space"
+     "Host": "cdn.playremote.stream"
     }
    }
   },
@@ -477,6 +478,14 @@
   },
   {
    "type": "shadowsocks",
+   "tag": "🇸🇬 新加坡 ss 1801",
+   "server": "91.124.168.9",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
    "tag": "🇸🇬 新加坡 ss 28a7",
    "server": "15.235.212.184",
    "server_port": 19999,
@@ -490,22 +499,6 @@
    "server_port": 8080,
    "method": "rc4-md5",
    "password": "14fFPrbezE3HDZzsMOr6"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "🇸🇬 新加坡 ss 1801",
-   "server": "91.124.168.9",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "🇻🇳 越南 ss f6c2",
-   "server": "171.244.3.5",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
    "type": "direct",

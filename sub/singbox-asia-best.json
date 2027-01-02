@@ -16,10 +16,9 @@
    "tag": "节点选择",
    "outbounds": [
     "自动选择",
+    "🇸🇬 新加坡 ss 1801",
     "🇸🇬 新加坡 ss 28a7",
     "🇸🇬 新加坡 ss acf4",
-    "🇸🇬 新加坡 ss 1801",
-    "🇻🇳 越南 ss f6c2",
     "direct"
    ]
   },
@@ -27,14 +26,21 @@
    "type": "urltest",
    "tag": "自动选择",
    "outbounds": [
-    "🇸🇬 新加坡 ss 28a7",
-    "🇸🇬 新加坡 ss acf4",
     "🇸🇬 新加坡 ss 1801",
-    "🇻🇳 越南 ss f6c2"
+    "🇸🇬 新加坡 ss 28a7",
+    "🇸🇬 新加坡 ss acf4"
    ],
    "url": "http://www.gstatic.com/generate_204",
    "interval": "5m",
    "tolerance": 60
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "🇸🇬 新加坡 ss 1801",
+   "server": "91.124.168.9",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
    "type": "shadowsocks",
@@ -51,22 +57,6 @@
    "server_port": 8080,
    "method": "rc4-md5",
    "password": "14fFPrbezE3HDZzsMOr6"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "🇸🇬 新加坡 ss 1801",
-   "server": "91.124.168.9",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "🇻🇳 越南 ss f6c2",
-   "server": "171.244.3.5",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
    "type": "direct",
